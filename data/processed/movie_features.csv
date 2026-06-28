@@ -1,0 +1,793 @@
+country,year,rank,movie_id,title,genres,budget_musd,box_office_musd,is_franchise,is_sequel,vfx_heavy,prototype_movie_type,source_label,has_spectacle_genre,has_story_genre,high_budget_commercial,lower_budget_story_scale,spectacle_cinema_index,story_driven_index,is_mass_cinema,is_story_driven
+France,2015,1,FRA-2015-01,France Prototype Top Film 2015-01,Historical|Drama,39.1,74.99,True,True,False,story,synthetic_prototype,False,True,False,True,0.35,0.65,False,True
+France,2015,2,FRA-2015-02,France Prototype Top Film 2015-02,Adventure|Action,111.25,346.65,True,False,True,spectacle,synthetic_prototype,True,False,False,False,0.7,0.15,True,False
+France,2015,3,FRA-2015-03,France Prototype Top Film 2015-03,Romance|Mystery,14.66,27.86,False,False,True,story,synthetic_prototype,False,True,False,True,0.2,0.9,False,True
+France,2015,4,FRA-2015-04,France Prototype Top Film 2015-04,Sci-Fi|Crime,51.86,72.6,True,False,True,spectacle,synthetic_prototype,True,False,False,False,0.7,0.15,True,False
+France,2015,5,FRA-2015-05,France Prototype Top Film 2015-05,Drama|Art House,20.3,37.25,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+France,2015,6,FRA-2015-06,France Prototype Top Film 2015-06,Art House|Crime,14.53,15.7,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+France,2015,7,FRA-2015-07,France Prototype Top Film 2015-07,Fantasy|Animation,80.97,145.87,True,False,True,spectacle,synthetic_prototype,True,False,False,False,0.7,0.15,True,False
+France,2015,8,FRA-2015-08,France Prototype Top Film 2015-08,Art House|Drama,28.96,48.79,False,True,True,story,synthetic_prototype,False,True,False,True,0.35,0.75,False,True
+France,2015,9,FRA-2015-09,France Prototype Top Film 2015-09,Drama|Romance,17.75,33.98,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+France,2015,10,FRA-2015-10,France Prototype Top Film 2015-10,Independent|Romance,24.74,27.21,True,False,False,story,synthetic_prototype,False,True,False,True,0.2,0.8,False,True
+France,2015,11,FRA-2015-11,France Prototype Top Film 2015-11,Sci-Fi|Fantasy,31.57,57.91,False,False,True,spectacle,synthetic_prototype,True,False,False,True,0.5,0.45,False,False
+France,2015,12,FRA-2015-12,France Prototype Top Film 2015-12,Sci-Fi|Mystery,96.94,158.65,False,True,True,spectacle,synthetic_prototype,True,False,False,False,0.65,0.2,True,False
+France,2016,1,FRA-2016-01,France Prototype Top Film 2016-01,Crime|Art House,63.8,72.09,False,False,False,mixed,synthetic_prototype,False,True,False,False,0.0,0.9,False,True
+France,2016,2,FRA-2016-02,France Prototype Top Film 2016-02,Romance|Drama,10.0,13.41,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+France,2016,3,FRA-2016-03,France Prototype Top Film 2016-03,Mystery|Action,35.68,88.97,False,False,False,mixed,synthetic_prototype,True,False,False,True,0.3,0.55,False,False
+France,2016,4,FRA-2016-04,France Prototype Top Film 2016-04,Independent|Drama,29.99,37.69,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+France,2016,5,FRA-2016-05,France Prototype Top Film 2016-05,Romance|Crime,11.16,18.88,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+France,2016,6,FRA-2016-06,France Prototype Top Film 2016-06,Art House|Mystery,36.8,41.76,False,True,False,story,synthetic_prototype,False,True,False,True,0.15,0.85,False,True
+France,2016,7,FRA-2016-07,France Prototype Top Film 2016-07,Independent|Crime,28.89,45.07,False,True,False,story,synthetic_prototype,False,True,False,True,0.15,0.85,False,True
+France,2016,8,FRA-2016-08,France Prototype Top Film 2016-08,Adventure|Crime,82.37,199.02,False,False,False,spectacle,synthetic_prototype,True,False,False,False,0.3,0.45,False,False
+France,2016,9,FRA-2016-09,France Prototype Top Film 2016-09,Romance|Animation,33.52,39.21,True,False,False,story,synthetic_prototype,False,True,False,True,0.2,0.8,False,True
+France,2016,10,FRA-2016-10,France Prototype Top Film 2016-10,Adventure|Sci-Fi,85.91,211.03,False,True,True,spectacle,synthetic_prototype,True,False,False,False,0.65,0.2,True,False
+France,2016,11,FRA-2016-11,France Prototype Top Film 2016-11,Romance|Art House,23.65,24.78,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+France,2016,12,FRA-2016-12,France Prototype Top Film 2016-12,Comedy|Thriller,54.86,45.85,False,False,False,mixed,synthetic_prototype,True,False,False,False,0.3,0.45,False,False
+France,2017,1,FRA-2017-01,France Prototype Top Film 2017-01,Fantasy|Action,94.74,200.65,True,True,False,spectacle,synthetic_prototype,True,False,False,False,0.65,0.1,True,False
+France,2017,2,FRA-2017-02,France Prototype Top Film 2017-02,Romance|Romance,36.31,48.94,True,False,False,story,synthetic_prototype,False,True,False,True,0.2,0.8,False,True
+France,2017,3,FRA-2017-03,France Prototype Top Film 2017-03,Romance|Musical,29.74,54.32,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+France,2017,4,FRA-2017-04,France Prototype Top Film 2017-04,Superhero|Thriller,98.67,176.0,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+France,2017,5,FRA-2017-05,France Prototype Top Film 2017-05,Thriller|Crime,84.54,210.24,False,True,False,spectacle,synthetic_prototype,True,False,False,False,0.45,0.3,False,False
+France,2017,6,FRA-2017-06,France Prototype Top Film 2017-06,Drama|Historical,21.89,28.14,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+France,2017,7,FRA-2017-07,France Prototype Top Film 2017-07,Superhero|Comedy,54.95,118.79,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+France,2017,8,FRA-2017-08,France Prototype Top Film 2017-08,Fantasy|Mystery,114.19,196.54,False,False,True,spectacle,synthetic_prototype,True,False,True,False,0.65,0.35,True,False
+France,2017,9,FRA-2017-09,France Prototype Top Film 2017-09,Action|Animation,68.06,120.51,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+France,2017,10,FRA-2017-10,France Prototype Top Film 2017-10,Independent|Animation,28.18,37.14,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+France,2017,11,FRA-2017-11,France Prototype Top Film 2017-11,Thriller|Adventure,96.24,191.98,True,False,True,spectacle,synthetic_prototype,True,False,False,False,0.7,0.15,True,False
+France,2017,12,FRA-2017-12,France Prototype Top Film 2017-12,Romance|Animation,26.61,38.78,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+France,2018,1,FRA-2018-01,France Prototype Top Film 2018-01,Fantasy|Fantasy,144.66,433.18,True,True,False,spectacle,synthetic_prototype,True,False,True,False,0.8,0.1,True,False
+France,2018,2,FRA-2018-02,France Prototype Top Film 2018-02,Romance|Comedy,5.0,8.82,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+France,2018,3,FRA-2018-03,France Prototype Top Film 2018-03,Independent|Comedy,21.37,38.76,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+France,2018,4,FRA-2018-04,France Prototype Top Film 2018-04,Drama|Drama,37.38,45.23,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+France,2018,5,FRA-2018-05,France Prototype Top Film 2018-05,Sci-Fi|Musical,109.85,267.7,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+France,2018,6,FRA-2018-06,France Prototype Top Film 2018-06,Historical|Romance,13.11,25.26,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+France,2018,7,FRA-2018-07,France Prototype Top Film 2018-07,Sci-Fi|Adventure,117.86,340.5,True,True,False,spectacle,synthetic_prototype,True,False,True,False,0.8,0.1,True,False
+France,2018,8,FRA-2018-08,France Prototype Top Film 2018-08,Romance|Drama,5.0,11.93,True,True,False,story,synthetic_prototype,False,True,False,True,0.35,0.65,False,True
+France,2018,9,FRA-2018-09,France Prototype Top Film 2018-09,Art House|Historical,19.01,20.36,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+France,2018,10,FRA-2018-10,France Prototype Top Film 2018-10,Sci-Fi|Mystery,107.24,246.48,True,True,False,spectacle,synthetic_prototype,True,False,False,False,0.65,0.1,True,False
+France,2018,11,FRA-2018-11,France Prototype Top Film 2018-11,Art House|Comedy,5.0,8.1,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+France,2018,12,FRA-2018-12,France Prototype Top Film 2018-12,Crime|Comedy,47.73,67.32,False,False,False,mixed,synthetic_prototype,False,False,False,False,0.0,0.55,False,False
+France,2019,1,FRA-2019-01,France Prototype Top Film 2019-01,Art House|Drama,5.0,10.34,False,True,False,story,synthetic_prototype,False,True,False,True,0.15,0.85,False,True
+France,2019,2,FRA-2019-02,France Prototype Top Film 2019-02,Romance|Animation,43.37,11.22,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+France,2019,3,FRA-2019-03,France Prototype Top Film 2019-03,Drama|Comedy,36.75,61.33,False,False,True,story,synthetic_prototype,False,True,False,True,0.2,0.9,False,True
+France,2019,4,FRA-2019-04,France Prototype Top Film 2019-04,Thriller|Mystery,107.43,165.27,False,True,True,spectacle,synthetic_prototype,True,False,False,False,0.65,0.2,True,False
+France,2019,5,FRA-2019-05,France Prototype Top Film 2019-05,Romance|Art House,22.16,31.67,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+France,2019,6,FRA-2019-06,France Prototype Top Film 2019-06,Fantasy|Mystery,64.82,155.5,True,False,True,spectacle,synthetic_prototype,True,False,False,False,0.7,0.15,True,False
+France,2019,7,FRA-2019-07,France Prototype Top Film 2019-07,Action|Comedy,69.82,174.99,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+France,2019,8,FRA-2019-08,France Prototype Top Film 2019-08,Superhero|Superhero,103.66,267.49,False,True,False,spectacle,synthetic_prototype,True,False,False,False,0.45,0.3,False,False
+France,2019,9,FRA-2019-09,France Prototype Top Film 2019-09,Superhero|Action,72.6,163.14,True,False,True,spectacle,synthetic_prototype,True,False,False,False,0.7,0.15,True,False
+France,2019,10,FRA-2019-10,France Prototype Top Film 2019-10,Adventure|Fantasy,112.92,232.38,True,True,False,spectacle,synthetic_prototype,True,False,False,False,0.65,0.1,True,False
+France,2019,11,FRA-2019-11,France Prototype Top Film 2019-11,Art House|Mystery,29.24,31.49,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+France,2019,12,FRA-2019-12,France Prototype Top Film 2019-12,Animation|Drama,65.17,54.92,False,False,False,mixed,synthetic_prototype,False,True,False,False,0.0,0.9,False,True
+France,2020,1,FRA-2020-01,France Prototype Top Film 2020-01,Sci-Fi|Mystery,96.68,225.27,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+France,2020,2,FRA-2020-02,France Prototype Top Film 2020-02,Romance|Crime,14.47,24.08,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+France,2020,3,FRA-2020-03,France Prototype Top Film 2020-03,Superhero|Thriller,112.97,224.14,True,False,True,spectacle,synthetic_prototype,True,False,False,False,0.7,0.15,True,False
+France,2020,4,FRA-2020-04,France Prototype Top Film 2020-04,Comedy|Comedy,80.33,82.56,True,False,False,mixed,synthetic_prototype,False,False,False,False,0.2,0.35,False,False
+France,2020,5,FRA-2020-05,France Prototype Top Film 2020-05,Historical|Independent,28.57,38.96,True,False,False,story,synthetic_prototype,False,True,False,True,0.2,0.8,False,True
+France,2020,6,FRA-2020-06,France Prototype Top Film 2020-06,Fantasy|Fantasy,70.06,130.76,True,False,False,spectacle,synthetic_prototype,True,False,False,False,0.5,0.25,False,False
+France,2020,7,FRA-2020-07,France Prototype Top Film 2020-07,Romance|Romance,33.85,34.69,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+France,2020,8,FRA-2020-08,France Prototype Top Film 2020-08,Romance|Comedy,6.26,9.43,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+France,2020,9,FRA-2020-09,France Prototype Top Film 2020-09,Romance|Crime,31.9,48.08,True,False,True,story,synthetic_prototype,False,True,False,True,0.4,0.7,False,True
+France,2020,10,FRA-2020-10,France Prototype Top Film 2020-10,Romance|Animation,28.94,34.49,True,False,False,story,synthetic_prototype,False,True,False,True,0.2,0.8,False,True
+France,2020,11,FRA-2020-11,France Prototype Top Film 2020-11,Thriller|Mystery,89.99,161.17,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+France,2020,12,FRA-2020-12,France Prototype Top Film 2020-12,Independent|Comedy,34.99,54.91,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+France,2021,1,FRA-2021-01,France Prototype Top Film 2021-01,Historical|Crime,12.61,16.72,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+France,2021,2,FRA-2021-02,France Prototype Top Film 2021-02,Comedy|Musical,61.66,100.73,False,False,False,mixed,synthetic_prototype,False,False,False,False,0.0,0.55,False,False
+France,2021,3,FRA-2021-03,France Prototype Top Film 2021-03,Drama|Historical,21.91,56.44,True,False,True,story,synthetic_prototype,False,True,False,True,0.4,0.7,False,True
+France,2021,4,FRA-2021-04,France Prototype Top Film 2021-04,Historical|Crime,40.33,72.14,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+France,2021,5,FRA-2021-05,France Prototype Top Film 2021-05,Romance|Mystery,23.2,36.79,False,False,True,story,synthetic_prototype,False,True,False,True,0.2,0.9,False,True
+France,2021,6,FRA-2021-06,France Prototype Top Film 2021-06,Mystery|Romance,74.83,103.79,False,False,False,mixed,synthetic_prototype,False,True,False,False,0.0,0.9,False,True
+France,2021,7,FRA-2021-07,France Prototype Top Film 2021-07,Superhero|Animation,64.02,147.19,True,False,False,spectacle,synthetic_prototype,True,False,False,False,0.5,0.25,False,False
+France,2021,8,FRA-2021-08,France Prototype Top Film 2021-08,Fantasy|Animation,42.58,108.08,True,True,False,spectacle,synthetic_prototype,True,False,False,True,0.65,0.2,True,False
+France,2021,9,FRA-2021-09,France Prototype Top Film 2021-09,Crime|Historical,34.55,36.46,False,False,False,mixed,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+France,2021,10,FRA-2021-10,France Prototype Top Film 2021-10,Superhero|Fantasy,71.31,142.91,True,True,False,spectacle,synthetic_prototype,True,False,False,False,0.65,0.1,True,False
+France,2021,11,FRA-2021-11,France Prototype Top Film 2021-11,Historical|Drama,31.48,29.64,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+France,2021,12,FRA-2021-12,France Prototype Top Film 2021-12,Romance|Mystery,29.54,25.58,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+France,2022,1,FRA-2022-01,France Prototype Top Film 2022-01,Drama|Independent,8.88,16.44,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+France,2022,2,FRA-2022-02,France Prototype Top Film 2022-02,Superhero|Thriller,56.96,151.55,True,False,False,spectacle,synthetic_prototype,True,False,False,False,0.5,0.25,False,False
+France,2022,3,FRA-2022-03,France Prototype Top Film 2022-03,Independent|Crime,30.95,67.34,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+France,2022,4,FRA-2022-04,France Prototype Top Film 2022-04,Adventure|Comedy,139.41,372.58,False,True,True,spectacle,synthetic_prototype,True,False,True,False,0.8,0.2,True,False
+France,2022,5,FRA-2022-05,France Prototype Top Film 2022-05,Adventure|Thriller,65.54,109.19,True,False,True,spectacle,synthetic_prototype,True,False,False,False,0.7,0.15,True,False
+France,2022,6,FRA-2022-06,France Prototype Top Film 2022-06,Superhero|Adventure,103.65,262.73,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+France,2022,7,FRA-2022-07,France Prototype Top Film 2022-07,Independent|Historical,19.26,22.28,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+France,2022,8,FRA-2022-08,France Prototype Top Film 2022-08,Adventure|Superhero,120.3,209.04,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+France,2022,9,FRA-2022-09,France Prototype Top Film 2022-09,Drama|Mystery,19.4,26.9,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+France,2022,10,FRA-2022-10,France Prototype Top Film 2022-10,Action|Mystery,87.08,154.52,False,True,True,spectacle,synthetic_prototype,True,False,False,False,0.65,0.2,True,False
+France,2022,11,FRA-2022-11,France Prototype Top Film 2022-11,Drama|Romance,6.95,6.97,False,True,False,story,synthetic_prototype,False,True,False,True,0.15,0.85,False,True
+France,2022,12,FRA-2022-12,France Prototype Top Film 2022-12,Art House|Musical,21.65,30.66,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+France,2023,1,FRA-2023-01,France Prototype Top Film 2023-01,Art House|Historical,18.82,23.22,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+France,2023,2,FRA-2023-02,France Prototype Top Film 2023-02,Thriller|Crime,111.75,253.56,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+France,2023,3,FRA-2023-03,France Prototype Top Film 2023-03,Fantasy|Action,76.6,214.82,False,False,True,spectacle,synthetic_prototype,True,False,False,False,0.5,0.35,False,False
+France,2023,4,FRA-2023-04,France Prototype Top Film 2023-04,Musical|Fantasy,55.94,76.94,False,False,False,mixed,synthetic_prototype,True,False,False,False,0.3,0.45,False,False
+France,2023,5,FRA-2023-05,France Prototype Top Film 2023-05,Thriller|Animation,76.05,193.54,False,True,True,spectacle,synthetic_prototype,True,False,False,False,0.65,0.2,True,False
+France,2023,6,FRA-2023-06,France Prototype Top Film 2023-06,Thriller|Mystery,95.1,203.75,True,True,False,spectacle,synthetic_prototype,True,False,False,False,0.65,0.1,True,False
+France,2023,7,FRA-2023-07,France Prototype Top Film 2023-07,Comedy|Superhero,31.94,64.66,False,False,False,mixed,synthetic_prototype,True,False,False,True,0.3,0.55,False,False
+France,2023,8,FRA-2023-08,France Prototype Top Film 2023-08,Fantasy|Fantasy,137.08,216.71,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False
+France,2023,9,FRA-2023-09,France Prototype Top Film 2023-09,Crime|Thriller,67.29,89.28,False,False,False,mixed,synthetic_prototype,True,False,False,False,0.3,0.45,False,False
+France,2023,10,FRA-2023-10,France Prototype Top Film 2023-10,Art House|Independent,19.5,24.28,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+France,2023,11,FRA-2023-11,France Prototype Top Film 2023-11,Thriller|Comedy,84.16,174.22,False,False,False,spectacle,synthetic_prototype,True,False,False,False,0.3,0.45,False,False
+France,2023,12,FRA-2023-12,France Prototype Top Film 2023-12,Action|Crime,128.63,140.06,False,True,False,spectacle,synthetic_prototype,True,False,True,False,0.6,0.3,True,False
+France,2024,1,FRA-2024-01,France Prototype Top Film 2024-01,Superhero|Crime,106.42,289.31,True,False,False,spectacle,synthetic_prototype,True,False,False,False,0.5,0.25,False,False
+France,2024,2,FRA-2024-02,France Prototype Top Film 2024-02,Historical|Mystery,28.66,52.48,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+France,2024,3,FRA-2024-03,France Prototype Top Film 2024-03,Animation|Comedy,64.52,87.91,False,False,True,mixed,synthetic_prototype,False,False,False,False,0.2,0.45,False,False
+France,2024,4,FRA-2024-04,France Prototype Top Film 2024-04,Historical|Art House,25.29,37.07,False,False,True,story,synthetic_prototype,False,True,False,True,0.2,0.9,False,True
+France,2024,5,FRA-2024-05,France Prototype Top Film 2024-05,Historical|Art House,32.11,49.12,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+France,2024,6,FRA-2024-06,France Prototype Top Film 2024-06,Superhero|Animation,102.65,259.34,False,True,False,spectacle,synthetic_prototype,True,False,False,False,0.45,0.3,False,False
+France,2024,7,FRA-2024-07,France Prototype Top Film 2024-07,Fantasy|Fantasy,145.44,388.66,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+France,2024,8,FRA-2024-08,France Prototype Top Film 2024-08,Romance|Mystery,26.89,34.16,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+France,2024,9,FRA-2024-09,France Prototype Top Film 2024-09,Adventure|Mystery,134.68,243.63,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+France,2024,10,FRA-2024-10,France Prototype Top Film 2024-10,Thriller|Comedy,125.57,199.48,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+France,2024,11,FRA-2024-11,France Prototype Top Film 2024-11,Fantasy|Adventure,129.28,284.67,False,False,True,spectacle,synthetic_prototype,True,False,True,False,0.65,0.35,True,False
+France,2024,12,FRA-2024-12,France Prototype Top Film 2024-12,Superhero|Action,85.85,124.89,True,True,False,spectacle,synthetic_prototype,True,False,False,False,0.65,0.1,True,False
+France,2025,1,FRA-2025-01,France Prototype Top Film 2025-01,Romance|Art House,49.63,100.65,False,False,False,story,synthetic_prototype,False,True,False,False,0.0,0.9,False,True
+France,2025,2,FRA-2025-02,France Prototype Top Film 2025-02,Sci-Fi|Thriller,57.0,169.82,False,True,True,spectacle,synthetic_prototype,True,False,False,False,0.65,0.2,True,False
+France,2025,3,FRA-2025-03,France Prototype Top Film 2025-03,Superhero|Comedy,141.32,493.11,True,True,False,spectacle,synthetic_prototype,True,False,True,False,0.8,0.1,True,False
+France,2025,4,FRA-2025-04,France Prototype Top Film 2025-04,Romance|Historical,11.11,22.78,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+France,2025,5,FRA-2025-05,France Prototype Top Film 2025-05,Thriller|Sci-Fi,78.18,189.27,True,False,True,spectacle,synthetic_prototype,True,False,False,False,0.7,0.15,True,False
+France,2025,6,FRA-2025-06,France Prototype Top Film 2025-06,Sci-Fi|Animation,82.33,218.13,True,False,True,spectacle,synthetic_prototype,True,False,False,False,0.7,0.15,True,False
+France,2025,7,FRA-2025-07,France Prototype Top Film 2025-07,Sci-Fi|Thriller,138.98,360.45,True,True,False,spectacle,synthetic_prototype,True,False,True,False,0.8,0.1,True,False
+France,2025,8,FRA-2025-08,France Prototype Top Film 2025-08,Romance|Comedy,26.29,50.07,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+France,2025,9,FRA-2025-09,France Prototype Top Film 2025-09,Art House|Animation,5.0,2.91,False,False,True,story,synthetic_prototype,False,True,False,True,0.2,0.9,False,True
+France,2025,10,FRA-2025-10,France Prototype Top Film 2025-10,Adventure|Action,97.19,184.34,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+France,2025,11,FRA-2025-11,France Prototype Top Film 2025-11,Fantasy|Comedy,64.33,169.57,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+France,2025,12,FRA-2025-12,France Prototype Top Film 2025-12,Action|Animation,73.63,118.28,True,False,True,spectacle,synthetic_prototype,True,False,False,False,0.7,0.15,True,False
+India,2015,1,IND-2015-01,India Prototype Top Film 2015-01,Sci-Fi|Crime,142.84,390.05,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+India,2015,2,IND-2015-02,India Prototype Top Film 2015-02,Mystery|Comedy,68.54,188.65,False,False,False,mixed,synthetic_prototype,False,False,False,False,0.0,0.55,False,False
+India,2015,3,IND-2015-03,India Prototype Top Film 2015-03,Animation|Crime,53.31,106.86,False,True,False,mixed,synthetic_prototype,False,False,False,False,0.15,0.4,False,False
+India,2015,4,IND-2015-04,India Prototype Top Film 2015-04,Thriller|Animation,199.53,683.33,True,True,False,spectacle,synthetic_prototype,True,False,True,False,0.8,0.1,True,False
+India,2015,5,IND-2015-05,India Prototype Top Film 2015-05,Historical|Crime,39.28,69.79,False,True,False,story,synthetic_prototype,False,True,False,True,0.15,0.85,False,True
+India,2015,6,IND-2015-06,India Prototype Top Film 2015-06,Historical|Independent,49.49,81.99,False,False,False,story,synthetic_prototype,False,True,False,False,0.0,0.9,False,True
+India,2015,7,IND-2015-07,India Prototype Top Film 2015-07,Adventure|Superhero,121.12,306.87,False,True,True,spectacle,synthetic_prototype,True,False,True,False,0.8,0.2,True,False
+India,2015,8,IND-2015-08,India Prototype Top Film 2015-08,Thriller|Musical,144.36,216.58,False,True,False,spectacle,synthetic_prototype,True,False,True,False,0.6,0.3,True,False
+India,2015,9,IND-2015-09,India Prototype Top Film 2015-09,Thriller|Action,120.89,230.17,False,False,True,spectacle,synthetic_prototype,True,False,True,False,0.65,0.35,True,False
+India,2015,10,IND-2015-10,India Prototype Top Film 2015-10,Art House|Historical,36.51,36.3,True,False,False,story,synthetic_prototype,False,True,False,True,0.2,0.8,False,True
+India,2015,11,IND-2015-11,India Prototype Top Film 2015-11,Superhero|Adventure,173.64,365.89,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+India,2015,12,IND-2015-12,India Prototype Top Film 2015-12,Musical|Animation,39.9,47.12,False,False,False,mixed,synthetic_prototype,False,False,False,True,0.0,0.65,False,True
+India,2016,1,IND-2016-01,India Prototype Top Film 2016-01,Sci-Fi|Animation,23.82,64.95,True,True,True,spectacle,synthetic_prototype,True,False,False,True,0.85,0.1,True,False
+India,2016,2,IND-2016-02,India Prototype Top Film 2016-02,Independent|Comedy,60.23,66.49,False,False,False,story,synthetic_prototype,False,True,False,False,0.0,0.9,False,True
+India,2016,3,IND-2016-03,India Prototype Top Film 2016-03,Superhero|Thriller,195.37,577.71,True,True,False,spectacle,synthetic_prototype,True,False,True,False,0.8,0.1,True,False
+India,2016,4,IND-2016-04,India Prototype Top Film 2016-04,Historical|Drama,68.05,114.14,False,False,False,story,synthetic_prototype,False,True,False,False,0.0,0.9,False,True
+India,2016,5,IND-2016-05,India Prototype Top Film 2016-05,Art House|Animation,30.71,52.5,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+India,2016,6,IND-2016-06,India Prototype Top Film 2016-06,Independent|Independent,24.06,27.67,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+India,2016,7,IND-2016-07,India Prototype Top Film 2016-07,Animation|Superhero,93.37,190.13,False,False,True,mixed,synthetic_prototype,True,False,False,False,0.5,0.35,False,False
+India,2016,8,IND-2016-08,India Prototype Top Film 2016-08,Historical|Musical,28.86,35.62,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+India,2016,9,IND-2016-09,India Prototype Top Film 2016-09,Superhero|Animation,143.99,384.32,False,True,False,spectacle,synthetic_prototype,True,False,True,False,0.6,0.3,True,False
+India,2016,10,IND-2016-10,India Prototype Top Film 2016-10,Sci-Fi|Thriller,86.52,176.52,True,True,False,spectacle,synthetic_prototype,True,False,False,False,0.65,0.1,True,False
+India,2016,11,IND-2016-11,India Prototype Top Film 2016-11,Romance|Independent,26.6,42.49,True,False,False,story,synthetic_prototype,False,True,False,True,0.2,0.8,False,True
+India,2016,12,IND-2016-12,India Prototype Top Film 2016-12,Musical|Animation,41.42,49.8,False,False,False,mixed,synthetic_prototype,False,False,False,True,0.0,0.65,False,True
+India,2017,1,IND-2017-01,India Prototype Top Film 2017-01,Mystery|Mystery,56.0,147.41,False,False,False,mixed,synthetic_prototype,False,False,False,False,0.0,0.55,False,False
+India,2017,2,IND-2017-02,India Prototype Top Film 2017-02,Superhero|Musical,137.37,409.12,False,False,True,spectacle,synthetic_prototype,True,False,True,False,0.65,0.35,True,False
+India,2017,3,IND-2017-03,India Prototype Top Film 2017-03,Thriller|Animation,105.93,311.99,True,True,False,spectacle,synthetic_prototype,True,False,False,False,0.65,0.1,True,False
+India,2017,4,IND-2017-04,India Prototype Top Film 2017-04,Sci-Fi|Adventure,141.59,496.26,False,False,True,spectacle,synthetic_prototype,True,False,True,False,0.65,0.35,True,False
+India,2017,5,IND-2017-05,India Prototype Top Film 2017-05,Drama|Historical,64.26,74.41,False,False,False,story,synthetic_prototype,False,True,False,False,0.0,0.9,False,True
+India,2017,6,IND-2017-06,India Prototype Top Film 2017-06,Drama|Independent,20.34,23.09,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+India,2017,7,IND-2017-07,India Prototype Top Film 2017-07,Sci-Fi|Sci-Fi,92.26,174.49,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+India,2017,8,IND-2017-08,India Prototype Top Film 2017-08,Thriller|Comedy,147.62,405.35,False,False,True,spectacle,synthetic_prototype,True,False,True,False,0.65,0.35,True,False
+India,2017,9,IND-2017-09,India Prototype Top Film 2017-09,Superhero|Adventure,227.1,453.84,False,True,True,spectacle,synthetic_prototype,True,False,True,False,0.8,0.2,True,False
+India,2017,10,IND-2017-10,India Prototype Top Film 2017-10,Thriller|Mystery,104.27,217.66,False,False,True,spectacle,synthetic_prototype,True,False,False,False,0.5,0.35,False,False
+India,2017,11,IND-2017-11,India Prototype Top Film 2017-11,Art House|Art House,36.48,41.56,False,False,True,story,synthetic_prototype,False,True,False,True,0.2,0.9,False,True
+India,2017,12,IND-2017-12,India Prototype Top Film 2017-12,Animation|Fantasy,60.45,80.15,False,False,False,mixed,synthetic_prototype,True,False,False,False,0.3,0.45,False,False
+India,2018,1,IND-2018-01,India Prototype Top Film 2018-01,Sci-Fi|Mystery,87.82,242.84,True,False,False,spectacle,synthetic_prototype,True,False,False,False,0.5,0.25,False,False
+India,2018,2,IND-2018-02,India Prototype Top Film 2018-02,Thriller|Animation,146.55,270.82,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+India,2018,3,IND-2018-03,India Prototype Top Film 2018-03,Comedy|Animation,47.09,80.79,False,False,False,mixed,synthetic_prototype,False,False,False,True,0.0,0.65,False,True
+India,2018,4,IND-2018-04,India Prototype Top Film 2018-04,Romance|Musical,52.62,116.48,False,False,False,story,synthetic_prototype,False,True,False,False,0.0,0.9,False,True
+India,2018,5,IND-2018-05,India Prototype Top Film 2018-05,Superhero|Thriller,138.65,332.32,False,True,True,spectacle,synthetic_prototype,True,False,True,False,0.8,0.2,True,False
+India,2018,6,IND-2018-06,India Prototype Top Film 2018-06,Adventure|Mystery,134.78,397.82,False,False,False,spectacle,synthetic_prototype,True,False,True,False,0.45,0.45,False,False
+India,2018,7,IND-2018-07,India Prototype Top Film 2018-07,Sci-Fi|Mystery,191.15,449.33,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+India,2018,8,IND-2018-08,India Prototype Top Film 2018-08,Romance|Art House,60.71,70.19,True,False,False,story,synthetic_prototype,False,True,False,False,0.2,0.7,False,True
+India,2018,9,IND-2018-09,India Prototype Top Film 2018-09,Independent|Crime,25.23,47.65,True,False,True,story,synthetic_prototype,False,True,False,True,0.4,0.7,False,True
+India,2018,10,IND-2018-10,India Prototype Top Film 2018-10,Sci-Fi|Crime,111.71,247.69,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+India,2018,11,IND-2018-11,India Prototype Top Film 2018-11,Action|Animation,137.26,249.2,True,True,False,spectacle,synthetic_prototype,True,False,True,False,0.8,0.1,True,False
+India,2018,12,IND-2018-12,India Prototype Top Film 2018-12,Drama|Comedy,5.0,6.21,False,False,True,story,synthetic_prototype,False,True,False,True,0.2,0.9,False,True
+India,2019,1,IND-2019-01,India Prototype Top Film 2019-01,Action|Action,199.53,504.38,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False
+India,2019,2,IND-2019-02,India Prototype Top Film 2019-02,Thriller|Mystery,92.0,225.48,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+India,2019,3,IND-2019-03,India Prototype Top Film 2019-03,Superhero|Musical,176.84,453.91,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+India,2019,4,IND-2019-04,India Prototype Top Film 2019-04,Art House|Mystery,37.75,68.79,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+India,2019,5,IND-2019-05,India Prototype Top Film 2019-05,Romance|Art House,37.92,27.01,True,False,False,story,synthetic_prototype,False,True,False,True,0.2,0.8,False,True
+India,2019,6,IND-2019-06,India Prototype Top Film 2019-06,Fantasy|Superhero,69.8,152.51,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+India,2019,7,IND-2019-07,India Prototype Top Film 2019-07,Fantasy|Action,198.52,292.44,False,False,True,spectacle,synthetic_prototype,True,False,True,False,0.65,0.35,True,False
+India,2019,8,IND-2019-08,India Prototype Top Film 2019-08,Thriller|Action,95.62,167.25,True,True,False,spectacle,synthetic_prototype,True,False,False,False,0.65,0.1,True,False
+India,2019,9,IND-2019-09,India Prototype Top Film 2019-09,Superhero|Crime,205.42,429.66,False,False,True,spectacle,synthetic_prototype,True,False,True,False,0.65,0.35,True,False
+India,2019,10,IND-2019-10,India Prototype Top Film 2019-10,Superhero|Adventure,157.78,265.66,True,False,False,spectacle,synthetic_prototype,True,False,True,False,0.65,0.25,True,False
+India,2019,11,IND-2019-11,India Prototype Top Film 2019-11,Action|Superhero,217.09,415.0,False,False,False,spectacle,synthetic_prototype,True,False,True,False,0.45,0.45,False,False
+India,2019,12,IND-2019-12,India Prototype Top Film 2019-12,Sci-Fi|Musical,184.61,322.77,True,False,False,spectacle,synthetic_prototype,True,False,True,False,0.65,0.25,True,False
+India,2020,1,IND-2020-01,India Prototype Top Film 2020-01,Art House|Animation,36.38,57.1,False,True,False,story,synthetic_prototype,False,True,False,True,0.15,0.85,False,True
+India,2020,2,IND-2020-02,India Prototype Top Film 2020-02,Independent|Art House,33.88,76.42,True,True,False,story,synthetic_prototype,False,True,False,True,0.35,0.65,False,True
+India,2020,3,IND-2020-03,India Prototype Top Film 2020-03,Sci-Fi|Superhero,231.11,583.3,False,True,False,spectacle,synthetic_prototype,True,False,True,False,0.6,0.3,True,False
+India,2020,4,IND-2020-04,India Prototype Top Film 2020-04,Adventure|Mystery,125.87,255.56,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+India,2020,5,IND-2020-05,India Prototype Top Film 2020-05,Mystery|Drama,81.36,107.77,False,False,True,mixed,synthetic_prototype,False,True,False,False,0.2,0.8,False,True
+India,2020,6,IND-2020-06,India Prototype Top Film 2020-06,Fantasy|Animation,126.03,302.8,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False
+India,2020,7,IND-2020-07,India Prototype Top Film 2020-07,Thriller|Action,142.22,367.47,False,False,True,spectacle,synthetic_prototype,True,False,True,False,0.65,0.35,True,False
+India,2020,8,IND-2020-08,India Prototype Top Film 2020-08,Sci-Fi|Sci-Fi,80.42,172.39,True,False,True,spectacle,synthetic_prototype,True,False,False,False,0.7,0.15,True,False
+India,2020,9,IND-2020-09,India Prototype Top Film 2020-09,Adventure|Fantasy,187.24,354.85,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+India,2020,10,IND-2020-10,India Prototype Top Film 2020-10,Action|Animation,153.16,319.78,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+India,2020,11,IND-2020-11,India Prototype Top Film 2020-11,Thriller|Action,136.9,239.26,False,True,False,spectacle,synthetic_prototype,True,False,True,False,0.6,0.3,True,False
+India,2020,12,IND-2020-12,India Prototype Top Film 2020-12,Sci-Fi|Fantasy,140.62,281.5,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+India,2021,1,IND-2021-01,India Prototype Top Film 2021-01,Adventure|Crime,137.84,382.18,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False
+India,2021,2,IND-2021-02,India Prototype Top Film 2021-02,Art House|Romance,61.6,69.64,False,False,False,story,synthetic_prototype,False,True,False,False,0.0,0.9,False,True
+India,2021,3,IND-2021-03,India Prototype Top Film 2021-03,Fantasy|Adventure,168.26,499.17,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+India,2021,4,IND-2021-04,India Prototype Top Film 2021-04,Fantasy|Adventure,172.09,475.8,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+India,2021,5,IND-2021-05,India Prototype Top Film 2021-05,Superhero|Animation,198.55,457.45,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+India,2021,6,IND-2021-06,India Prototype Top Film 2021-06,Sci-Fi|Fantasy,185.16,351.03,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False
+India,2021,7,IND-2021-07,India Prototype Top Film 2021-07,Romance|Art House,20.83,25.66,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+India,2021,8,IND-2021-08,India Prototype Top Film 2021-08,Thriller|Musical,163.41,363.79,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False
+India,2021,9,IND-2021-09,India Prototype Top Film 2021-09,Drama|Romance,39.66,59.98,False,False,True,story,synthetic_prototype,False,True,False,True,0.2,0.9,False,True
+India,2021,10,IND-2021-10,India Prototype Top Film 2021-10,Action|Fantasy,130.38,227.58,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False
+India,2021,11,IND-2021-11,India Prototype Top Film 2021-11,Fantasy|Superhero,189.13,317.22,True,False,False,spectacle,synthetic_prototype,True,False,True,False,0.65,0.25,True,False
+India,2021,12,IND-2021-12,India Prototype Top Film 2021-12,Sci-Fi|Sci-Fi,186.07,387.01,True,True,False,spectacle,synthetic_prototype,True,False,True,False,0.8,0.1,True,False
+India,2022,1,IND-2022-01,India Prototype Top Film 2022-01,Art House|Crime,24.1,56.56,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+India,2022,2,IND-2022-02,India Prototype Top Film 2022-02,Fantasy|Crime,63.98,125.12,True,False,True,spectacle,synthetic_prototype,True,False,False,False,0.7,0.15,True,False
+India,2022,3,IND-2022-03,India Prototype Top Film 2022-03,Independent|Independent,22.89,32.24,False,False,True,story,synthetic_prototype,False,True,False,True,0.2,0.9,False,True
+India,2022,4,IND-2022-04,India Prototype Top Film 2022-04,Fantasy|Adventure,107.71,263.78,True,False,True,spectacle,synthetic_prototype,True,False,False,False,0.7,0.15,True,False
+India,2022,5,IND-2022-05,India Prototype Top Film 2022-05,Fantasy|Adventure,134.66,281.63,True,True,False,spectacle,synthetic_prototype,True,False,True,False,0.8,0.1,True,False
+India,2022,6,IND-2022-06,India Prototype Top Film 2022-06,Art House|Drama,5.0,6.72,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+India,2022,7,IND-2022-07,India Prototype Top Film 2022-07,Thriller|Sci-Fi,118.58,230.56,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+India,2022,8,IND-2022-08,India Prototype Top Film 2022-08,Thriller|Action,155.95,245.03,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+India,2022,9,IND-2022-09,India Prototype Top Film 2022-09,Fantasy|Mystery,141.85,320.69,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+India,2022,10,IND-2022-10,India Prototype Top Film 2022-10,Historical|Mystery,55.64,88.58,False,False,False,story,synthetic_prototype,False,True,False,False,0.0,0.9,False,True
+India,2022,11,IND-2022-11,India Prototype Top Film 2022-11,Adventure|Thriller,192.84,410.1,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False
+India,2022,12,IND-2022-12,India Prototype Top Film 2022-12,Mystery|Romance,80.28,92.88,False,False,False,mixed,synthetic_prototype,False,True,False,False,0.0,0.9,False,True
+India,2023,1,IND-2023-01,India Prototype Top Film 2023-01,Action|Action,113.76,332.99,False,False,True,spectacle,synthetic_prototype,True,False,False,False,0.5,0.35,False,False
+India,2023,2,IND-2023-02,India Prototype Top Film 2023-02,Superhero|Musical,184.83,509.56,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False
+India,2023,3,IND-2023-03,India Prototype Top Film 2023-03,Drama|Independent,26.23,28.61,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+India,2023,4,IND-2023-04,India Prototype Top Film 2023-04,Action|Adventure,165.08,321.19,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+India,2023,5,IND-2023-05,India Prototype Top Film 2023-05,Superhero|Fantasy,115.15,231.91,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False
+India,2023,6,IND-2023-06,India Prototype Top Film 2023-06,Action|Comedy,131.26,342.87,True,False,False,spectacle,synthetic_prototype,True,False,True,False,0.65,0.25,True,False
+India,2023,7,IND-2023-07,India Prototype Top Film 2023-07,Sci-Fi|Crime,151.19,309.07,True,True,False,spectacle,synthetic_prototype,True,False,True,False,0.8,0.1,True,False
+India,2023,8,IND-2023-08,India Prototype Top Film 2023-08,Art House|Musical,14.02,24.16,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+India,2023,9,IND-2023-09,India Prototype Top Film 2023-09,Action|Comedy,173.65,338.81,False,False,True,spectacle,synthetic_prototype,True,False,True,False,0.65,0.35,True,False
+India,2023,10,IND-2023-10,India Prototype Top Film 2023-10,Adventure|Thriller,141.91,343.14,False,True,False,spectacle,synthetic_prototype,True,False,True,False,0.6,0.3,True,False
+India,2023,11,IND-2023-11,India Prototype Top Film 2023-11,Thriller|Action,99.59,212.36,False,True,True,spectacle,synthetic_prototype,True,False,False,False,0.65,0.2,True,False
+India,2023,12,IND-2023-12,India Prototype Top Film 2023-12,Adventure|Action,131.59,222.63,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+India,2024,1,IND-2024-01,India Prototype Top Film 2024-01,Art House|Independent,31.66,64.82,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+India,2024,2,IND-2024-02,India Prototype Top Film 2024-02,Action|Animation,236.04,507.29,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+India,2024,3,IND-2024-03,India Prototype Top Film 2024-03,Thriller|Mystery,163.78,343.93,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+India,2024,4,IND-2024-04,India Prototype Top Film 2024-04,Romance|Animation,25.68,57.22,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+India,2024,5,IND-2024-05,India Prototype Top Film 2024-05,Sci-Fi|Adventure,112.19,238.28,True,True,False,spectacle,synthetic_prototype,True,False,False,False,0.65,0.1,True,False
+India,2024,6,IND-2024-06,India Prototype Top Film 2024-06,Fantasy|Adventure,100.99,291.11,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+India,2024,7,IND-2024-07,India Prototype Top Film 2024-07,Adventure|Action,204.97,482.65,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False
+India,2024,8,IND-2024-08,India Prototype Top Film 2024-08,Art House|Romance,38.74,43.51,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+India,2024,9,IND-2024-09,India Prototype Top Film 2024-09,Adventure|Comedy,124.77,280.74,True,True,False,spectacle,synthetic_prototype,True,False,True,False,0.8,0.1,True,False
+India,2024,10,IND-2024-10,India Prototype Top Film 2024-10,Fantasy|Comedy,129.49,269.13,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False
+India,2024,11,IND-2024-11,India Prototype Top Film 2024-11,Romance|Historical,5.0,3.19,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+India,2024,12,IND-2024-12,India Prototype Top Film 2024-12,Romance|Comedy,42.86,59.1,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+India,2025,1,IND-2025-01,India Prototype Top Film 2025-01,Thriller|Musical,117.74,308.74,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+India,2025,2,IND-2025-02,India Prototype Top Film 2025-02,Thriller|Comedy,201.89,608.02,False,True,True,spectacle,synthetic_prototype,True,False,True,False,0.8,0.2,True,False
+India,2025,3,IND-2025-03,India Prototype Top Film 2025-03,Drama|Musical,44.55,57.83,True,False,False,story,synthetic_prototype,False,True,False,True,0.2,0.8,False,True
+India,2025,4,IND-2025-04,India Prototype Top Film 2025-04,Fantasy|Animation,119.04,280.75,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+India,2025,5,IND-2025-05,India Prototype Top Film 2025-05,Superhero|Crime,152.1,323.28,False,False,True,spectacle,synthetic_prototype,True,False,True,False,0.65,0.35,True,False
+India,2025,6,IND-2025-06,India Prototype Top Film 2025-06,Thriller|Mystery,113.32,212.94,False,True,True,spectacle,synthetic_prototype,True,False,False,False,0.65,0.2,True,False
+India,2025,7,IND-2025-07,India Prototype Top Film 2025-07,Sci-Fi|Superhero,185.61,427.06,True,True,False,spectacle,synthetic_prototype,True,False,True,False,0.8,0.1,True,False
+India,2025,8,IND-2025-08,India Prototype Top Film 2025-08,Romance|Animation,49.76,81.15,False,False,False,story,synthetic_prototype,False,True,False,False,0.0,0.9,False,True
+India,2025,9,IND-2025-09,India Prototype Top Film 2025-09,Action|Action,207.57,359.83,False,True,True,spectacle,synthetic_prototype,True,False,True,False,0.8,0.2,True,False
+India,2025,10,IND-2025-10,India Prototype Top Film 2025-10,Action|Sci-Fi,62.16,117.3,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+India,2025,11,IND-2025-11,India Prototype Top Film 2025-11,Art House|Historical,28.3,33.98,True,False,False,story,synthetic_prototype,False,True,False,True,0.2,0.8,False,True
+India,2025,12,IND-2025-12,India Prototype Top Film 2025-12,Superhero|Action,130.56,205.91,False,False,False,spectacle,synthetic_prototype,True,False,True,False,0.45,0.45,False,False
+Japan,2015,1,JAP-2015-01,Japan Prototype Top Film 2015-01,Superhero|Animation,138.66,319.72,False,True,True,spectacle,synthetic_prototype,True,False,True,False,0.8,0.2,True,False
+Japan,2015,2,JAP-2015-02,Japan Prototype Top Film 2015-02,Mystery|Fantasy,54.04,106.03,True,False,False,mixed,synthetic_prototype,True,False,False,False,0.5,0.25,False,False
+Japan,2015,3,JAP-2015-03,Japan Prototype Top Film 2015-03,Thriller|Mystery,108.35,233.42,True,True,False,spectacle,synthetic_prototype,True,False,False,False,0.65,0.1,True,False
+Japan,2015,4,JAP-2015-04,Japan Prototype Top Film 2015-04,Art House|Art House,41.86,51.88,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+Japan,2015,5,JAP-2015-05,Japan Prototype Top Film 2015-05,Historical|Independent,25.26,32.3,True,True,False,story,synthetic_prototype,False,True,False,True,0.35,0.65,False,True
+Japan,2015,6,JAP-2015-06,Japan Prototype Top Film 2015-06,Comedy|Sci-Fi,96.71,131.72,False,True,False,mixed,synthetic_prototype,True,False,False,False,0.45,0.3,False,False
+Japan,2015,7,JAP-2015-07,Japan Prototype Top Film 2015-07,Thriller|Musical,114.04,318.03,False,True,True,spectacle,synthetic_prototype,True,False,True,False,0.8,0.2,True,False
+Japan,2015,8,JAP-2015-08,Japan Prototype Top Film 2015-08,Adventure|Sci-Fi,101.46,165.22,False,False,True,spectacle,synthetic_prototype,True,False,False,False,0.5,0.35,False,False
+Japan,2015,9,JAP-2015-09,Japan Prototype Top Film 2015-09,Crime|Comedy,51.61,64.05,False,False,False,mixed,synthetic_prototype,False,False,False,False,0.0,0.55,False,False
+Japan,2015,10,JAP-2015-10,Japan Prototype Top Film 2015-10,Drama|Mystery,49.43,63.38,False,False,False,story,synthetic_prototype,False,True,False,False,0.0,0.9,False,True
+Japan,2015,11,JAP-2015-11,Japan Prototype Top Film 2015-11,Fantasy|Adventure,94.59,185.55,True,False,False,spectacle,synthetic_prototype,True,False,False,False,0.5,0.25,False,False
+Japan,2015,12,JAP-2015-12,Japan Prototype Top Film 2015-12,Comedy|Crime,50.3,56.45,False,False,True,mixed,synthetic_prototype,False,False,False,False,0.2,0.45,False,False
+Japan,2016,1,JAP-2016-01,Japan Prototype Top Film 2016-01,Art House|Romance,36.13,27.84,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+Japan,2016,2,JAP-2016-02,Japan Prototype Top Film 2016-02,Romance|Romance,29.03,35.98,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+Japan,2016,3,JAP-2016-03,Japan Prototype Top Film 2016-03,Superhero|Crime,143.15,392.9,False,False,False,spectacle,synthetic_prototype,True,False,True,False,0.45,0.45,False,False
+Japan,2016,4,JAP-2016-04,Japan Prototype Top Film 2016-04,Animation|Comedy,70.1,110.45,False,False,False,mixed,synthetic_prototype,False,False,False,False,0.0,0.55,False,False
+Japan,2016,5,JAP-2016-05,Japan Prototype Top Film 2016-05,Drama|Crime,35.14,60.55,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+Japan,2016,6,JAP-2016-06,Japan Prototype Top Film 2016-06,Sci-Fi|Adventure,71.83,169.33,True,True,False,spectacle,synthetic_prototype,True,False,False,False,0.65,0.1,True,False
+Japan,2016,7,JAP-2016-07,Japan Prototype Top Film 2016-07,Fantasy|Superhero,122.19,216.93,True,True,False,spectacle,synthetic_prototype,True,False,True,False,0.8,0.1,True,False
+Japan,2016,8,JAP-2016-08,Japan Prototype Top Film 2016-08,Thriller|Thriller,160.63,311.11,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False
+Japan,2016,9,JAP-2016-09,Japan Prototype Top Film 2016-09,Independent|Comedy,50.83,69.38,False,False,False,story,synthetic_prototype,False,True,False,False,0.0,0.9,False,True
+Japan,2016,10,JAP-2016-10,Japan Prototype Top Film 2016-10,Independent|Romance,28.58,51.11,True,False,False,story,synthetic_prototype,False,True,False,True,0.2,0.8,False,True
+Japan,2016,11,JAP-2016-11,Japan Prototype Top Film 2016-11,Adventure|Fantasy,141.31,337.38,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+Japan,2016,12,JAP-2016-12,Japan Prototype Top Film 2016-12,Action|Fantasy,75.86,167.55,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+Japan,2017,1,JAP-2017-01,Japan Prototype Top Film 2017-01,Romance|Mystery,41.07,52.59,False,True,False,story,synthetic_prototype,False,True,False,True,0.15,0.85,False,True
+Japan,2017,2,JAP-2017-02,Japan Prototype Top Film 2017-02,Sci-Fi|Animation,129.75,184.86,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+Japan,2017,3,JAP-2017-03,Japan Prototype Top Film 2017-03,Drama|Drama,43.44,78.66,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+Japan,2017,4,JAP-2017-04,Japan Prototype Top Film 2017-04,Romance|Romance,10.72,17.17,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+Japan,2017,5,JAP-2017-05,Japan Prototype Top Film 2017-05,Art House|Art House,27.97,48.38,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+Japan,2017,6,JAP-2017-06,Japan Prototype Top Film 2017-06,Musical|Adventure,56.07,98.45,False,False,False,mixed,synthetic_prototype,True,False,False,False,0.3,0.45,False,False
+Japan,2017,7,JAP-2017-07,Japan Prototype Top Film 2017-07,Action|Mystery,152.75,252.51,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+Japan,2017,8,JAP-2017-08,Japan Prototype Top Film 2017-08,Crime|Action,70.74,166.09,False,True,False,mixed,synthetic_prototype,True,False,False,False,0.45,0.3,False,False
+Japan,2017,9,JAP-2017-09,Japan Prototype Top Film 2017-09,Historical|Animation,40.81,41.88,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+Japan,2017,10,JAP-2017-10,Japan Prototype Top Film 2017-10,Independent|Crime,37.33,50.08,True,False,False,story,synthetic_prototype,False,True,False,True,0.2,0.8,False,True
+Japan,2017,11,JAP-2017-11,Japan Prototype Top Film 2017-11,Adventure|Superhero,144.88,209.8,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+Japan,2017,12,JAP-2017-12,Japan Prototype Top Film 2017-12,Superhero|Crime,155.63,282.68,False,False,False,spectacle,synthetic_prototype,True,False,True,False,0.45,0.45,False,False
+Japan,2018,1,JAP-2018-01,Japan Prototype Top Film 2018-01,Thriller|Adventure,109.6,288.71,True,False,True,spectacle,synthetic_prototype,True,False,False,False,0.7,0.15,True,False
+Japan,2018,2,JAP-2018-02,Japan Prototype Top Film 2018-02,Drama|Musical,11.36,20.17,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+Japan,2018,3,JAP-2018-03,Japan Prototype Top Film 2018-03,Adventure|Superhero,157.8,350.17,True,False,False,spectacle,synthetic_prototype,True,False,True,False,0.65,0.25,True,False
+Japan,2018,4,JAP-2018-04,Japan Prototype Top Film 2018-04,Action|Action,172.0,352.38,True,False,False,spectacle,synthetic_prototype,True,False,True,False,0.65,0.25,True,False
+Japan,2018,5,JAP-2018-05,Japan Prototype Top Film 2018-05,Independent|Mystery,31.9,43.56,False,False,True,story,synthetic_prototype,False,True,False,True,0.2,0.9,False,True
+Japan,2018,6,JAP-2018-06,Japan Prototype Top Film 2018-06,Thriller|Comedy,119.26,401.11,True,True,False,spectacle,synthetic_prototype,True,False,True,False,0.8,0.1,True,False
+Japan,2018,7,JAP-2018-07,Japan Prototype Top Film 2018-07,Superhero|Thriller,142.87,287.17,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+Japan,2018,8,JAP-2018-08,Japan Prototype Top Film 2018-08,Animation|Musical,89.42,132.16,False,False,False,mixed,synthetic_prototype,False,False,False,False,0.0,0.55,False,False
+Japan,2018,9,JAP-2018-09,Japan Prototype Top Film 2018-09,Animation|Fantasy,32.02,42.38,False,False,False,mixed,synthetic_prototype,True,False,False,True,0.3,0.55,False,False
+Japan,2018,10,JAP-2018-10,Japan Prototype Top Film 2018-10,Historical|Comedy,26.66,29.87,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+Japan,2018,11,JAP-2018-11,Japan Prototype Top Film 2018-11,Thriller|Adventure,118.87,201.34,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False
+Japan,2018,12,JAP-2018-12,Japan Prototype Top Film 2018-12,Historical|Crime,22.03,24.27,True,False,False,story,synthetic_prototype,False,True,False,True,0.2,0.8,False,True
+Japan,2019,1,JAP-2019-01,Japan Prototype Top Film 2019-01,Drama|Animation,17.68,19.76,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+Japan,2019,2,JAP-2019-02,Japan Prototype Top Film 2019-02,Comedy|Fantasy,82.78,88.9,False,False,False,mixed,synthetic_prototype,True,False,False,False,0.3,0.45,False,False
+Japan,2019,3,JAP-2019-03,Japan Prototype Top Film 2019-03,Superhero|Mystery,91.29,199.44,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+Japan,2019,4,JAP-2019-04,Japan Prototype Top Film 2019-04,Romance|Comedy,23.38,41.36,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+Japan,2019,5,JAP-2019-05,Japan Prototype Top Film 2019-05,Crime|Comedy,72.27,125.64,False,False,False,mixed,synthetic_prototype,False,False,False,False,0.0,0.55,False,False
+Japan,2019,6,JAP-2019-06,Japan Prototype Top Film 2019-06,Adventure|Comedy,130.05,233.28,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+Japan,2019,7,JAP-2019-07,Japan Prototype Top Film 2019-07,Art House|Art House,75.5,118.9,True,False,False,story,synthetic_prototype,False,True,False,False,0.2,0.7,False,True
+Japan,2019,8,JAP-2019-08,Japan Prototype Top Film 2019-08,Independent|Drama,32.93,44.51,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+Japan,2019,9,JAP-2019-09,Japan Prototype Top Film 2019-09,Independent|Crime,48.69,68.6,True,False,False,story,synthetic_prototype,False,True,False,False,0.2,0.7,False,True
+Japan,2019,10,JAP-2019-10,Japan Prototype Top Film 2019-10,Superhero|Musical,68.18,97.93,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+Japan,2019,11,JAP-2019-11,Japan Prototype Top Film 2019-11,Thriller|Thriller,134.46,184.98,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False
+Japan,2019,12,JAP-2019-12,Japan Prototype Top Film 2019-12,Sci-Fi|Mystery,127.76,198.69,True,False,False,spectacle,synthetic_prototype,True,False,True,False,0.65,0.25,True,False
+Japan,2020,1,JAP-2020-01,Japan Prototype Top Film 2020-01,Independent|Historical,18.37,40.34,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+Japan,2020,2,JAP-2020-02,Japan Prototype Top Film 2020-02,Historical|Musical,37.92,56.08,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+Japan,2020,3,JAP-2020-03,Japan Prototype Top Film 2020-03,Romance|Comedy,36.5,70.47,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+Japan,2020,4,JAP-2020-04,Japan Prototype Top Film 2020-04,Adventure|Superhero,152.02,444.03,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+Japan,2020,5,JAP-2020-05,Japan Prototype Top Film 2020-05,Romance|Comedy,53.26,80.13,False,False,False,story,synthetic_prototype,False,True,False,False,0.0,0.9,False,True
+Japan,2020,6,JAP-2020-06,Japan Prototype Top Film 2020-06,Action|Thriller,85.73,209.07,True,False,False,spectacle,synthetic_prototype,True,False,False,False,0.5,0.25,False,False
+Japan,2020,7,JAP-2020-07,Japan Prototype Top Film 2020-07,Superhero|Musical,126.67,249.51,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+Japan,2020,8,JAP-2020-08,Japan Prototype Top Film 2020-08,Sci-Fi|Superhero,187.16,369.63,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+Japan,2020,9,JAP-2020-09,Japan Prototype Top Film 2020-09,Musical|Comedy,88.42,150.56,False,False,False,mixed,synthetic_prototype,False,False,False,False,0.0,0.55,False,False
+Japan,2020,10,JAP-2020-10,Japan Prototype Top Film 2020-10,Action|Musical,110.73,196.67,True,True,False,spectacle,synthetic_prototype,True,False,False,False,0.65,0.1,True,False
+Japan,2020,11,JAP-2020-11,Japan Prototype Top Film 2020-11,Drama|Romance,39.05,44.47,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+Japan,2020,12,JAP-2020-12,Japan Prototype Top Film 2020-12,Sci-Fi|Crime,91.2,198.17,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+Japan,2021,1,JAP-2021-01,Japan Prototype Top Film 2021-01,Sci-Fi|Sci-Fi,109.88,342.75,False,False,True,spectacle,synthetic_prototype,True,False,False,False,0.5,0.35,False,False
+Japan,2021,2,JAP-2021-02,Japan Prototype Top Film 2021-02,Superhero|Thriller,74.59,196.08,False,True,True,spectacle,synthetic_prototype,True,False,False,False,0.65,0.2,True,False
+Japan,2021,3,JAP-2021-03,Japan Prototype Top Film 2021-03,Fantasy|Adventure,114.91,231.94,True,False,False,spectacle,synthetic_prototype,True,False,True,False,0.65,0.25,True,False
+Japan,2021,4,JAP-2021-04,Japan Prototype Top Film 2021-04,Action|Action,138.92,331.78,False,False,True,spectacle,synthetic_prototype,True,False,True,False,0.65,0.35,True,False
+Japan,2021,5,JAP-2021-05,Japan Prototype Top Film 2021-05,Superhero|Action,132.64,310.84,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False
+Japan,2021,6,JAP-2021-06,Japan Prototype Top Film 2021-06,Drama|Drama,30.04,52.68,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+Japan,2021,7,JAP-2021-07,Japan Prototype Top Film 2021-07,Art House|Comedy,25.24,36.54,False,True,False,story,synthetic_prototype,False,True,False,True,0.15,0.85,False,True
+Japan,2021,8,JAP-2021-08,Japan Prototype Top Film 2021-08,Fantasy|Crime,93.36,206.96,True,False,False,spectacle,synthetic_prototype,True,False,False,False,0.5,0.25,False,False
+Japan,2021,9,JAP-2021-09,Japan Prototype Top Film 2021-09,Action|Action,143.37,320.38,False,False,False,spectacle,synthetic_prototype,True,False,True,False,0.45,0.45,False,False
+Japan,2021,10,JAP-2021-10,Japan Prototype Top Film 2021-10,Thriller|Adventure,63.53,113.33,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+Japan,2021,11,JAP-2021-11,Japan Prototype Top Film 2021-11,Romance|Crime,53.8,72.09,False,False,True,story,synthetic_prototype,False,True,False,False,0.2,0.8,False,True
+Japan,2021,12,JAP-2021-12,Japan Prototype Top Film 2021-12,Drama|Animation,27.69,45.19,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+Japan,2022,1,JAP-2022-01,Japan Prototype Top Film 2022-01,Romance|Mystery,13.94,27.11,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+Japan,2022,2,JAP-2022-02,Japan Prototype Top Film 2022-02,Sci-Fi|Action,89.27,204.4,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+Japan,2022,3,JAP-2022-03,Japan Prototype Top Film 2022-03,Adventure|Comedy,124.09,405.04,False,True,False,spectacle,synthetic_prototype,True,False,True,False,0.6,0.3,True,False
+Japan,2022,4,JAP-2022-04,Japan Prototype Top Film 2022-04,Sci-Fi|Comedy,85.48,168.95,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+Japan,2022,5,JAP-2022-05,Japan Prototype Top Film 2022-05,Historical|Independent,29.41,44.94,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+Japan,2022,6,JAP-2022-06,Japan Prototype Top Film 2022-06,Fantasy|Fantasy,127.96,208.61,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False
+Japan,2022,7,JAP-2022-07,Japan Prototype Top Film 2022-07,Independent|Art House,52.33,61.53,False,False,False,story,synthetic_prototype,False,True,False,False,0.0,0.9,False,True
+Japan,2022,8,JAP-2022-08,Japan Prototype Top Film 2022-08,Fantasy|Action,65.03,183.75,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+Japan,2022,9,JAP-2022-09,Japan Prototype Top Film 2022-09,Art House|Mystery,33.9,31.17,False,True,False,story,synthetic_prototype,False,True,False,True,0.15,0.85,False,True
+Japan,2022,10,JAP-2022-10,Japan Prototype Top Film 2022-10,Fantasy|Mystery,184.84,364.22,False,False,True,spectacle,synthetic_prototype,True,False,True,False,0.65,0.35,True,False
+Japan,2022,11,JAP-2022-11,Japan Prototype Top Film 2022-11,Adventure|Sci-Fi,136.27,256.69,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False
+Japan,2022,12,JAP-2022-12,Japan Prototype Top Film 2022-12,Superhero|Musical,146.24,356.29,False,True,True,spectacle,synthetic_prototype,True,False,True,False,0.8,0.2,True,False
+Japan,2023,1,JAP-2023-01,Japan Prototype Top Film 2023-01,Superhero|Crime,85.02,225.94,False,False,False,spectacle,synthetic_prototype,True,False,False,False,0.3,0.45,False,False
+Japan,2023,2,JAP-2023-02,Japan Prototype Top Film 2023-02,Thriller|Fantasy,113.15,208.99,False,True,True,spectacle,synthetic_prototype,True,False,False,False,0.65,0.2,True,False
+Japan,2023,3,JAP-2023-03,Japan Prototype Top Film 2023-03,Historical|Romance,39.52,54.59,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+Japan,2023,4,JAP-2023-04,Japan Prototype Top Film 2023-04,Comedy|Thriller,75.27,95.61,False,True,False,mixed,synthetic_prototype,True,False,False,False,0.45,0.3,False,False
+Japan,2023,5,JAP-2023-05,Japan Prototype Top Film 2023-05,Fantasy|Thriller,109.46,212.38,True,False,True,spectacle,synthetic_prototype,True,False,False,False,0.7,0.15,True,False
+Japan,2023,6,JAP-2023-06,Japan Prototype Top Film 2023-06,Sci-Fi|Superhero,95.13,179.93,False,False,True,spectacle,synthetic_prototype,True,False,False,False,0.5,0.35,False,False
+Japan,2023,7,JAP-2023-07,Japan Prototype Top Film 2023-07,Art House|Musical,8.57,10.96,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+Japan,2023,8,JAP-2023-08,Japan Prototype Top Film 2023-08,Superhero|Animation,60.95,115.21,False,True,True,spectacle,synthetic_prototype,True,False,False,False,0.65,0.2,True,False
+Japan,2023,9,JAP-2023-09,Japan Prototype Top Film 2023-09,Action|Musical,108.08,151.07,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+Japan,2023,10,JAP-2023-10,Japan Prototype Top Film 2023-10,Historical|Art House,26.56,35.52,True,True,False,story,synthetic_prototype,False,True,False,True,0.35,0.65,False,True
+Japan,2023,11,JAP-2023-11,Japan Prototype Top Film 2023-11,Fantasy|Action,113.51,147.77,True,False,False,spectacle,synthetic_prototype,True,False,False,False,0.5,0.25,False,False
+Japan,2023,12,JAP-2023-12,Japan Prototype Top Film 2023-12,Thriller|Crime,151.09,246.89,False,False,True,spectacle,synthetic_prototype,True,False,True,False,0.65,0.35,True,False
+Japan,2024,1,JAP-2024-01,Japan Prototype Top Film 2024-01,Crime|Art House,52.53,70.61,False,False,False,mixed,synthetic_prototype,False,True,False,False,0.0,0.9,False,True
+Japan,2024,2,JAP-2024-02,Japan Prototype Top Film 2024-02,Art House|Art House,34.14,49.11,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+Japan,2024,3,JAP-2024-03,Japan Prototype Top Film 2024-03,Historical|Animation,44.3,89.62,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+Japan,2024,4,JAP-2024-04,Japan Prototype Top Film 2024-04,Action|Thriller,134.59,334.44,True,False,False,spectacle,synthetic_prototype,True,False,True,False,0.65,0.25,True,False
+Japan,2024,5,JAP-2024-05,Japan Prototype Top Film 2024-05,Independent|Musical,16.64,25.02,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+Japan,2024,6,JAP-2024-06,Japan Prototype Top Film 2024-06,Action|Comedy,57.45,147.64,False,True,True,spectacle,synthetic_prototype,True,False,False,False,0.65,0.2,True,False
+Japan,2024,7,JAP-2024-07,Japan Prototype Top Film 2024-07,Drama|Drama,34.15,38.09,True,False,False,story,synthetic_prototype,False,True,False,True,0.2,0.8,False,True
+Japan,2024,8,JAP-2024-08,Japan Prototype Top Film 2024-08,Drama|Historical,36.63,31.87,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+Japan,2024,9,JAP-2024-09,Japan Prototype Top Film 2024-09,Superhero|Fantasy,107.63,145.74,False,True,True,spectacle,synthetic_prototype,True,False,False,False,0.65,0.2,True,False
+Japan,2024,10,JAP-2024-10,Japan Prototype Top Film 2024-10,Art House|Romance,35.5,59.7,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+Japan,2024,11,JAP-2024-11,Japan Prototype Top Film 2024-11,Mystery|Romance,68.58,64.03,False,False,False,mixed,synthetic_prototype,False,True,False,False,0.0,0.9,False,True
+Japan,2024,12,JAP-2024-12,Japan Prototype Top Film 2024-12,Sci-Fi|Animation,174.93,267.42,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False
+Japan,2025,1,JAP-2025-01,Japan Prototype Top Film 2025-01,Adventure|Animation,120.95,470.39,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+Japan,2025,2,JAP-2025-02,Japan Prototype Top Film 2025-02,Romance|Comedy,32.42,48.15,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+Japan,2025,3,JAP-2025-03,Japan Prototype Top Film 2025-03,Musical|Action,77.47,158.5,False,False,False,mixed,synthetic_prototype,True,False,False,False,0.3,0.45,False,False
+Japan,2025,4,JAP-2025-04,Japan Prototype Top Film 2025-04,Superhero|Comedy,169.93,409.39,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False
+Japan,2025,5,JAP-2025-05,Japan Prototype Top Film 2025-05,Thriller|Thriller,135.17,302.25,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False
+Japan,2025,6,JAP-2025-06,Japan Prototype Top Film 2025-06,Sci-Fi|Action,122.03,355.29,True,False,False,spectacle,synthetic_prototype,True,False,True,False,0.65,0.25,True,False
+Japan,2025,7,JAP-2025-07,Japan Prototype Top Film 2025-07,Sci-Fi|Animation,56.69,125.65,True,False,True,spectacle,synthetic_prototype,True,False,False,False,0.7,0.15,True,False
+Japan,2025,8,JAP-2025-08,Japan Prototype Top Film 2025-08,Animation|Independent,91.61,119.9,True,True,False,mixed,synthetic_prototype,False,True,False,False,0.35,0.55,False,False
+Japan,2025,9,JAP-2025-09,Japan Prototype Top Film 2025-09,Action|Adventure,112.17,243.94,False,False,True,spectacle,synthetic_prototype,True,False,False,False,0.5,0.35,False,False
+Japan,2025,10,JAP-2025-10,Japan Prototype Top Film 2025-10,Action|Action,114.49,189.74,True,True,False,spectacle,synthetic_prototype,True,False,True,False,0.8,0.1,True,False
+Japan,2025,11,JAP-2025-11,Japan Prototype Top Film 2025-11,Adventure|Musical,154.55,298.41,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False
+Japan,2025,12,JAP-2025-12,Japan Prototype Top Film 2025-12,Superhero|Animation,128.21,194.52,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False
+South Korea,2015,1,SOU-2015-01,South Korea Prototype Top Film 2015-01,Historical|Mystery,30.68,45.65,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+South Korea,2015,2,SOU-2015-02,South Korea Prototype Top Film 2015-02,Musical|Crime,35.29,60.21,False,False,True,mixed,synthetic_prototype,False,False,False,True,0.2,0.55,False,False
+South Korea,2015,3,SOU-2015-03,South Korea Prototype Top Film 2015-03,Superhero|Comedy,98.36,255.94,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+South Korea,2015,4,SOU-2015-04,South Korea Prototype Top Film 2015-04,Musical|Crime,59.32,93.56,False,False,False,mixed,synthetic_prototype,False,False,False,False,0.0,0.55,False,False
+South Korea,2015,5,SOU-2015-05,South Korea Prototype Top Film 2015-05,Art House|Comedy,26.71,30.96,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+South Korea,2015,6,SOU-2015-06,South Korea Prototype Top Film 2015-06,Romance|Crime,16.58,28.84,False,True,False,story,synthetic_prototype,False,True,False,True,0.15,0.85,False,True
+South Korea,2015,7,SOU-2015-07,South Korea Prototype Top Film 2015-07,Drama|Art House,41.27,59.85,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+South Korea,2015,8,SOU-2015-08,South Korea Prototype Top Film 2015-08,Drama|Comedy,17.48,19.28,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+South Korea,2015,9,SOU-2015-09,South Korea Prototype Top Film 2015-09,Independent|Comedy,22.2,26.73,False,False,True,story,synthetic_prototype,False,True,False,True,0.2,0.9,False,True
+South Korea,2015,10,SOU-2015-10,South Korea Prototype Top Film 2015-10,Sci-Fi|Adventure,123.49,293.89,False,True,True,spectacle,synthetic_prototype,True,False,True,False,0.8,0.2,True,False
+South Korea,2015,11,SOU-2015-11,South Korea Prototype Top Film 2015-11,Independent|Drama,22.68,40.17,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+South Korea,2015,12,SOU-2015-12,South Korea Prototype Top Film 2015-12,Sci-Fi|Animation,182.44,366.1,False,True,True,spectacle,synthetic_prototype,True,False,True,False,0.8,0.2,True,False
+South Korea,2016,1,SOU-2016-01,South Korea Prototype Top Film 2016-01,Romance|Comedy,26.15,34.18,False,True,False,story,synthetic_prototype,False,True,False,True,0.15,0.85,False,True
+South Korea,2016,2,SOU-2016-02,South Korea Prototype Top Film 2016-02,Historical|Independent,26.09,47.46,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+South Korea,2016,3,SOU-2016-03,South Korea Prototype Top Film 2016-03,Drama|Animation,13.88,31.24,False,True,True,story,synthetic_prototype,False,True,False,True,0.35,0.75,False,True
+South Korea,2016,4,SOU-2016-04,South Korea Prototype Top Film 2016-04,Fantasy|Musical,59.92,194.44,True,True,False,spectacle,synthetic_prototype,True,False,False,False,0.65,0.1,True,False
+South Korea,2016,5,SOU-2016-05,South Korea Prototype Top Film 2016-05,Drama|Musical,22.08,40.12,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+South Korea,2016,6,SOU-2016-06,South Korea Prototype Top Film 2016-06,Adventure|Fantasy,100.27,257.79,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+South Korea,2016,7,SOU-2016-07,South Korea Prototype Top Film 2016-07,Independent|Animation,5.0,6.45,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+South Korea,2016,8,SOU-2016-08,South Korea Prototype Top Film 2016-08,Independent|Comedy,5.0,7.48,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+South Korea,2016,9,SOU-2016-09,South Korea Prototype Top Film 2016-09,Romance|Historical,19.46,13.35,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+South Korea,2016,10,SOU-2016-10,South Korea Prototype Top Film 2016-10,Art House|Art House,15.35,20.82,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+South Korea,2016,11,SOU-2016-11,South Korea Prototype Top Film 2016-11,Fantasy|Comedy,112.63,225.32,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+South Korea,2016,12,SOU-2016-12,South Korea Prototype Top Film 2016-12,Independent|Crime,23.79,27.43,False,True,False,story,synthetic_prototype,False,True,False,True,0.15,0.85,False,True
+South Korea,2017,1,SOU-2017-01,South Korea Prototype Top Film 2017-01,Action|Sci-Fi,89.0,249.84,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+South Korea,2017,2,SOU-2017-02,South Korea Prototype Top Film 2017-02,Sci-Fi|Action,43.39,100.2,True,True,True,spectacle,synthetic_prototype,True,False,False,True,0.85,0.1,True,False
+South Korea,2017,3,SOU-2017-03,South Korea Prototype Top Film 2017-03,Comedy|Historical,53.77,70.73,False,False,True,mixed,synthetic_prototype,False,True,False,False,0.2,0.8,False,True
+South Korea,2017,4,SOU-2017-04,South Korea Prototype Top Film 2017-04,Independent|Art House,19.41,27.12,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+South Korea,2017,5,SOU-2017-05,South Korea Prototype Top Film 2017-05,Drama|Art House,42.64,69.79,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+South Korea,2017,6,SOU-2017-06,South Korea Prototype Top Film 2017-06,Adventure|Animation,56.06,138.81,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+South Korea,2017,7,SOU-2017-07,South Korea Prototype Top Film 2017-07,Fantasy|Action,109.06,301.73,False,True,True,spectacle,synthetic_prototype,True,False,False,False,0.65,0.2,True,False
+South Korea,2017,8,SOU-2017-08,South Korea Prototype Top Film 2017-08,Sci-Fi|Crime,91.41,186.32,True,False,False,spectacle,synthetic_prototype,True,False,False,False,0.5,0.25,False,False
+South Korea,2017,9,SOU-2017-09,South Korea Prototype Top Film 2017-09,Action|Comedy,119.61,258.47,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False
+South Korea,2017,10,SOU-2017-10,South Korea Prototype Top Film 2017-10,Adventure|Crime,69.82,113.41,True,True,False,spectacle,synthetic_prototype,True,False,False,False,0.65,0.1,True,False
+South Korea,2017,11,SOU-2017-11,South Korea Prototype Top Film 2017-11,Drama|Drama,22.66,24.96,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+South Korea,2017,12,SOU-2017-12,South Korea Prototype Top Film 2017-12,Historical|Historical,46.51,41.59,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+South Korea,2018,1,SOU-2018-01,South Korea Prototype Top Film 2018-01,Sci-Fi|Thriller,81.41,231.31,False,False,True,spectacle,synthetic_prototype,True,False,False,False,0.5,0.35,False,False
+South Korea,2018,2,SOU-2018-02,South Korea Prototype Top Film 2018-02,Independent|Mystery,21.15,38.46,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+South Korea,2018,3,SOU-2018-03,South Korea Prototype Top Film 2018-03,Fantasy|Thriller,72.05,204.78,False,False,True,spectacle,synthetic_prototype,True,False,False,False,0.5,0.35,False,False
+South Korea,2018,4,SOU-2018-04,South Korea Prototype Top Film 2018-04,Historical|Crime,49.79,92.0,False,False,False,story,synthetic_prototype,False,True,False,False,0.0,0.9,False,True
+South Korea,2018,5,SOU-2018-05,South Korea Prototype Top Film 2018-05,Historical|Musical,25.35,40.52,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+South Korea,2018,6,SOU-2018-06,South Korea Prototype Top Film 2018-06,Historical|Crime,38.37,57.16,True,False,False,story,synthetic_prototype,False,True,False,True,0.2,0.8,False,True
+South Korea,2018,7,SOU-2018-07,South Korea Prototype Top Film 2018-07,Art House|Musical,70.51,102.92,False,False,False,story,synthetic_prototype,False,True,False,False,0.0,0.9,False,True
+South Korea,2018,8,SOU-2018-08,South Korea Prototype Top Film 2018-08,Drama|Mystery,40.92,59.38,False,True,False,story,synthetic_prototype,False,True,False,True,0.15,0.85,False,True
+South Korea,2018,9,SOU-2018-09,South Korea Prototype Top Film 2018-09,Romance|Romance,33.88,35.84,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+South Korea,2018,10,SOU-2018-10,South Korea Prototype Top Film 2018-10,Sci-Fi|Action,155.06,329.23,False,False,True,spectacle,synthetic_prototype,True,False,True,False,0.65,0.35,True,False
+South Korea,2018,11,SOU-2018-11,South Korea Prototype Top Film 2018-11,Fantasy|Comedy,82.41,107.73,False,False,True,spectacle,synthetic_prototype,True,False,False,False,0.5,0.35,False,False
+South Korea,2018,12,SOU-2018-12,South Korea Prototype Top Film 2018-12,Romance|Drama,20.8,23.12,True,False,False,story,synthetic_prototype,False,True,False,True,0.2,0.8,False,True
+South Korea,2019,1,SOU-2019-01,South Korea Prototype Top Film 2019-01,Historical|Romance,50.06,96.59,True,False,True,story,synthetic_prototype,False,True,False,False,0.4,0.6,False,True
+South Korea,2019,2,SOU-2019-02,South Korea Prototype Top Film 2019-02,Mystery|Fantasy,31.61,50.29,False,False,False,mixed,synthetic_prototype,True,False,False,True,0.3,0.55,False,False
+South Korea,2019,3,SOU-2019-03,South Korea Prototype Top Film 2019-03,Independent|Mystery,10.04,14.17,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+South Korea,2019,4,SOU-2019-04,South Korea Prototype Top Film 2019-04,Thriller|Superhero,129.11,252.42,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+South Korea,2019,5,SOU-2019-05,South Korea Prototype Top Film 2019-05,Art House|Romance,33.86,40.93,False,False,True,story,synthetic_prototype,False,True,False,True,0.2,0.9,False,True
+South Korea,2019,6,SOU-2019-06,South Korea Prototype Top Film 2019-06,Thriller|Adventure,94.26,134.7,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+South Korea,2019,7,SOU-2019-07,South Korea Prototype Top Film 2019-07,Historical|Independent,17.39,8.29,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+South Korea,2019,8,SOU-2019-08,South Korea Prototype Top Film 2019-08,Action|Action,122.94,246.74,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+South Korea,2019,9,SOU-2019-09,South Korea Prototype Top Film 2019-09,Historical|Crime,37.09,54.03,False,True,True,story,synthetic_prototype,False,True,False,True,0.35,0.75,False,True
+South Korea,2019,10,SOU-2019-10,South Korea Prototype Top Film 2019-10,Adventure|Mystery,182.67,409.26,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False
+South Korea,2019,11,SOU-2019-11,South Korea Prototype Top Film 2019-11,Independent|Art House,5.0,6.74,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+South Korea,2019,12,SOU-2019-12,South Korea Prototype Top Film 2019-12,Comedy|Drama,41.78,44.62,False,True,False,mixed,synthetic_prototype,False,True,False,True,0.15,0.85,False,True
+South Korea,2020,1,SOU-2020-01,South Korea Prototype Top Film 2020-01,Romance|Comedy,44.15,52.38,False,True,False,story,synthetic_prototype,False,True,False,True,0.15,0.85,False,True
+South Korea,2020,2,SOU-2020-02,South Korea Prototype Top Film 2020-02,Action|Fantasy,102.3,195.17,True,False,True,spectacle,synthetic_prototype,True,False,False,False,0.7,0.15,True,False
+South Korea,2020,3,SOU-2020-03,South Korea Prototype Top Film 2020-03,Adventure|Animation,138.3,436.66,True,False,False,spectacle,synthetic_prototype,True,False,True,False,0.65,0.25,True,False
+South Korea,2020,4,SOU-2020-04,South Korea Prototype Top Film 2020-04,Thriller|Superhero,156.73,314.41,False,False,False,spectacle,synthetic_prototype,True,False,True,False,0.45,0.45,False,False
+South Korea,2020,5,SOU-2020-05,South Korea Prototype Top Film 2020-05,Romance|Historical,12.32,15.71,True,False,False,story,synthetic_prototype,False,True,False,True,0.2,0.8,False,True
+South Korea,2020,6,SOU-2020-06,South Korea Prototype Top Film 2020-06,Superhero|Adventure,133.87,303.48,False,False,True,spectacle,synthetic_prototype,True,False,True,False,0.65,0.35,True,False
+South Korea,2020,7,SOU-2020-07,South Korea Prototype Top Film 2020-07,Comedy|Musical,31.89,57.07,False,False,False,mixed,synthetic_prototype,False,False,False,True,0.0,0.65,False,True
+South Korea,2020,8,SOU-2020-08,South Korea Prototype Top Film 2020-08,Adventure|Sci-Fi,95.07,157.76,True,False,True,spectacle,synthetic_prototype,True,False,False,False,0.7,0.15,True,False
+South Korea,2020,9,SOU-2020-09,South Korea Prototype Top Film 2020-09,Drama|Crime,28.77,35.33,False,True,True,story,synthetic_prototype,False,True,False,True,0.35,0.75,False,True
+South Korea,2020,10,SOU-2020-10,South Korea Prototype Top Film 2020-10,Art House|Independent,22.33,23.0,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+South Korea,2020,11,SOU-2020-11,South Korea Prototype Top Film 2020-11,Action|Mystery,177.05,318.79,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+South Korea,2020,12,SOU-2020-12,South Korea Prototype Top Film 2020-12,Fantasy|Crime,120.22,216.56,False,False,False,spectacle,synthetic_prototype,True,False,True,False,0.45,0.45,False,False
+South Korea,2021,1,SOU-2021-01,South Korea Prototype Top Film 2021-01,Musical|Sci-Fi,75.21,159.32,False,False,False,mixed,synthetic_prototype,True,False,False,False,0.3,0.45,False,False
+South Korea,2021,2,SOU-2021-02,South Korea Prototype Top Film 2021-02,Historical|Crime,30.5,57.66,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+South Korea,2021,3,SOU-2021-03,South Korea Prototype Top Film 2021-03,Sci-Fi|Superhero,94.23,261.42,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+South Korea,2021,4,SOU-2021-04,South Korea Prototype Top Film 2021-04,Historical|Drama,34.26,38.65,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+South Korea,2021,5,SOU-2021-05,South Korea Prototype Top Film 2021-05,Historical|Drama,17.74,31.02,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+South Korea,2021,6,SOU-2021-06,South Korea Prototype Top Film 2021-06,Action|Superhero,58.27,160.34,True,False,True,spectacle,synthetic_prototype,True,False,False,False,0.7,0.15,True,False
+South Korea,2021,7,SOU-2021-07,South Korea Prototype Top Film 2021-07,Thriller|Animation,111.53,232.11,False,True,True,spectacle,synthetic_prototype,True,False,False,False,0.65,0.2,True,False
+South Korea,2021,8,SOU-2021-08,South Korea Prototype Top Film 2021-08,Thriller|Mystery,132.02,292.34,True,True,False,spectacle,synthetic_prototype,True,False,True,False,0.8,0.1,True,False
+South Korea,2021,9,SOU-2021-09,South Korea Prototype Top Film 2021-09,Superhero|Animation,87.11,189.72,True,False,True,spectacle,synthetic_prototype,True,False,False,False,0.7,0.15,True,False
+South Korea,2021,10,SOU-2021-10,South Korea Prototype Top Film 2021-10,Musical|Drama,50.94,96.29,False,False,True,mixed,synthetic_prototype,False,True,False,False,0.2,0.8,False,True
+South Korea,2021,11,SOU-2021-11,South Korea Prototype Top Film 2021-11,Action|Crime,99.03,236.79,False,False,True,spectacle,synthetic_prototype,True,False,False,False,0.5,0.35,False,False
+South Korea,2021,12,SOU-2021-12,South Korea Prototype Top Film 2021-12,Romance|Drama,21.35,17.84,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+South Korea,2022,1,SOU-2022-01,South Korea Prototype Top Film 2022-01,Adventure|Superhero,83.21,179.91,True,True,False,spectacle,synthetic_prototype,True,False,False,False,0.65,0.1,True,False
+South Korea,2022,2,SOU-2022-02,South Korea Prototype Top Film 2022-02,Adventure|Musical,90.85,271.11,True,False,True,spectacle,synthetic_prototype,True,False,False,False,0.7,0.15,True,False
+South Korea,2022,3,SOU-2022-03,South Korea Prototype Top Film 2022-03,Historical|Crime,19.78,29.39,True,False,False,story,synthetic_prototype,False,True,False,True,0.2,0.8,False,True
+South Korea,2022,4,SOU-2022-04,South Korea Prototype Top Film 2022-04,Romance|Independent,32.61,37.67,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+South Korea,2022,5,SOU-2022-05,South Korea Prototype Top Film 2022-05,Superhero|Adventure,140.13,205.13,True,True,False,spectacle,synthetic_prototype,True,False,True,False,0.8,0.1,True,False
+South Korea,2022,6,SOU-2022-06,South Korea Prototype Top Film 2022-06,Romance|Independent,42.62,50.7,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+South Korea,2022,7,SOU-2022-07,South Korea Prototype Top Film 2022-07,Adventure|Fantasy,99.95,188.9,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+South Korea,2022,8,SOU-2022-08,South Korea Prototype Top Film 2022-08,Sci-Fi|Comedy,119.98,293.72,True,True,False,spectacle,synthetic_prototype,True,False,True,False,0.8,0.1,True,False
+South Korea,2022,9,SOU-2022-09,South Korea Prototype Top Film 2022-09,Thriller|Sci-Fi,114.8,195.21,True,False,False,spectacle,synthetic_prototype,True,False,True,False,0.65,0.25,True,False
+South Korea,2022,10,SOU-2022-10,South Korea Prototype Top Film 2022-10,Sci-Fi|Mystery,57.11,85.64,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+South Korea,2022,11,SOU-2022-11,South Korea Prototype Top Film 2022-11,Superhero|Action,158.47,267.99,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+South Korea,2022,12,SOU-2022-12,South Korea Prototype Top Film 2022-12,Romance|Drama,27.56,45.69,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+South Korea,2023,1,SOU-2023-01,South Korea Prototype Top Film 2023-01,Adventure|Action,120.53,356.19,False,True,True,spectacle,synthetic_prototype,True,False,True,False,0.8,0.2,True,False
+South Korea,2023,2,SOU-2023-02,South Korea Prototype Top Film 2023-02,Sci-Fi|Action,132.02,419.03,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+South Korea,2023,3,SOU-2023-03,South Korea Prototype Top Film 2023-03,Fantasy|Mystery,166.36,449.64,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+South Korea,2023,4,SOU-2023-04,South Korea Prototype Top Film 2023-04,Superhero|Animation,175.64,543.11,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+South Korea,2023,5,SOU-2023-05,South Korea Prototype Top Film 2023-05,Drama|Animation,42.25,61.72,False,True,False,story,synthetic_prototype,False,True,False,True,0.15,0.85,False,True
+South Korea,2023,6,SOU-2023-06,South Korea Prototype Top Film 2023-06,Drama|Crime,10.77,7.83,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+South Korea,2023,7,SOU-2023-07,South Korea Prototype Top Film 2023-07,Independent|Art House,40.26,75.12,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+South Korea,2023,8,SOU-2023-08,South Korea Prototype Top Film 2023-08,Musical|Animation,35.59,57.35,False,False,False,mixed,synthetic_prototype,False,False,False,True,0.0,0.65,False,True
+South Korea,2023,9,SOU-2023-09,South Korea Prototype Top Film 2023-09,Action|Thriller,89.01,164.75,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+South Korea,2023,10,SOU-2023-10,South Korea Prototype Top Film 2023-10,Drama|Comedy,40.44,52.16,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+South Korea,2023,11,SOU-2023-11,South Korea Prototype Top Film 2023-11,Superhero|Superhero,118.83,281.07,True,False,False,spectacle,synthetic_prototype,True,False,True,False,0.65,0.25,True,False
+South Korea,2023,12,SOU-2023-12,South Korea Prototype Top Film 2023-12,Musical|Adventure,57.18,110.67,False,False,False,mixed,synthetic_prototype,True,False,False,False,0.3,0.45,False,False
+South Korea,2024,1,SOU-2024-01,South Korea Prototype Top Film 2024-01,Art House|Crime,32.82,57.58,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+South Korea,2024,2,SOU-2024-02,South Korea Prototype Top Film 2024-02,Animation|Romance,39.08,69.42,False,True,False,mixed,synthetic_prototype,False,True,False,True,0.15,0.85,False,True
+South Korea,2024,3,SOU-2024-03,South Korea Prototype Top Film 2024-03,Thriller|Crime,84.27,217.88,False,True,False,spectacle,synthetic_prototype,True,False,False,False,0.45,0.3,False,False
+South Korea,2024,4,SOU-2024-04,South Korea Prototype Top Film 2024-04,Sci-Fi|Sci-Fi,95.36,214.09,True,False,True,spectacle,synthetic_prototype,True,False,False,False,0.7,0.15,True,False
+South Korea,2024,5,SOU-2024-05,South Korea Prototype Top Film 2024-05,Adventure|Animation,120.88,304.74,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+South Korea,2024,6,SOU-2024-06,South Korea Prototype Top Film 2024-06,Drama|Independent,31.08,35.69,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+South Korea,2024,7,SOU-2024-07,South Korea Prototype Top Film 2024-07,Fantasy|Sci-Fi,119.06,282.72,False,False,False,spectacle,synthetic_prototype,True,False,True,False,0.45,0.45,False,False
+South Korea,2024,8,SOU-2024-08,South Korea Prototype Top Film 2024-08,Fantasy|Sci-Fi,136.03,209.41,False,True,True,spectacle,synthetic_prototype,True,False,True,False,0.8,0.2,True,False
+South Korea,2024,9,SOU-2024-09,South Korea Prototype Top Film 2024-09,Sci-Fi|Action,67.63,143.5,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+South Korea,2024,10,SOU-2024-10,South Korea Prototype Top Film 2024-10,Adventure|Crime,129.56,357.81,False,True,True,spectacle,synthetic_prototype,True,False,True,False,0.8,0.2,True,False
+South Korea,2024,11,SOU-2024-11,South Korea Prototype Top Film 2024-11,Thriller|Superhero,130.92,249.57,True,False,False,spectacle,synthetic_prototype,True,False,True,False,0.65,0.25,True,False
+South Korea,2024,12,SOU-2024-12,South Korea Prototype Top Film 2024-12,Fantasy|Superhero,132.45,240.75,True,False,False,spectacle,synthetic_prototype,True,False,True,False,0.65,0.25,True,False
+South Korea,2025,1,SOU-2025-01,South Korea Prototype Top Film 2025-01,Drama|Art House,42.71,70.98,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+South Korea,2025,2,SOU-2025-02,South Korea Prototype Top Film 2025-02,Independent|Animation,11.82,21.72,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+South Korea,2025,3,SOU-2025-03,South Korea Prototype Top Film 2025-03,Adventure|Action,79.77,207.52,False,True,False,spectacle,synthetic_prototype,True,False,False,False,0.45,0.3,False,False
+South Korea,2025,4,SOU-2025-04,South Korea Prototype Top Film 2025-04,Art House|Art House,26.97,42.34,False,False,True,story,synthetic_prototype,False,True,False,True,0.2,0.9,False,True
+South Korea,2025,5,SOU-2025-05,South Korea Prototype Top Film 2025-05,Superhero|Musical,146.25,422.68,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+South Korea,2025,6,SOU-2025-06,South Korea Prototype Top Film 2025-06,Art House|Independent,27.66,37.83,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+South Korea,2025,7,SOU-2025-07,South Korea Prototype Top Film 2025-07,Drama|Historical,24.65,29.58,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+South Korea,2025,8,SOU-2025-08,South Korea Prototype Top Film 2025-08,Adventure|Crime,155.6,326.78,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+South Korea,2025,9,SOU-2025-09,South Korea Prototype Top Film 2025-09,Adventure|Fantasy,119.63,172.0,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+South Korea,2025,10,SOU-2025-10,South Korea Prototype Top Film 2025-10,Drama|Comedy,21.14,22.22,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+South Korea,2025,11,SOU-2025-11,South Korea Prototype Top Film 2025-11,Fantasy|Action,134.97,264.48,True,False,False,spectacle,synthetic_prototype,True,False,True,False,0.65,0.25,True,False
+South Korea,2025,12,SOU-2025-12,South Korea Prototype Top Film 2025-12,Superhero|Superhero,81.91,170.44,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+UK,2015,1,UK-2015-01,UK Prototype Top Film 2015-01,Superhero|Mystery,120.02,324.18,False,False,True,spectacle,synthetic_prototype,True,False,True,False,0.65,0.35,True,False
+UK,2015,2,UK-2015-02,UK Prototype Top Film 2015-02,Crime|Historical,53.8,95.33,False,False,True,mixed,synthetic_prototype,False,True,False,False,0.2,0.8,False,True
+UK,2015,3,UK-2015-03,UK Prototype Top Film 2015-03,Adventure|Superhero,104.02,248.65,False,True,True,spectacle,synthetic_prototype,True,False,False,False,0.65,0.2,True,False
+UK,2015,4,UK-2015-04,UK Prototype Top Film 2015-04,Adventure|Animation,127.96,261.21,False,True,True,spectacle,synthetic_prototype,True,False,True,False,0.8,0.2,True,False
+UK,2015,5,UK-2015-05,UK Prototype Top Film 2015-05,Fantasy|Crime,107.85,325.66,True,False,True,spectacle,synthetic_prototype,True,False,False,False,0.7,0.15,True,False
+UK,2015,6,UK-2015-06,UK Prototype Top Film 2015-06,Fantasy|Sci-Fi,104.94,338.92,True,False,True,spectacle,synthetic_prototype,True,False,False,False,0.7,0.15,True,False
+UK,2015,7,UK-2015-07,UK Prototype Top Film 2015-07,Thriller|Animation,120.61,382.15,False,True,False,spectacle,synthetic_prototype,True,False,True,False,0.6,0.3,True,False
+UK,2015,8,UK-2015-08,UK Prototype Top Film 2015-08,Independent|Musical,27.63,48.89,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+UK,2015,9,UK-2015-09,UK Prototype Top Film 2015-09,Adventure|Superhero,131.41,334.57,False,True,True,spectacle,synthetic_prototype,True,False,True,False,0.8,0.2,True,False
+UK,2015,10,UK-2015-10,UK Prototype Top Film 2015-10,Superhero|Comedy,129.2,210.4,True,True,False,spectacle,synthetic_prototype,True,False,True,False,0.8,0.1,True,False
+UK,2015,11,UK-2015-11,UK Prototype Top Film 2015-11,Historical|Musical,14.49,4.65,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+UK,2015,12,UK-2015-12,UK Prototype Top Film 2015-12,Sci-Fi|Adventure,149.66,222.55,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+UK,2016,1,UK-2016-01,UK Prototype Top Film 2016-01,Historical|Historical,8.29,15.02,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+UK,2016,2,UK-2016-02,UK Prototype Top Film 2016-02,Musical|Mystery,57.88,56.52,False,False,False,mixed,synthetic_prototype,False,False,False,False,0.0,0.55,False,False
+UK,2016,3,UK-2016-03,UK Prototype Top Film 2016-03,Fantasy|Comedy,108.66,288.0,False,False,True,spectacle,synthetic_prototype,True,False,False,False,0.5,0.35,False,False
+UK,2016,4,UK-2016-04,UK Prototype Top Film 2016-04,Romance|Animation,22.12,41.98,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+UK,2016,5,UK-2016-05,UK Prototype Top Film 2016-05,Crime|Comedy,45.18,57.69,False,False,False,mixed,synthetic_prototype,False,False,False,True,0.0,0.65,False,True
+UK,2016,6,UK-2016-06,UK Prototype Top Film 2016-06,Independent|Animation,17.88,22.64,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+UK,2016,7,UK-2016-07,UK Prototype Top Film 2016-07,Comedy|Action,47.86,80.28,False,False,True,mixed,synthetic_prototype,True,False,False,False,0.5,0.35,False,False
+UK,2016,8,UK-2016-08,UK Prototype Top Film 2016-08,Action|Animation,204.8,404.19,False,True,False,spectacle,synthetic_prototype,True,False,True,False,0.6,0.3,True,False
+UK,2016,9,UK-2016-09,UK Prototype Top Film 2016-09,Historical|Drama,28.95,23.88,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+UK,2016,10,UK-2016-10,UK Prototype Top Film 2016-10,Action|Musical,91.83,169.78,True,True,False,spectacle,synthetic_prototype,True,False,False,False,0.65,0.1,True,False
+UK,2016,11,UK-2016-11,UK Prototype Top Film 2016-11,Sci-Fi|Sci-Fi,91.23,165.48,True,False,True,spectacle,synthetic_prototype,True,False,False,False,0.7,0.15,True,False
+UK,2016,12,UK-2016-12,UK Prototype Top Film 2016-12,Historical|Historical,36.43,70.67,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+UK,2017,1,UK-2017-01,UK Prototype Top Film 2017-01,Art House|Drama,37.17,60.09,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+UK,2017,2,UK-2017-02,UK Prototype Top Film 2017-02,Musical|Adventure,77.82,148.87,False,True,False,mixed,synthetic_prototype,True,False,False,False,0.45,0.3,False,False
+UK,2017,3,UK-2017-03,UK Prototype Top Film 2017-03,Comedy|Adventure,63.58,139.09,False,False,False,mixed,synthetic_prototype,True,False,False,False,0.3,0.45,False,False
+UK,2017,4,UK-2017-04,UK Prototype Top Film 2017-04,Animation|Animation,82.96,94.63,False,False,False,mixed,synthetic_prototype,False,False,False,False,0.0,0.55,False,False
+UK,2017,5,UK-2017-05,UK Prototype Top Film 2017-05,Adventure|Musical,109.89,280.88,False,True,True,spectacle,synthetic_prototype,True,False,False,False,0.65,0.2,True,False
+UK,2017,6,UK-2017-06,UK Prototype Top Film 2017-06,Drama|Historical,20.27,19.95,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+UK,2017,7,UK-2017-07,UK Prototype Top Film 2017-07,Sci-Fi|Fantasy,63.0,159.91,True,True,False,spectacle,synthetic_prototype,True,False,False,False,0.65,0.1,True,False
+UK,2017,8,UK-2017-08,UK Prototype Top Film 2017-08,Art House|Comedy,27.77,29.69,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+UK,2017,9,UK-2017-09,UK Prototype Top Film 2017-09,Historical|Historical,5.0,7.74,False,True,False,story,synthetic_prototype,False,True,False,True,0.15,0.85,False,True
+UK,2017,10,UK-2017-10,UK Prototype Top Film 2017-10,Romance|Drama,27.58,35.58,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+UK,2017,11,UK-2017-11,UK Prototype Top Film 2017-11,Action|Superhero,101.76,172.9,True,False,True,spectacle,synthetic_prototype,True,False,False,False,0.7,0.15,True,False
+UK,2017,12,UK-2017-12,UK Prototype Top Film 2017-12,Romance|Animation,15.67,23.54,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+UK,2018,1,UK-2018-01,UK Prototype Top Film 2018-01,Musical|Independent,50.12,107.4,True,False,False,mixed,synthetic_prototype,False,True,False,False,0.2,0.7,False,True
+UK,2018,2,UK-2018-02,UK Prototype Top Film 2018-02,Art House|Musical,38.64,55.02,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+UK,2018,3,UK-2018-03,UK Prototype Top Film 2018-03,Art House|Independent,10.98,24.13,True,False,False,story,synthetic_prototype,False,True,False,True,0.2,0.8,False,True
+UK,2018,4,UK-2018-04,UK Prototype Top Film 2018-04,Fantasy|Sci-Fi,68.8,145.14,True,True,False,spectacle,synthetic_prototype,True,False,False,False,0.65,0.1,True,False
+UK,2018,5,UK-2018-05,UK Prototype Top Film 2018-05,Comedy|Comedy,59.4,93.09,False,False,False,mixed,synthetic_prototype,False,False,False,False,0.0,0.55,False,False
+UK,2018,6,UK-2018-06,UK Prototype Top Film 2018-06,Superhero|Superhero,110.85,233.68,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+UK,2018,7,UK-2018-07,UK Prototype Top Film 2018-07,Animation|Action,31.94,59.51,False,False,False,mixed,synthetic_prototype,True,False,False,True,0.3,0.55,False,False
+UK,2018,8,UK-2018-08,UK Prototype Top Film 2018-08,Adventure|Adventure,85.65,216.25,True,False,True,spectacle,synthetic_prototype,True,False,False,False,0.7,0.15,True,False
+UK,2018,9,UK-2018-09,UK Prototype Top Film 2018-09,Superhero|Animation,63.54,122.51,False,True,False,spectacle,synthetic_prototype,True,False,False,False,0.45,0.3,False,False
+UK,2018,10,UK-2018-10,UK Prototype Top Film 2018-10,Historical|Art House,34.91,33.45,True,False,False,story,synthetic_prototype,False,True,False,True,0.2,0.8,False,True
+UK,2018,11,UK-2018-11,UK Prototype Top Film 2018-11,Comedy|Art House,56.2,108.4,False,False,True,mixed,synthetic_prototype,False,True,False,False,0.2,0.8,False,True
+UK,2018,12,UK-2018-12,UK Prototype Top Film 2018-12,Fantasy|Comedy,53.77,82.94,True,True,False,spectacle,synthetic_prototype,True,False,False,False,0.65,0.1,True,False
+UK,2019,1,UK-2019-01,UK Prototype Top Film 2019-01,Adventure|Thriller,79.17,199.96,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+UK,2019,2,UK-2019-02,UK Prototype Top Film 2019-02,Fantasy|Crime,109.36,264.95,True,False,True,spectacle,synthetic_prototype,True,False,False,False,0.7,0.15,True,False
+UK,2019,3,UK-2019-03,UK Prototype Top Film 2019-03,Historical|Animation,42.74,35.19,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+UK,2019,4,UK-2019-04,UK Prototype Top Film 2019-04,Historical|Romance,11.98,18.31,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+UK,2019,5,UK-2019-05,UK Prototype Top Film 2019-05,Art House|Drama,5.0,9.58,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+UK,2019,6,UK-2019-06,UK Prototype Top Film 2019-06,Drama|Romance,24.88,39.77,False,True,False,story,synthetic_prototype,False,True,False,True,0.15,0.85,False,True
+UK,2019,7,UK-2019-07,UK Prototype Top Film 2019-07,Independent|Animation,15.45,18.69,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+UK,2019,8,UK-2019-08,UK Prototype Top Film 2019-08,Action|Animation,90.65,227.26,True,False,False,spectacle,synthetic_prototype,True,False,False,False,0.5,0.25,False,False
+UK,2019,9,UK-2019-09,UK Prototype Top Film 2019-09,Historical|Animation,38.55,52.94,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+UK,2019,10,UK-2019-10,UK Prototype Top Film 2019-10,Thriller|Action,103.2,112.63,True,True,False,spectacle,synthetic_prototype,True,False,False,False,0.65,0.1,True,False
+UK,2019,11,UK-2019-11,UK Prototype Top Film 2019-11,Superhero|Mystery,69.98,174.18,False,True,True,spectacle,synthetic_prototype,True,False,False,False,0.65,0.2,True,False
+UK,2019,12,UK-2019-12,UK Prototype Top Film 2019-12,Thriller|Action,99.73,201.87,True,False,True,spectacle,synthetic_prototype,True,False,False,False,0.7,0.15,True,False
+UK,2020,1,UK-2020-01,UK Prototype Top Film 2020-01,Fantasy|Sci-Fi,68.57,193.62,True,False,True,spectacle,synthetic_prototype,True,False,False,False,0.7,0.15,True,False
+UK,2020,2,UK-2020-02,UK Prototype Top Film 2020-02,Action|Musical,101.38,210.58,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+UK,2020,3,UK-2020-03,UK Prototype Top Film 2020-03,Adventure|Superhero,62.95,170.63,True,False,True,spectacle,synthetic_prototype,True,False,False,False,0.7,0.15,True,False
+UK,2020,4,UK-2020-04,UK Prototype Top Film 2020-04,Thriller|Sci-Fi,160.82,543.02,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+UK,2020,5,UK-2020-05,UK Prototype Top Film 2020-05,Drama|Crime,34.67,27.67,True,False,False,story,synthetic_prototype,False,True,False,True,0.2,0.8,False,True
+UK,2020,6,UK-2020-06,UK Prototype Top Film 2020-06,Crime|Animation,28.68,50.53,False,False,False,mixed,synthetic_prototype,False,False,False,True,0.0,0.65,False,True
+UK,2020,7,UK-2020-07,UK Prototype Top Film 2020-07,Romance|Art House,30.92,54.13,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+UK,2020,8,UK-2020-08,UK Prototype Top Film 2020-08,Drama|Historical,10.49,10.29,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+UK,2020,9,UK-2020-09,UK Prototype Top Film 2020-09,Adventure|Animation,74.53,190.81,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+UK,2020,10,UK-2020-10,UK Prototype Top Film 2020-10,Fantasy|Animation,210.91,282.34,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+UK,2020,11,UK-2020-11,UK Prototype Top Film 2020-11,Superhero|Sci-Fi,115.55,219.53,False,True,True,spectacle,synthetic_prototype,True,False,True,False,0.8,0.2,True,False
+UK,2020,12,UK-2020-12,UK Prototype Top Film 2020-12,Thriller|Mystery,124.53,208.75,False,False,False,spectacle,synthetic_prototype,True,False,True,False,0.45,0.45,False,False
+UK,2021,1,UK-2021-01,UK Prototype Top Film 2021-01,Sci-Fi|Crime,60.12,208.92,False,False,True,spectacle,synthetic_prototype,True,False,False,False,0.5,0.35,False,False
+UK,2021,2,UK-2021-02,UK Prototype Top Film 2021-02,Historical|Independent,35.31,55.92,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+UK,2021,3,UK-2021-03,UK Prototype Top Film 2021-03,Romance|Mystery,49.24,92.15,False,False,False,story,synthetic_prototype,False,True,False,False,0.0,0.9,False,True
+UK,2021,4,UK-2021-04,UK Prototype Top Film 2021-04,Action|Thriller,98.9,302.59,True,False,False,spectacle,synthetic_prototype,True,False,False,False,0.5,0.25,False,False
+UK,2021,5,UK-2021-05,UK Prototype Top Film 2021-05,Sci-Fi|Musical,84.28,182.26,True,False,True,spectacle,synthetic_prototype,True,False,False,False,0.7,0.15,True,False
+UK,2021,6,UK-2021-06,UK Prototype Top Film 2021-06,Action|Fantasy,100.83,243.54,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+UK,2021,7,UK-2021-07,UK Prototype Top Film 2021-07,Adventure|Sci-Fi,118.43,267.29,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+UK,2021,8,UK-2021-08,UK Prototype Top Film 2021-08,Action|Action,111.08,262.27,True,True,False,spectacle,synthetic_prototype,True,False,False,False,0.65,0.1,True,False
+UK,2021,9,UK-2021-09,UK Prototype Top Film 2021-09,Romance|Animation,5.0,8.25,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+UK,2021,10,UK-2021-10,UK Prototype Top Film 2021-10,Superhero|Mystery,99.57,144.07,True,False,True,spectacle,synthetic_prototype,True,False,False,False,0.7,0.15,True,False
+UK,2021,11,UK-2021-11,UK Prototype Top Film 2021-11,Art House|Comedy,29.33,32.44,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+UK,2021,12,UK-2021-12,UK Prototype Top Film 2021-12,Romance|Comedy,27.85,34.53,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+UK,2022,1,UK-2022-01,UK Prototype Top Film 2022-01,Action|Sci-Fi,130.99,311.94,False,False,True,spectacle,synthetic_prototype,True,False,True,False,0.65,0.35,True,False
+UK,2022,2,UK-2022-02,UK Prototype Top Film 2022-02,Animation|Animation,51.67,76.24,True,False,False,mixed,synthetic_prototype,False,False,False,False,0.2,0.35,False,False
+UK,2022,3,UK-2022-03,UK Prototype Top Film 2022-03,Fantasy|Action,101.63,199.3,False,True,True,spectacle,synthetic_prototype,True,False,False,False,0.65,0.2,True,False
+UK,2022,4,UK-2022-04,UK Prototype Top Film 2022-04,Drama|Crime,18.04,30.2,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+UK,2022,5,UK-2022-05,UK Prototype Top Film 2022-05,Drama|Animation,36.0,72.82,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+UK,2022,6,UK-2022-06,UK Prototype Top Film 2022-06,Action|Crime,109.98,305.53,True,False,True,spectacle,synthetic_prototype,True,False,False,False,0.7,0.15,True,False
+UK,2022,7,UK-2022-07,UK Prototype Top Film 2022-07,Sci-Fi|Crime,68.4,123.71,True,True,False,spectacle,synthetic_prototype,True,False,False,False,0.65,0.1,True,False
+UK,2022,8,UK-2022-08,UK Prototype Top Film 2022-08,Superhero|Sci-Fi,98.9,290.89,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+UK,2022,9,UK-2022-09,UK Prototype Top Film 2022-09,Art House|Independent,19.31,22.12,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+UK,2022,10,UK-2022-10,UK Prototype Top Film 2022-10,Fantasy|Crime,60.26,102.83,True,False,True,spectacle,synthetic_prototype,True,False,False,False,0.7,0.15,True,False
+UK,2022,11,UK-2022-11,UK Prototype Top Film 2022-11,Animation|Comedy,89.83,136.14,False,False,False,mixed,synthetic_prototype,False,False,False,False,0.0,0.55,False,False
+UK,2022,12,UK-2022-12,UK Prototype Top Film 2022-12,Adventure|Animation,110.88,220.3,True,True,False,spectacle,synthetic_prototype,True,False,False,False,0.65,0.1,True,False
+UK,2023,1,UK-2023-01,UK Prototype Top Film 2023-01,Drama|Musical,28.79,24.92,False,True,False,story,synthetic_prototype,False,True,False,True,0.15,0.85,False,True
+UK,2023,2,UK-2023-02,UK Prototype Top Film 2023-02,Adventure|Fantasy,86.56,170.98,True,False,True,spectacle,synthetic_prototype,True,False,False,False,0.7,0.15,True,False
+UK,2023,3,UK-2023-03,UK Prototype Top Film 2023-03,Fantasy|Crime,101.41,277.13,False,True,True,spectacle,synthetic_prototype,True,False,False,False,0.65,0.2,True,False
+UK,2023,4,UK-2023-04,UK Prototype Top Film 2023-04,Drama|Animation,24.58,39.75,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+UK,2023,5,UK-2023-05,UK Prototype Top Film 2023-05,Sci-Fi|Adventure,120.7,335.76,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False
+UK,2023,6,UK-2023-06,UK Prototype Top Film 2023-06,Action|Comedy,115.85,272.48,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False
+UK,2023,7,UK-2023-07,UK Prototype Top Film 2023-07,Romance|Animation,41.75,54.17,True,False,False,story,synthetic_prototype,False,True,False,True,0.2,0.8,False,True
+UK,2023,8,UK-2023-08,UK Prototype Top Film 2023-08,Crime|Sci-Fi,51.37,50.0,False,False,False,mixed,synthetic_prototype,True,False,False,False,0.3,0.45,False,False
+UK,2023,9,UK-2023-09,UK Prototype Top Film 2023-09,Superhero|Animation,84.38,150.44,True,False,True,spectacle,synthetic_prototype,True,False,False,False,0.7,0.15,True,False
+UK,2023,10,UK-2023-10,UK Prototype Top Film 2023-10,Action|Action,81.94,185.94,False,True,False,spectacle,synthetic_prototype,True,False,False,False,0.45,0.3,False,False
+UK,2023,11,UK-2023-11,UK Prototype Top Film 2023-11,Adventure|Adventure,22.19,37.45,True,True,True,spectacle,synthetic_prototype,True,False,False,True,0.85,0.1,True,False
+UK,2023,12,UK-2023-12,UK Prototype Top Film 2023-12,Fantasy|Adventure,126.67,263.35,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+UK,2024,1,UK-2024-01,UK Prototype Top Film 2024-01,Romance|Art House,38.57,70.92,False,True,False,story,synthetic_prototype,False,True,False,True,0.15,0.85,False,True
+UK,2024,2,UK-2024-02,UK Prototype Top Film 2024-02,Fantasy|Crime,131.97,273.76,False,True,False,spectacle,synthetic_prototype,True,False,True,False,0.6,0.3,True,False
+UK,2024,3,UK-2024-03,UK Prototype Top Film 2024-03,Drama|Mystery,19.27,48.88,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+UK,2024,4,UK-2024-04,UK Prototype Top Film 2024-04,Art House|Mystery,44.3,83.28,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+UK,2024,5,UK-2024-05,UK Prototype Top Film 2024-05,Adventure|Sci-Fi,72.55,165.86,True,True,False,spectacle,synthetic_prototype,True,False,False,False,0.65,0.1,True,False
+UK,2024,6,UK-2024-06,UK Prototype Top Film 2024-06,Historical|Animation,21.91,25.38,False,True,False,story,synthetic_prototype,False,True,False,True,0.15,0.85,False,True
+UK,2024,7,UK-2024-07,UK Prototype Top Film 2024-07,Drama|Musical,33.75,36.94,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+UK,2024,8,UK-2024-08,UK Prototype Top Film 2024-08,Romance|Animation,38.71,65.45,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+UK,2024,9,UK-2024-09,UK Prototype Top Film 2024-09,Action|Sci-Fi,114.18,168.69,True,True,False,spectacle,synthetic_prototype,True,False,True,False,0.8,0.1,True,False
+UK,2024,10,UK-2024-10,UK Prototype Top Film 2024-10,Adventure|Fantasy,68.05,75.07,True,False,False,spectacle,synthetic_prototype,True,False,False,False,0.5,0.25,False,False
+UK,2024,11,UK-2024-11,UK Prototype Top Film 2024-11,Independent|Drama,52.68,71.05,False,True,False,story,synthetic_prototype,False,True,False,False,0.15,0.75,False,True
+UK,2024,12,UK-2024-12,UK Prototype Top Film 2024-12,Romance|Romance,25.34,20.35,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+UK,2025,1,UK-2025-01,UK Prototype Top Film 2025-01,Sci-Fi|Mystery,109.39,247.94,False,True,False,spectacle,synthetic_prototype,True,False,False,False,0.45,0.3,False,False
+UK,2025,2,UK-2025-02,UK Prototype Top Film 2025-02,Historical|Historical,18.41,25.83,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+UK,2025,3,UK-2025-03,UK Prototype Top Film 2025-03,Sci-Fi|Animation,64.48,174.33,False,False,True,spectacle,synthetic_prototype,True,False,False,False,0.5,0.35,False,False
+UK,2025,4,UK-2025-04,UK Prototype Top Film 2025-04,Action|Action,145.13,314.69,True,False,False,spectacle,synthetic_prototype,True,False,True,False,0.65,0.25,True,False
+UK,2025,5,UK-2025-05,UK Prototype Top Film 2025-05,Historical|Comedy,37.96,39.07,False,True,True,story,synthetic_prototype,False,True,False,True,0.35,0.75,False,True
+UK,2025,6,UK-2025-06,UK Prototype Top Film 2025-06,Superhero|Adventure,65.62,134.11,False,True,True,spectacle,synthetic_prototype,True,False,False,False,0.65,0.2,True,False
+UK,2025,7,UK-2025-07,UK Prototype Top Film 2025-07,Art House|Mystery,22.56,21.59,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+UK,2025,8,UK-2025-08,UK Prototype Top Film 2025-08,Action|Comedy,142.22,304.95,False,False,False,spectacle,synthetic_prototype,True,False,True,False,0.45,0.45,False,False
+UK,2025,9,UK-2025-09,UK Prototype Top Film 2025-09,Comedy|Crime,27.82,42.09,False,False,False,mixed,synthetic_prototype,False,False,False,True,0.0,0.65,False,True
+UK,2025,10,UK-2025-10,UK Prototype Top Film 2025-10,Independent|Drama,35.89,26.69,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+UK,2025,11,UK-2025-11,UK Prototype Top Film 2025-11,Romance|Drama,13.26,16.69,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+UK,2025,12,UK-2025-12,UK Prototype Top Film 2025-12,Drama|Romance,28.61,26.03,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+USA,2015,1,USA-2015-01,USA Prototype Top Film 2015-01,Art House|Independent,36.74,55.89,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+USA,2015,2,USA-2015-02,USA Prototype Top Film 2015-02,Superhero|Thriller,136.04,336.19,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+USA,2015,3,USA-2015-03,USA Prototype Top Film 2015-03,Action|Adventure,152.59,392.9,False,False,True,spectacle,synthetic_prototype,True,False,True,False,0.65,0.35,True,False
+USA,2015,4,USA-2015-04,USA Prototype Top Film 2015-04,Comedy|Independent,78.77,157.63,False,False,True,mixed,synthetic_prototype,False,True,False,False,0.2,0.8,False,True
+USA,2015,5,USA-2015-05,USA Prototype Top Film 2015-05,Sci-Fi|Musical,226.1,542.13,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False
+USA,2015,6,USA-2015-06,USA Prototype Top Film 2015-06,Drama|Musical,42.32,70.2,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+USA,2015,7,USA-2015-07,USA Prototype Top Film 2015-07,Adventure|Musical,134.65,185.29,False,True,True,spectacle,synthetic_prototype,True,False,True,False,0.8,0.2,True,False
+USA,2015,8,USA-2015-08,USA Prototype Top Film 2015-08,Crime|Superhero,86.5,114.76,False,False,False,mixed,synthetic_prototype,True,False,False,False,0.3,0.45,False,False
+USA,2015,9,USA-2015-09,USA Prototype Top Film 2015-09,Romance|Crime,46.97,51.79,True,False,False,story,synthetic_prototype,False,True,False,True,0.2,0.8,False,True
+USA,2015,10,USA-2015-10,USA Prototype Top Film 2015-10,Romance|Drama,49.56,50.28,False,False,False,story,synthetic_prototype,False,True,False,False,0.0,0.9,False,True
+USA,2015,11,USA-2015-11,USA Prototype Top Film 2015-11,Sci-Fi|Thriller,105.48,176.7,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+USA,2015,12,USA-2015-12,USA Prototype Top Film 2015-12,Independent|Romance,32.18,46.56,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+USA,2016,1,USA-2016-01,USA Prototype Top Film 2016-01,Superhero|Animation,220.49,693.29,True,False,False,spectacle,synthetic_prototype,True,False,True,False,0.65,0.25,True,False
+USA,2016,2,USA-2016-02,USA Prototype Top Film 2016-02,Adventure|Adventure,205.84,445.32,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+USA,2016,3,USA-2016-03,USA Prototype Top Film 2016-03,Action|Comedy,98.71,319.74,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+USA,2016,4,USA-2016-04,USA Prototype Top Film 2016-04,Superhero|Comedy,207.89,531.28,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+USA,2016,5,USA-2016-05,USA Prototype Top Film 2016-05,Drama|Independent,78.3,107.67,False,False,False,story,synthetic_prototype,False,True,False,False,0.0,0.9,False,True
+USA,2016,6,USA-2016-06,USA Prototype Top Film 2016-06,Superhero|Comedy,93.24,186.79,True,True,False,spectacle,synthetic_prototype,True,False,False,False,0.65,0.1,True,False
+USA,2016,7,USA-2016-07,USA Prototype Top Film 2016-07,Crime|Animation,39.19,59.32,False,False,False,mixed,synthetic_prototype,False,False,False,True,0.0,0.65,False,True
+USA,2016,8,USA-2016-08,USA Prototype Top Film 2016-08,Art House|Animation,61.29,69.36,True,False,False,story,synthetic_prototype,False,True,False,False,0.2,0.7,False,True
+USA,2016,9,USA-2016-09,USA Prototype Top Film 2016-09,Superhero|Thriller,106.06,94.19,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+USA,2016,10,USA-2016-10,USA Prototype Top Film 2016-10,Art House|Mystery,28.41,47.43,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+USA,2016,11,USA-2016-11,USA Prototype Top Film 2016-11,Adventure|Animation,151.3,258.78,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False
+USA,2016,12,USA-2016-12,USA Prototype Top Film 2016-12,Action|Animation,131.8,166.46,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+USA,2017,1,USA-2017-01,USA Prototype Top Film 2017-01,Superhero|Sci-Fi,93.57,158.03,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+USA,2017,2,USA-2017-02,USA Prototype Top Film 2017-02,Musical|Adventure,50.31,96.8,False,False,False,mixed,synthetic_prototype,True,False,False,False,0.3,0.45,False,False
+USA,2017,3,USA-2017-03,USA Prototype Top Film 2017-03,Comedy|Drama,66.55,82.22,False,False,False,mixed,synthetic_prototype,False,True,False,False,0.0,0.9,False,True
+USA,2017,4,USA-2017-04,USA Prototype Top Film 2017-04,Romance|Historical,60.92,56.29,False,False,True,story,synthetic_prototype,False,True,False,False,0.2,0.8,False,True
+USA,2017,5,USA-2017-05,USA Prototype Top Film 2017-05,Drama|Mystery,69.48,77.15,False,False,False,story,synthetic_prototype,False,True,False,False,0.0,0.9,False,True
+USA,2017,6,USA-2017-06,USA Prototype Top Film 2017-06,Thriller|Crime,135.52,228.06,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+USA,2017,7,USA-2017-07,USA Prototype Top Film 2017-07,Sci-Fi|Sci-Fi,201.6,351.96,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False
+USA,2017,8,USA-2017-08,USA Prototype Top Film 2017-08,Art House|Independent,50.59,82.52,False,False,False,story,synthetic_prototype,False,True,False,False,0.0,0.9,False,True
+USA,2017,9,USA-2017-09,USA Prototype Top Film 2017-09,Crime|Mystery,67.09,120.93,False,False,False,mixed,synthetic_prototype,False,False,False,False,0.0,0.55,False,False
+USA,2017,10,USA-2017-10,USA Prototype Top Film 2017-10,Fantasy|Sci-Fi,129.7,199.42,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+USA,2017,11,USA-2017-11,USA Prototype Top Film 2017-11,Sci-Fi|Thriller,218.79,377.12,False,True,True,spectacle,synthetic_prototype,True,False,True,False,0.8,0.2,True,False
+USA,2017,12,USA-2017-12,USA Prototype Top Film 2017-12,Adventure|Superhero,202.6,286.03,False,False,True,spectacle,synthetic_prototype,True,False,True,False,0.65,0.35,True,False
+USA,2018,1,USA-2018-01,USA Prototype Top Film 2018-01,Fantasy|Sci-Fi,188.19,357.27,False,False,True,spectacle,synthetic_prototype,True,False,True,False,0.65,0.35,True,False
+USA,2018,2,USA-2018-02,USA Prototype Top Film 2018-02,Thriller|Adventure,130.72,297.88,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False
+USA,2018,3,USA-2018-03,USA Prototype Top Film 2018-03,Fantasy|Action,138.31,355.31,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+USA,2018,4,USA-2018-04,USA Prototype Top Film 2018-04,Sci-Fi|Mystery,121.27,310.12,True,True,False,spectacle,synthetic_prototype,True,False,True,False,0.8,0.1,True,False
+USA,2018,5,USA-2018-05,USA Prototype Top Film 2018-05,Fantasy|Thriller,106.87,251.59,False,False,False,spectacle,synthetic_prototype,True,False,False,False,0.3,0.45,False,False
+USA,2018,6,USA-2018-06,USA Prototype Top Film 2018-06,Adventure|Sci-Fi,52.69,149.2,True,False,False,spectacle,synthetic_prototype,True,False,False,False,0.5,0.25,False,False
+USA,2018,7,USA-2018-07,USA Prototype Top Film 2018-07,Fantasy|Action,82.06,189.21,True,False,True,spectacle,synthetic_prototype,True,False,False,False,0.7,0.15,True,False
+USA,2018,8,USA-2018-08,USA Prototype Top Film 2018-08,Independent|Independent,5.0,7.44,False,False,True,story,synthetic_prototype,False,True,False,True,0.2,0.9,False,True
+USA,2018,9,USA-2018-09,USA Prototype Top Film 2018-09,Adventure|Mystery,115.67,368.22,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False
+USA,2018,10,USA-2018-10,USA Prototype Top Film 2018-10,Fantasy|Musical,138.8,319.11,True,True,False,spectacle,synthetic_prototype,True,False,True,False,0.8,0.1,True,False
+USA,2018,11,USA-2018-11,USA Prototype Top Film 2018-11,Superhero|Adventure,181.53,239.59,False,True,True,spectacle,synthetic_prototype,True,False,True,False,0.8,0.2,True,False
+USA,2018,12,USA-2018-12,USA Prototype Top Film 2018-12,Romance|Historical,31.56,31.87,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+USA,2019,1,USA-2019-01,USA Prototype Top Film 2019-01,Art House|Drama,23.64,34.86,True,False,True,story,synthetic_prototype,False,True,False,True,0.4,0.7,False,True
+USA,2019,2,USA-2019-02,USA Prototype Top Film 2019-02,Action|Superhero,146.23,571.91,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False
+USA,2019,3,USA-2019-03,USA Prototype Top Film 2019-03,Thriller|Mystery,155.54,411.4,False,True,False,spectacle,synthetic_prototype,True,False,True,False,0.6,0.3,True,False
+USA,2019,4,USA-2019-04,USA Prototype Top Film 2019-04,Sci-Fi|Fantasy,197.16,379.86,True,False,False,spectacle,synthetic_prototype,True,False,True,False,0.65,0.25,True,False
+USA,2019,5,USA-2019-05,USA Prototype Top Film 2019-05,Fantasy|Sci-Fi,155.92,435.63,True,True,False,spectacle,synthetic_prototype,True,False,True,False,0.8,0.1,True,False
+USA,2019,6,USA-2019-06,USA Prototype Top Film 2019-06,Fantasy|Animation,125.41,219.12,True,True,False,spectacle,synthetic_prototype,True,False,True,False,0.8,0.1,True,False
+USA,2019,7,USA-2019-07,USA Prototype Top Film 2019-07,Drama|Crime,55.94,84.73,False,False,False,story,synthetic_prototype,False,True,False,False,0.0,0.9,False,True
+USA,2019,8,USA-2019-08,USA Prototype Top Film 2019-08,Fantasy|Adventure,212.43,654.74,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False
+USA,2019,9,USA-2019-09,USA Prototype Top Film 2019-09,Thriller|Musical,170.92,293.09,False,False,True,spectacle,synthetic_prototype,True,False,True,False,0.65,0.35,True,False
+USA,2019,10,USA-2019-10,USA Prototype Top Film 2019-10,Historical|Musical,33.43,48.74,True,False,False,story,synthetic_prototype,False,True,False,True,0.2,0.8,False,True
+USA,2019,11,USA-2019-11,USA Prototype Top Film 2019-11,Adventure|Mystery,198.31,324.73,False,True,True,spectacle,synthetic_prototype,True,False,True,False,0.8,0.2,True,False
+USA,2019,12,USA-2019-12,USA Prototype Top Film 2019-12,Superhero|Comedy,132.73,211.17,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+USA,2020,1,USA-2020-01,USA Prototype Top Film 2020-01,Art House|Art House,47.39,61.95,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+USA,2020,2,USA-2020-02,USA Prototype Top Film 2020-02,Superhero|Superhero,161.94,332.96,True,True,False,spectacle,synthetic_prototype,True,False,True,False,0.8,0.1,True,False
+USA,2020,3,USA-2020-03,USA Prototype Top Film 2020-03,Historical|Mystery,48.35,54.51,False,False,False,story,synthetic_prototype,False,True,False,False,0.0,0.9,False,True
+USA,2020,4,USA-2020-04,USA Prototype Top Film 2020-04,Action|Mystery,108.36,179.19,False,True,True,spectacle,synthetic_prototype,True,False,False,False,0.65,0.2,True,False
+USA,2020,5,USA-2020-05,USA Prototype Top Film 2020-05,Fantasy|Musical,110.91,228.69,False,True,True,spectacle,synthetic_prototype,True,False,False,False,0.65,0.2,True,False
+USA,2020,6,USA-2020-06,USA Prototype Top Film 2020-06,Independent|Drama,35.14,40.65,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+USA,2020,7,USA-2020-07,USA Prototype Top Film 2020-07,Fantasy|Crime,212.54,563.31,True,False,False,spectacle,synthetic_prototype,True,False,True,False,0.65,0.25,True,False
+USA,2020,8,USA-2020-08,USA Prototype Top Film 2020-08,Fantasy|Mystery,182.04,342.59,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False
+USA,2020,9,USA-2020-09,USA Prototype Top Film 2020-09,Romance|Comedy,60.66,69.71,True,False,False,story,synthetic_prototype,False,True,False,False,0.2,0.7,False,True
+USA,2020,10,USA-2020-10,USA Prototype Top Film 2020-10,Superhero|Thriller,76.53,144.81,True,True,True,spectacle,synthetic_prototype,True,False,False,False,0.85,0.0,True,False
+USA,2020,11,USA-2020-11,USA Prototype Top Film 2020-11,Thriller|Comedy,212.82,439.46,False,True,True,spectacle,synthetic_prototype,True,False,True,False,0.8,0.2,True,False
+USA,2020,12,USA-2020-12,USA Prototype Top Film 2020-12,Romance|Romance,52.9,51.51,False,False,False,story,synthetic_prototype,False,True,False,False,0.0,0.9,False,True
+USA,2021,1,USA-2021-01,USA Prototype Top Film 2021-01,Thriller|Mystery,216.49,525.52,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+USA,2021,2,USA-2021-02,USA Prototype Top Film 2021-02,Crime|Action,86.89,162.45,False,True,False,mixed,synthetic_prototype,True,False,False,False,0.45,0.3,False,False
+USA,2021,3,USA-2021-03,USA Prototype Top Film 2021-03,Action|Crime,142.24,506.13,False,True,True,spectacle,synthetic_prototype,True,False,True,False,0.8,0.2,True,False
+USA,2021,4,USA-2021-04,USA Prototype Top Film 2021-04,Superhero|Action,231.02,712.94,True,True,False,spectacle,synthetic_prototype,True,False,True,False,0.8,0.1,True,False
+USA,2021,5,USA-2021-05,USA Prototype Top Film 2021-05,Adventure|Adventure,169.3,402.26,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+USA,2021,6,USA-2021-06,USA Prototype Top Film 2021-06,Action|Thriller,222.66,267.18,True,True,False,spectacle,synthetic_prototype,True,False,True,False,0.8,0.1,True,False
+USA,2021,7,USA-2021-07,USA Prototype Top Film 2021-07,Action|Mystery,146.56,356.95,True,False,False,spectacle,synthetic_prototype,True,False,True,False,0.65,0.25,True,False
+USA,2021,8,USA-2021-08,USA Prototype Top Film 2021-08,Adventure|Comedy,160.47,315.75,True,True,False,spectacle,synthetic_prototype,True,False,True,False,0.8,0.1,True,False
+USA,2021,9,USA-2021-09,USA Prototype Top Film 2021-09,Adventure|Sci-Fi,176.18,380.27,True,False,False,spectacle,synthetic_prototype,True,False,True,False,0.65,0.25,True,False
+USA,2021,10,USA-2021-10,USA Prototype Top Film 2021-10,Animation|Crime,56.53,76.88,False,False,False,mixed,synthetic_prototype,False,False,False,False,0.0,0.55,False,False
+USA,2021,11,USA-2021-11,USA Prototype Top Film 2021-11,Action|Crime,163.53,281.48,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False
+USA,2021,12,USA-2021-12,USA Prototype Top Film 2021-12,Thriller|Musical,161.22,177.59,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+USA,2022,1,USA-2022-01,USA Prototype Top Film 2022-01,Romance|Musical,34.93,66.22,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+USA,2022,2,USA-2022-02,USA Prototype Top Film 2022-02,Musical|Romance,83.34,210.61,True,False,False,mixed,synthetic_prototype,False,True,False,False,0.2,0.7,False,True
+USA,2022,3,USA-2022-03,USA Prototype Top Film 2022-03,Superhero|Sci-Fi,162.97,356.76,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False
+USA,2022,4,USA-2022-04,USA Prototype Top Film 2022-04,Romance|Crime,38.66,75.03,False,False,True,story,synthetic_prototype,False,True,False,True,0.2,0.9,False,True
+USA,2022,5,USA-2022-05,USA Prototype Top Film 2022-05,Independent|Mystery,90.75,158.41,False,False,True,story,synthetic_prototype,False,True,False,False,0.2,0.8,False,True
+USA,2022,6,USA-2022-06,USA Prototype Top Film 2022-06,Adventure|Fantasy,199.92,485.56,True,True,False,spectacle,synthetic_prototype,True,False,True,False,0.8,0.1,True,False
+USA,2022,7,USA-2022-07,USA Prototype Top Film 2022-07,Action|Superhero,279.61,518.19,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+USA,2022,8,USA-2022-08,USA Prototype Top Film 2022-08,Fantasy|Thriller,183.07,478.95,True,True,False,spectacle,synthetic_prototype,True,False,True,False,0.8,0.1,True,False
+USA,2022,9,USA-2022-09,USA Prototype Top Film 2022-09,Superhero|Action,134.64,309.43,True,False,False,spectacle,synthetic_prototype,True,False,True,False,0.65,0.25,True,False
+USA,2022,10,USA-2022-10,USA Prototype Top Film 2022-10,Art House|Drama,46.21,48.45,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+USA,2022,11,USA-2022-11,USA Prototype Top Film 2022-11,Thriller|Action,162.02,280.37,True,True,False,spectacle,synthetic_prototype,True,False,True,False,0.8,0.1,True,False
+USA,2022,12,USA-2022-12,USA Prototype Top Film 2022-12,Fantasy|Mystery,171.91,290.29,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+USA,2023,1,USA-2023-01,USA Prototype Top Film 2023-01,Historical|Drama,42.82,63.33,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+USA,2023,2,USA-2023-02,USA Prototype Top Film 2023-02,Crime|Comedy,46.22,84.48,False,False,True,mixed,synthetic_prototype,False,False,False,True,0.2,0.55,False,False
+USA,2023,3,USA-2023-03,USA Prototype Top Film 2023-03,Fantasy|Musical,236.76,531.43,True,False,False,spectacle,synthetic_prototype,True,False,True,False,0.65,0.25,True,False
+USA,2023,4,USA-2023-04,USA Prototype Top Film 2023-04,Romance|Art House,43.58,62.54,False,True,False,story,synthetic_prototype,False,True,False,True,0.15,0.85,False,True
+USA,2023,5,USA-2023-05,USA Prototype Top Film 2023-05,Sci-Fi|Action,144.51,233.3,False,False,True,spectacle,synthetic_prototype,True,False,True,False,0.65,0.35,True,False
+USA,2023,6,USA-2023-06,USA Prototype Top Film 2023-06,Animation|Mystery,84.16,147.21,True,False,False,mixed,synthetic_prototype,False,False,False,False,0.2,0.35,False,False
+USA,2023,7,USA-2023-07,USA Prototype Top Film 2023-07,Art House|Historical,37.99,47.44,False,False,True,story,synthetic_prototype,False,True,False,True,0.2,0.9,False,True
+USA,2023,8,USA-2023-08,USA Prototype Top Film 2023-08,Action|Sci-Fi,185.91,441.18,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+USA,2023,9,USA-2023-09,USA Prototype Top Film 2023-09,Romance|Mystery,46.97,48.02,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+USA,2023,10,USA-2023-10,USA Prototype Top Film 2023-10,Action|Mystery,160.11,312.55,False,True,False,spectacle,synthetic_prototype,True,False,True,False,0.6,0.3,True,False
+USA,2023,11,USA-2023-11,USA Prototype Top Film 2023-11,Historical|Historical,37.27,45.46,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+USA,2023,12,USA-2023-12,USA Prototype Top Film 2023-12,Sci-Fi|Fantasy,155.31,300.3,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+USA,2024,1,USA-2024-01,USA Prototype Top Film 2024-01,Action|Mystery,209.99,673.41,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False
+USA,2024,2,USA-2024-02,USA Prototype Top Film 2024-02,Romance|Drama,52.21,104.01,False,False,False,story,synthetic_prototype,False,True,False,False,0.0,0.9,False,True
+USA,2024,3,USA-2024-03,USA Prototype Top Film 2024-03,Adventure|Crime,203.45,480.34,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+USA,2024,4,USA-2024-04,USA Prototype Top Film 2024-04,Art House|Art House,76.11,46.84,False,False,False,story,synthetic_prototype,False,True,False,False,0.0,0.9,False,True
+USA,2024,5,USA-2024-05,USA Prototype Top Film 2024-05,Action|Superhero,191.64,467.5,False,True,True,spectacle,synthetic_prototype,True,False,True,False,0.8,0.2,True,False
+USA,2024,6,USA-2024-06,USA Prototype Top Film 2024-06,Thriller|Thriller,167.72,450.5,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+USA,2024,7,USA-2024-07,USA Prototype Top Film 2024-07,Historical|Animation,10.92,9.87,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+USA,2024,8,USA-2024-08,USA Prototype Top Film 2024-08,Independent|Musical,16.08,20.39,True,False,False,story,synthetic_prototype,False,True,False,True,0.2,0.8,False,True
+USA,2024,9,USA-2024-09,USA Prototype Top Film 2024-09,Fantasy|Animation,70.48,149.72,True,False,False,spectacle,synthetic_prototype,True,False,False,False,0.5,0.25,False,False
+USA,2024,10,USA-2024-10,USA Prototype Top Film 2024-10,Historical|Historical,25.68,28.54,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+USA,2024,11,USA-2024-11,USA Prototype Top Film 2024-11,Sci-Fi|Mystery,115.35,216.65,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+USA,2024,12,USA-2024-12,USA Prototype Top Film 2024-12,Sci-Fi|Musical,104.96,205.92,False,False,False,spectacle,synthetic_prototype,True,False,False,False,0.3,0.45,False,False
+USA,2025,1,USA-2025-01,USA Prototype Top Film 2025-01,Art House|Drama,8.29,13.8,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+USA,2025,2,USA-2025-02,USA Prototype Top Film 2025-02,Adventure|Mystery,170.41,432.47,False,True,True,spectacle,synthetic_prototype,True,False,True,False,0.8,0.2,True,False
+USA,2025,3,USA-2025-03,USA Prototype Top Film 2025-03,Fantasy|Crime,135.91,427.94,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False
+USA,2025,4,USA-2025-04,USA Prototype Top Film 2025-04,Fantasy|Adventure,114.07,264.3,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False
+USA,2025,5,USA-2025-05,USA Prototype Top Film 2025-05,Independent|Musical,10.93,12.11,False,False,False,story,synthetic_prototype,False,True,False,True,0.0,1.0,False,True
+USA,2025,6,USA-2025-06,USA Prototype Top Film 2025-06,Adventure|Animation,154.0,451.27,True,True,True,spectacle,synthetic_prototype,True,False,True,False,1.0,0.0,True,False
+USA,2025,7,USA-2025-07,USA Prototype Top Film 2025-07,Fantasy|Thriller,112.64,348.46,True,False,True,spectacle,synthetic_prototype,True,False,False,False,0.7,0.15,True,False
+USA,2025,8,USA-2025-08,USA Prototype Top Film 2025-08,Adventure|Thriller,225.52,618.67,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False
+USA,2025,9,USA-2025-09,USA Prototype Top Film 2025-09,Romance|Art House,61.31,58.97,False,False,False,story,synthetic_prototype,False,True,False,False,0.0,0.9,False,True
+USA,2025,10,USA-2025-10,USA Prototype Top Film 2025-10,Fantasy|Adventure,83.08,145.76,True,False,False,spectacle,synthetic_prototype,True,False,False,False,0.5,0.25,False,False
+USA,2025,11,USA-2025-11,USA Prototype Top Film 2025-11,Independent|Drama,49.73,103.5,True,False,False,story,synthetic_prototype,False,True,False,False,0.2,0.7,False,True
+USA,2025,12,USA-2025-12,USA Prototype Top Film 2025-12,Thriller|Adventure,203.83,337.54,True,False,True,spectacle,synthetic_prototype,True,False,True,False,0.85,0.15,True,False

@@ -1,0 +1,67 @@
+country,year,tiktok_interest,instagram_reels_interest,youtube_shorts_interest,source_label,short_form_index,top_movie_count,spectacle_cinema_index,story_driven_index,mass_cinema_share,story_cinema_share,avg_budget_musd,avg_box_office_musd,period,dataset_type
+France,2015,1.4,0.0,0.0,synthetic_prototype,0.47,12,0.362,0.6,33.3,58.3,44.386,87.288,2015-2019,synthetic_prototype
+France,2016,11.0,2.4,0.0,synthetic_prototype,4.47,12,0.171,0.754,8.3,66.7,41.386,69.813,2015-2019,synthetic_prototype
+France,2017,19.0,4.0,1.4,synthetic_prototype,8.13,12,0.433,0.475,50.0,41.7,62.843,118.502,2015-2019,synthetic_prototype
+France,2018,42.6,9.3,12.9,synthetic_prototype,21.6,12,0.288,0.625,33.3,58.3,52.768,126.137,2015-2019,synthetic_prototype
+France,2019,45.6,22.2,13.8,synthetic_prototype,27.2,12,0.362,0.546,41.7,50.0,61.078,113.312,2015-2019,synthetic_prototype
+France,2020,50.3,44.9,28.9,synthetic_prototype,41.37,12,0.325,0.588,25.0,58.3,52.418,89.045,2020-2025,synthetic_prototype
+France,2021,55.5,58.8,53.4,synthetic_prototype,55.9,12,0.2,0.717,16.7,66.7,42.335,73.039,2020-2025,synthetic_prototype
+France,2022,56.7,58.5,60.7,synthetic_prototype,58.63,12,0.388,0.554,41.7,50.0,56.669,119.183,2020-2025,synthetic_prototype
+France,2023,71.6,66.5,66.6,synthetic_prototype,68.23,12,0.442,0.417,41.7,16.7,75.238,139.587,2020-2025,synthetic_prototype
+France,2024,77.5,63.8,68.0,synthetic_prototype,69.77,12,0.471,0.446,41.7,33.3,83.947,170.893,2020-2025,synthetic_prototype
+France,2025,73.3,72.4,70.5,synthetic_prototype,72.07,12,0.521,0.388,66.7,33.3,68.749,173.282,2020-2025,synthetic_prototype
+India,2015,8.2,0.0,0.0,synthetic_prototype,2.73,12,0.446,0.425,50.0,33.3,99.118,226.967,2015-2019,synthetic_prototype
+India,2016,20.8,0.0,0.0,synthetic_prototype,6.93,12,0.3,0.6,33.3,58.3,68.583,148.528,2015-2019,synthetic_prototype
+India,2017,27.5,13.7,9.9,synthetic_prototype,17.03,12,0.438,0.458,50.0,25.0,99.473,236.278,2015-2019,synthetic_prototype
+India,2018,45.6,29.5,24.1,synthetic_prototype,33.07,12,0.517,0.404,41.7,41.7,94.881,209.278,2015-2019,synthetic_prototype
+India,2019,57.3,41.5,33.9,synthetic_prototype,44.23,12,0.621,0.308,75.0,16.7,139.407,277.072,2015-2019,synthetic_prototype
+India,2020,61.6,63.5,39.2,synthetic_prototype,54.77,12,0.675,0.296,75.0,25.0,122.932,259.85,2020-2025,synthetic_prototype
+India,2021,76.5,69.8,71.3,synthetic_prototype,72.53,12,0.671,0.312,75.0,25.0,137.748,301.376,2020-2025,synthetic_prototype
+India,2022,78.3,82.9,79.4,synthetic_prototype,80.2,12,0.521,0.438,58.3,41.7,91.957,179.491,2020-2025,synthetic_prototype
+India,2023,87.3,84.6,90.1,synthetic_prototype,87.33,12,0.629,0.321,75.0,16.7,120.688,268.108,2020-2025,synthetic_prototype
+India,2024,98.5,95.7,97.7,synthetic_prototype,97.3,12,0.5,0.458,58.3,41.7,101.348,220.081,2020-2025,synthetic_prototype
+India,2025,100.0,100.0,100.0,synthetic_prototype,100.0,12,0.617,0.333,66.7,25.0,117.717,251.399,2020-2025,synthetic_prototype
+Japan,2015,4.4,0.0,0.0,synthetic_prototype,1.47,12,0.396,0.433,25.0,25.0,77.192,143.979,2015-2019,synthetic_prototype
+Japan,2016,15.2,2.6,0.0,synthetic_prototype,5.93,12,0.4,0.504,41.7,41.7,80.398,162.542,2015-2019,synthetic_prototype
+Japan,2017,25.4,9.8,1.7,synthetic_prototype,12.3,12,0.379,0.571,25.0,50.0,75.93,123.596,2015-2019,synthetic_prototype
+Japan,2018,38.3,21.1,21.7,synthetic_prototype,27.03,12,0.446,0.475,50.0,33.3,86.149,181.108,2015-2019,synthetic_prototype
+Japan,2019,49.8,28.7,25.3,synthetic_prototype,34.6,12,0.408,0.483,41.7,41.7,75.414,118.499,2015-2019,synthetic_prototype
+Japan,2020,60.2,52.9,31.4,synthetic_prototype,48.17,12,0.417,0.483,41.7,41.7,85.586,175.761,2020-2025,synthetic_prototype
+Japan,2021,65.2,59.5,65.9,synthetic_prototype,63.53,12,0.454,0.471,41.7,33.3,83.998,188.38,2020-2025,synthetic_prototype
+Japan,2022,67.3,58.7,60.1,synthetic_prototype,62.03,12,0.538,0.408,66.7,33.3,90.73,192.725,2020-2025,synthetic_prototype
+Japan,2023,79.0,76.3,70.7,synthetic_prototype,75.33,12,0.467,0.408,41.7,25.0,82.192,140.405,2020-2025,synthetic_prototype
+Japan,2024,76.7,81.0,72.8,synthetic_prototype,76.83,12,0.25,0.7,33.3,66.7,66.422,110.274,2020-2025,synthetic_prototype
+Japan,2025,80.4,83.6,81.4,synthetic_prototype,81.8,12,0.642,0.288,66.7,8.3,109.641,243.011,2020-2025,synthetic_prototype
+South Korea,2015,15.5,0.0,0.0,synthetic_prototype,5.17,12,0.25,0.688,25.0,58.3,56.375,110.098,2015-2019,synthetic_prototype
+South Korea,2016,17.7,10.1,7.2,synthetic_prototype,11.67,12,0.25,0.712,25.0,75.0,35.802,75.507,2015-2019,synthetic_prototype
+South Korea,2017,38.6,30.3,15.3,synthetic_prototype,28.07,12,0.45,0.467,50.0,41.7,63.612,131.914,2015-2019,synthetic_prototype
+South Korea,2018,47.4,19.9,24.5,synthetic_prototype,30.6,12,0.225,0.721,8.3,66.7,57.642,110.204,2015-2019,synthetic_prototype
+South Korea,2019,54.9,36.5,30.8,synthetic_prototype,40.73,12,0.425,0.567,33.3,58.3,62.984,113.232,2015-2019,synthetic_prototype
+South Korea,2020,64.4,66.3,43.6,synthetic_prototype,58.1,12,0.442,0.488,41.7,41.7,88.583,177.193,2020-2025,synthetic_prototype
+South Korea,2021,71.2,64.7,64.1,synthetic_prototype,66.67,12,0.392,0.517,41.7,41.7,67.682,147.792,2020-2025,synthetic_prototype
+South Korea,2022,76.7,75.4,84.7,synthetic_prototype,78.93,12,0.542,0.375,66.7,33.3,82.256,154.255,2020-2025,synthetic_prototype
+South Korea,2023,85.9,86.3,82.4,synthetic_prototype,84.87,12,0.479,0.45,50.0,41.7,85.74,214.887,2020-2025,synthetic_prototype
+South Korea,2024,87.5,85.3,88.3,synthetic_prototype,87.03,12,0.542,0.388,58.3,25.0,93.262,198.597,2020-2025,synthetic_prototype
+South Korea,2025,100.0,92.7,100.0,synthetic_prototype,97.57,12,0.429,0.538,41.7,50.0,72.757,149.047,2020-2025,synthetic_prototype
+UK,2015,7.6,0.0,0.0,synthetic_prototype,2.53,12,0.575,0.371,75.0,25.0,99.299,233.097,2015-2019,synthetic_prototype
+UK,2016,16.6,0.0,0.0,synthetic_prototype,5.53,12,0.246,0.621,25.0,50.0,63.426,116.344,2015-2019,synthetic_prototype
+UK,2017,22.1,15.8,9.4,synthetic_prototype,15.77,12,0.242,0.633,25.0,50.0,52.706,97.739,2015-2019,synthetic_prototype
+UK,2018,49.0,21.5,18.8,synthetic_prototype,29.77,12,0.367,0.488,33.3,41.7,55.4,106.793,2015-2019,synthetic_prototype
+UK,2019,55.1,31.4,29.4,synthetic_prototype,38.63,12,0.35,0.558,41.7,50.0,57.558,112.944,2015-2019,synthetic_prototype
+UK,2020,56.4,54.5,35.5,synthetic_prototype,48.8,12,0.546,0.367,58.3,33.3,85.333,180.158,2020-2025,synthetic_prototype
+UK,2021,60.6,64.3,62.5,synthetic_prototype,62.47,12,0.408,0.492,41.7,41.7,68.328,152.852,2020-2025,synthetic_prototype
+UK,2022,71.8,70.7,72.6,synthetic_prototype,71.7,12,0.421,0.413,58.3,25.0,74.658,157.668,2020-2025,synthetic_prototype
+UK,2023,80.9,74.8,75.5,synthetic_prototype,77.07,12,0.558,0.358,58.3,25.0,73.849,155.198,2020-2025,synthetic_prototype
+UK,2024,84.3,74.9,77.8,synthetic_prototype,79.0,12,0.25,0.683,25.0,66.7,55.107,92.136,2020-2025,synthetic_prototype
+UK,2025,85.7,84.0,91.6,synthetic_prototype,87.1,12,0.254,0.662,16.7,58.3,59.279,114.501,2020-2025,synthetic_prototype
+USA,2015,7.7,0.0,0.0,synthetic_prototype,2.57,12,0.404,0.554,41.7,50.0,93.992,181.693,2015-2019,synthetic_prototype
+USA,2016,19.7,3.8,0.0,synthetic_prototype,7.83,12,0.588,0.312,66.7,33.3,118.543,248.302,2015-2019,synthetic_prototype
+USA,2017,32.0,20.4,14.6,synthetic_prototype,22.33,12,0.471,0.433,50.0,33.3,112.227,176.377,2015-2019,synthetic_prototype
+USA,2018,47.9,28.5,23.1,synthetic_prototype,33.17,12,0.621,0.317,66.7,16.7,107.723,239.734,2015-2019,synthetic_prototype
+USA,2019,58.7,41.3,33.7,synthetic_prototype,44.57,12,0.633,0.333,75.0,25.0,133.972,305.832,2015-2019,synthetic_prototype
+USA,2020,67.7,62.3,44.2,synthetic_prototype,58.07,12,0.454,0.467,58.3,41.7,109.132,209.112,2020-2025,synthetic_prototype
+USA,2021,74.7,63.4,69.9,synthetic_prototype,69.33,12,0.733,0.167,83.3,0.0,161.091,347.117,2020-2025,synthetic_prototype
+USA,2022,77.5,73.8,77.3,synthetic_prototype,76.2,12,0.542,0.425,58.3,41.7,132.336,273.189,2020-2025,synthetic_prototype
+USA,2023,92.6,80.1,89.5,synthetic_prototype,87.4,12,0.388,0.546,41.7,41.7,101.801,193.103,2020-2025,synthetic_prototype
+USA,2024,87.1,89.5,93.5,synthetic_prototype,90.03,12,0.471,0.471,41.7,41.7,103.716,237.808,2020-2025,synthetic_prototype
+USA,2025,100.0,100.0,100.0,synthetic_prototype,100.0,12,0.55,0.4,58.3,33.3,110.81,267.899,2020-2025,synthetic_prototype

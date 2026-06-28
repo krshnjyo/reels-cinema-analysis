@@ -1,0 +1,1 @@
+This project currently uses a clearly labeled prototype dataset because live public data access may not be available in the coding environment. The code structure is designed so that real IMDb, TMDB, Google Trends, and box-office datasets can be added later.

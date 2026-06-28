@@ -1,0 +1,8 @@
+,short_form_index,spectacle_cinema_index,story_driven_index,mass_cinema_share,story_cinema_share,avg_budget_musd,avg_box_office_musd
+short_form_index,1.0,0.372,-0.313,0.344,-0.278,0.314,0.332
+spectacle_cinema_index,0.372,1.0,-0.966,0.936,-0.861,0.854,0.868
+story_driven_index,-0.313,-0.966,1.0,-0.908,0.936,-0.817,-0.827
+mass_cinema_share,0.344,0.936,-0.908,1.0,-0.807,0.807,0.835
+story_cinema_share,-0.278,-0.861,0.936,-0.807,1.0,-0.755,-0.758
+avg_budget_musd,0.314,0.854,-0.817,0.807,-0.755,1.0,0.963
+avg_box_office_musd,0.332,0.868,-0.827,0.835,-0.758,0.963,1.0

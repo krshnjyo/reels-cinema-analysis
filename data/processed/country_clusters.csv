@@ -1,0 +1,7 @@
+country,cluster,avg_short_form_index,avg_spectacle_cinema_index,avg_story_driven_index,avg_mass_cinema_share,avg_story_cinema_share
+India,3,54.193,0.54,0.396,59.845,31.827
+USA,3,53.773,0.532,0.402,58.336,32.582
+Japan,1,44.456,0.436,0.475,43.2,36.364
+UK,1,47.125,0.383,0.513,41.664,42.427
+South Korea,1,53.583,0.402,0.537,40.155,48.491
+France,2,38.895,0.36,0.555,36.373,48.482

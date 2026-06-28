@@ -1,0 +1,169 @@
+# From Reels to Mass Cinema
+
+## A Cross-Country Data Analysis of Short-Form Video Culture and Cinema Consumption Patterns
+
+**Project type:** Personal Data Science Portfolio Project  
+**Repository URL:** https://github.com/krshnjyo/reels-cinema-analysis.git
+
+## Short Project Summary
+
+This project explores whether short-form video interest is associated with changing cinema consumption patterns across countries, especially preference for spectacle-driven or mass cinema. It uses a reproducible Python workflow to generate prototype data, clean it, engineer features, analyze trends, create visualizations, and produce a research-style report.
+
+The current version uses a clearly labeled synthetic/prototype dataset. It is designed so real IMDb, TMDB, Google Trends, and public box-office datasets can be inserted later.
+
+## Why This Project Matters
+
+Short-form video platforms shape how many audiences discover songs, stars, trailers, edits, memes, and film discourse. At the same time, cinema markets continue to debate the dominance of franchises, sequels, VFX-heavy spectacle films, and local mass entertainers. This project turns that cultural question into a transparent data science workflow while avoiding causal overclaims.
+
+## Research Question
+
+Is short-form video interest associated with increased audience preference for spectacle-driven or mass cinema across countries?
+
+## Dataset Description
+
+Countries included:
+
+- India
+- USA
+- UK
+- France
+- South Korea
+- Japan
+
+Time period: 2015-2025
+
+Prototype raw data:
+
+- `data/raw/prototype_shortform_interest.csv`
+- `data/raw/prototype_movies.csv`
+- `data/raw/prototype_dataset_notice.md`
+
+Processed data:
+
+- `data/processed/country_year_features.csv`
+- `data/processed/movie_features.csv`
+- summary tables for descriptive statistics, country comparison, yearly trends, pre/post comparison, correlations, clustering, and regression metadata
+
+## Methodology
+
+1. Generate clearly labeled prototype country-year short-form interest data.
+2. Generate movie-level top-release prototype data.
+3. Clean country names, years, platform scores, budgets, box-office fields, and boolean indicators.
+4. Engineer `short_form_index`, `spectacle_cinema_index`, `story_driven_index`, `mass_cinema_share`, and `story_cinema_share`.
+5. Run descriptive statistics, country-wise comparison, year-wise trend analysis, pre/post comparison, correlation analysis, simple regression, and optional clustering.
+6. Save charts, processed data, a Markdown report, and a PDF report.
+
+## Key Charts
+
+- ![Short-form video interest by country](figures/short_form_interest_by_country.png)
+- ![Mass cinema share by country](figures/mass_cinema_share_by_country.png)
+- ![Story-driven cinema share by country](figures/story_driven_share_by_country.png)
+- ![Year-wise spectacle cinema trend](figures/spectacle_cinema_trend.png)
+- ![Correlation heatmap](figures/correlation_heatmap.png)
+- ![Short-form index vs spectacle cinema index](figures/shortform_vs_spectacle_scatter.png)
+- ![Pre/post comparison chart](figures/pre_post_comparison.png)
+
+## Main Findings
+
+Because the current data is synthetic/prototype data, the findings are best read as a demonstration of the workflow.
+
+- The prototype correlation between `short_form_index` and `spectacle_cinema_index` is **0.37**.
+- A simple descriptive regression estimates a slope of **0.0015** spectacle-index points per one-point increase in short-form interest, with **R-squared = 0.14**.
+- Average short-form interest increases from **18.87** in 2015-2019 to **73.50** in 2020-2025 in the prototype data.
+- Average mass cinema share changes from **41.39%** in 2015-2019 to **50.93%** in 2020-2025 in the prototype data.
+- These patterns suggest an association in the prototype dataset only. They do not show that short-form video caused cinema preferences to change.
+
+## Limitations
+
+- The current dataset is synthetic/prototype data, not real market evidence.
+- The cinema categories are simplified into engineered indicators.
+- Country-year aggregates cannot explain individual audience behavior.
+- Correlation and regression do not establish causality.
+- External factors such as streaming growth, pandemic theater closures, ticket prices, marketing budgets, release calendars, and local star systems are not fully modeled.
+
+## How to Run the Project
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python src/analysis.py
+python src/reporting.py
+```
+
+To run the notebook:
+
+```bash
+jupyter notebook notebooks/reels_cinema_analysis.ipynb
+```
+
+## Folder Structure
+
+```text
+reels-cinema-analysis/
+|-- data/
+|   |-- raw/
+|   `-- processed/
+|-- notebooks/
+|   `-- reels_cinema_analysis.ipynb
+|-- reports/
+|   |-- final_report.md
+|   `-- final_report.pdf
+|-- figures/
+|-- src/
+|   |-- data_collection.py
+|   |-- data_cleaning.py
+|   |-- feature_engineering.py
+|   |-- analysis.py
+|   |-- visualization.py
+|   `-- reporting.py
+|-- README.md
+|-- requirements.txt
+|-- .gitignore
+`-- LICENSE
+```
+
+## Technologies Used
+
+- Python
+- pandas
+- NumPy
+- matplotlib
+- seaborn
+- scikit-learn
+- Jupyter Notebook
+- ReportLab
+
+## Resume Bullet
+
+Built a reproducible Python data science portfolio project analyzing the association between short-form video interest and spectacle-driven cinema preference across six countries, including prototype data generation, feature engineering, correlation/regression analysis, clustering, visualizations, and a research-style report.
+
+## 2-Line Resume Project Description
+
+Developed a cross-country data analysis workflow studying whether short-form video interest is associated with spectacle-driven or mass cinema indicators from 2015-2025.  
+Implemented data generation, cleaning, feature engineering, visualization, correlation/regression analysis, clustering, and automated Markdown/PDF reporting in Python.
+
+## LinkedIn Post Draft
+
+I built a new personal data science portfolio project: **From Reels to Mass Cinema**.
+
+The project explores whether short-form video interest is associated with audience preference for spectacle-driven or mass cinema across India, USA, UK, France, South Korea, and Japan from 2015-2025. The current version uses clearly labeled prototype data, avoids causal claims, and focuses on a reproducible workflow: data cleaning, feature engineering, visualization, correlation analysis, simple regression, clustering, and a research-style report.
+
+GitHub: https://github.com/krshnjyo/reels-cinema-analysis.git
+
+## GitHub Repository Description
+
+Personal data science portfolio project analyzing associations between short-form video interest and spectacle-driven cinema preference across countries using Python, prototype data, visualizations, and reproducible reporting.
+
+## Future Improvements
+
+- Replace prototype data with real IMDb non-commercial datasets.
+- Add TMDB metadata using an API key.
+- Add Google Trends data for TikTok, Instagram Reels, and YouTube Shorts.
+- Add public box-office data where available.
+- Include country fixed effects, pandemic period controls, streaming penetration variables, and release calendar controls.
+- Add robustness checks for alternate spectacle/story-driven scoring rules.
+
+## Path Toward an Academic Paper
+
+This project could later be improved into an IEEE-style or academic paper by replacing prototype data with real, documented datasets; adding a formal literature review; validating feature definitions; using stronger statistical controls; documenting threats to validity; and performing robustness checks. The current version is only a personal portfolio project and does not make peer-reviewed or causal claims.
