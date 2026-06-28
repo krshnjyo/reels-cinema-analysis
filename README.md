@@ -140,6 +140,16 @@ To run the notebook:
 jupyter notebook notebooks/reels_cinema_analysis.ipynb
 ```
 
+## Project Website
+
+The website is a simple Next.js presentation layer for the report. The Jupyter Notebook remains the analysis file.
+
+```bash
+cd website
+npm install
+npm run dev
+```
+
 ## Folder Structure
 
 ```text
@@ -153,6 +163,13 @@ reels-cinema-analysis/
 |-- reports/
 |   |-- final_report.md
 |   `-- final_report.pdf
+|-- website/
+|   |-- pages/
+|   |-- public/
+|   |-- styles/
+|   |-- package.json
+|   |-- next.config.js
+|   `-- README.md
 |-- figures/
 |   `-- sensitivity_analysis.png
 |-- src/

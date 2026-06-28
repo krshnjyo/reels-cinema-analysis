@@ -7,4 +7,6 @@ __pycache__/
 venv/
 tmp/
 *.log
-
+node_modules/
+.next/
+out/

@@ -1,0 +1,318 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #fff;
+  color: #000;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.5;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+main {
+  overflow: hidden;
+}
+
+.shell {
+  width: min(1120px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+.hero {
+  min-height: 88vh;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+.heroShell {
+  padding: 96px 0;
+}
+
+.eyebrow,
+.sectionLabel {
+  margin: 0 0 16px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  max-width: 900px;
+  margin-bottom: 24px;
+  font-size: clamp(56px, 8vw, 108px);
+  line-height: 0.96;
+  font-weight: 700;
+}
+
+h2 {
+  max-width: 720px;
+  margin-bottom: 0;
+  font-size: clamp(28px, 4vw, 48px);
+  line-height: 1.08;
+  font-weight: 650;
+}
+
+h3 {
+  margin-bottom: 12px;
+  font-size: 18px;
+  line-height: 1.2;
+}
+
+.heroText {
+  max-width: 720px;
+  margin-bottom: 32px;
+  font-size: clamp(20px, 2vw, 28px);
+  line-height: 1.35;
+}
+
+.buttonRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 12px 22px;
+  border: 1px solid #000;
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 650;
+  transition: background 160ms ease, color 160ms ease;
+}
+
+.buttonPrimary {
+  background: #000;
+  color: #fff;
+}
+
+.buttonPrimary:hover {
+  background: #fff;
+  color: #000;
+}
+
+.buttonSecondary {
+  background: #fff;
+  color: #000;
+}
+
+.buttonSecondary:hover {
+  background: #000;
+  color: #fff;
+}
+
+.section {
+  padding: 96px 0;
+}
+
+.borderedSection {
+  border-top: 1px solid rgba(0, 0, 0, 0.12);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+.compactSection {
+  padding-top: 48px;
+}
+
+.twoColumn,
+.threeColumn,
+.splitLists {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: 64px;
+  align-items: start;
+}
+
+.threeColumn {
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+}
+
+.copyBlock,
+.statementList {
+  max-width: 720px;
+  font-size: 19px;
+}
+
+.copyBlock p,
+.statementList p {
+  margin-bottom: 18px;
+}
+
+blockquote {
+  max-width: 900px;
+  margin: 0;
+  font-size: clamp(30px, 5vw, 64px);
+  line-height: 1.08;
+  font-weight: 650;
+}
+
+.sectionHeader {
+  margin-bottom: 36px;
+}
+
+.sectionHeader h2 {
+  margin-bottom: 0;
+}
+
+.tagGrid,
+.featureList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.tag,
+.featureList code {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 10px 16px;
+  border: 1px solid #000;
+  border-radius: 999px;
+  background: #fff;
+  color: #000;
+  font-size: 15px;
+  font-weight: 650;
+}
+
+.featureList code {
+  font-family: inherit;
+}
+
+.cardGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.card,
+.figureCard,
+.downloadBox {
+  border: 1px solid rgba(0, 0, 0, 0.16);
+  border-radius: 8px;
+  background: #fff;
+}
+
+.card {
+  min-height: 180px;
+  padding: 24px;
+}
+
+.card p {
+  margin-bottom: 0;
+  font-size: 16px;
+}
+
+.figureGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.figureCard {
+  margin: 0;
+  padding: 14px;
+}
+
+.figureCard img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid rgba(0, 0, 0, 0.10);
+  border-radius: 6px;
+}
+
+.figureCard figcaption {
+  padding: 14px 4px 2px;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.splitLists {
+  gap: 32px;
+}
+
+ul {
+  margin: 28px 0 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid rgba(0, 0, 0, 0.14);
+}
+
+li {
+  padding: 16px 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.14);
+  font-size: 17px;
+}
+
+.downloadSection {
+  padding-top: 32px;
+}
+
+.downloadBox {
+  padding: clamp(32px, 6vw, 64px);
+}
+
+.downloadBox p:not(.sectionLabel) {
+  max-width: 640px;
+  margin: 20px 0 28px;
+  font-size: 18px;
+}
+
+@media (max-width: 860px) {
+  .shell {
+    width: min(100% - 28px, 680px);
+  }
+
+  .hero {
+    min-height: auto;
+  }
+
+  .heroShell,
+  .section {
+    padding: 64px 0;
+  }
+
+  h1 {
+    font-size: clamp(46px, 14vw, 72px);
+  }
+
+  .twoColumn,
+  .threeColumn,
+  .splitLists,
+  .cardGrid,
+  .figureGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .twoColumn,
+  .threeColumn {
+    gap: 28px;
+  }
+
+  .card {
+    min-height: auto;
+  }
+}
