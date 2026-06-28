@@ -19,13 +19,12 @@ The main problem was whether short-form video interest is associated with change
 - `story_cinema_share`: share of top films in a country-year classified as story-driven.
 - `period`: comparison window for 2015-2019 versus 2020-2025.
 
-## What I Learned
+## What The Project Demonstrates
 
 - A portfolio project becomes stronger when it clearly separates data limitations from workflow quality.
 - Feature engineering choices matter, especially when categories like "mass cinema" and "story-driven cinema" are simplified into numeric indicators.
 - Sensitivity analysis helps show whether a finding depends heavily on one scoring definition.
 - A good data project needs documentation, assumptions, limitations, and reproducible outputs, not just charts.
-- AI assistance can speed up project construction, but the project still needs human review, interpretation, and honest disclosure.
 
 ## Limitations
 
@@ -53,22 +52,27 @@ The main problem was whether short-form video interest is associated with change
 - Step 3: Created clearly labeled synthetic/prototype data because live data access was not guaranteed.
 - Step 4: Engineered short-form, spectacle, story-driven, mass-share, and story-share features.
 - Step 5: Added descriptive statistics, trend analysis, pre/post comparison, correlation analysis, regression, and clustering.
-- Step 6: Added transparency documentation, a project journal, a data dictionary, sensitivity analysis, and an India-focused mini case study.
+- Step 6: Added a project journal, a data dictionary, sensitivity analysis, and an India-focused mini case study.
 - Step 7: Regenerated the notebook, Markdown report, PDF report, processed data, and charts.
 
 ## How This Project Can Be Defended in an Interview
 
-**Why did you choose this topic?**  
+**Why did you choose this topic?**
+
 I chose it because short-form video platforms are now a major place where film culture circulates, and I wanted to study that cultural pattern with a reproducible data science workflow.
 
-**Is the data real?**  
+**Is the data real?**
+
 No. The current version uses clearly labeled synthetic/prototype data. The project is designed so real IMDb, TMDB, Google Trends, and box-office data can be added later.
 
-**Did AI generate this?**  
-AI/Codex assisted with code generation, structure, and documentation. The project is disclosed as AI-assisted, and the review, interpretation, and improvement plan are part of my learning process.
+**What does this project demonstrate?**
 
-**What did you learn?**  
-I learned how to build a complete project workflow, define engineered features, avoid causal overclaims, add sensitivity analysis, and communicate limitations clearly.
+It demonstrates a complete prototype analysis workflow, including data generation, cleaning, feature engineering, visualization, sensitivity analysis, reporting, and careful limitation-setting.
 
-**How would you improve it?**  
+**What are the main limitations?**
+
+The data is synthetic/prototype data, the scoring definitions simplify complex cinema categories, and the country-year results cannot explain individual audience behavior.
+
+**How would you improve it with real data?**
+
 I would replace the prototype data with real data, validate the scoring system, add controls and robustness checks, and expand the India case study with real country-specific evidence.

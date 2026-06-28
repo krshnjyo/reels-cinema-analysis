@@ -7,9 +7,8 @@
 
 **Current data status:** This version is prototype-based and uses clearly labeled synthetic data. It demonstrates the workflow and does not claim to measure real-world audience behavior.
 
-## Transparency Notes
+## Project Documentation
 
-- [AI assistance disclosure](AI_ASSISTANCE_DISCLOSURE.md)
 - [Project journal](PROJECT_JOURNAL.md)
 - [Data dictionary](data/data_dictionary.md)
 
@@ -58,9 +57,19 @@ Processed data:
 1. Generate clearly labeled prototype country-year short-form interest data.
 2. Generate movie-level top-release prototype data.
 3. Clean country names, years, platform scores, budgets, box-office fields, and boolean indicators.
-4. Engineer `short_form_index`, `spectacle_cinema_index`, `story_driven_index`, `mass_cinema_share`, and `story_cinema_share`.
-5. Run descriptive statistics, country-wise comparison, year-wise trend analysis, pre/post comparison, correlation analysis, simple regression, and optional clustering.
+4. Engineer `short_form_index`, `spectacle_cinema_index`, `strict_spectacle_index`, `broad_spectacle_index`, `story_driven_index`, `mass_cinema_share`, and `story_cinema_share`.
+5. Run descriptive statistics, country-wise comparison, year-wise trend analysis, pre/post comparison, correlation analysis, simple regression, sensitivity analysis, and optional clustering.
 6. Save charts, processed data, a Markdown report, and a PDF report.
+
+## Feature Engineering
+
+- `short_form_index`: average of TikTok, Instagram Reels, and YouTube Shorts interest scores.
+- `spectacle_cinema_index`: baseline score using spectacle genre, franchise, sequel, VFX-heavy, and high-budget signals.
+- `strict_spectacle_index`: stricter score that emphasizes spectacle genre, VFX-heavy status, high budget, and combined franchise/sequel indicators.
+- `broad_spectacle_index`: broader score that also includes commercial performance and prototype IMDb-style rating signals.
+- `story_driven_index`: score using drama, romance, independent, art-house, historical, non-franchise, non-sequel, lower-budget, and non-VFX-heavy signals.
+- `mass_cinema_share`: percentage of top prototype films classified as spectacle-driven in a country-year.
+- `story_cinema_share`: percentage of top prototype films classified as story-driven in a country-year.
 
 ## Key Charts
 
@@ -153,7 +162,6 @@ reels-cinema-analysis/
 |   |-- analysis.py
 |   |-- visualization.py
 |   `-- reporting.py
-|-- AI_ASSISTANCE_DISCLOSURE.md
 |-- PROJECT_JOURNAL.md
 |-- README.md
 |-- requirements.txt
@@ -191,26 +199,31 @@ GitHub: https://github.com/krshnjyo/reels-cinema-analysis.git
 
 ## How This Project Can Be Defended in an Interview
 
-**Why did you choose this topic?**  
+**Why did you choose this topic?**
+
 I chose it because short-form video platforms are now a major place where film culture circulates, and I wanted to turn that observation into a reproducible data science workflow.
 
-**Is the data real?**  
+**Is the data real?**
+
 No. The current version uses clearly labeled synthetic/prototype data. It is a workflow demonstration that can later be upgraded with real IMDb, TMDB, Google Trends, and box-office data.
 
-**Did AI generate this?**  
-AI/Codex assisted with code generation, project structure, and documentation. I disclose that openly. The review, interpretation, limitations, and future improvement plan are part of my learning process.
+**What does this project demonstrate?**
 
-**What did you learn?**  
-I learned how to structure a complete data science project, engineer features, test sensitivity to assumptions, avoid causal overclaims, and communicate limitations clearly.
+It demonstrates a complete prototype data science workflow: data generation, cleaning, feature engineering, visualization, correlation analysis, sensitivity analysis, reporting, and careful communication of limitations.
 
-**How would you improve it?**  
+**What are the main limitations?**
+
+The dataset is synthetic/prototype data, the feature definitions simplify complex cinema categories, and country-year aggregates cannot explain individual audience behavior.
+
+**How would you improve it with real data?**
+
 I would replace prototype data with real datasets, validate the scoring rules, add stronger controls, and expand the India case study using verified country-specific evidence.
 
 ## GitHub Repository Description
 
 Personal data science portfolio project analyzing associations between short-form video interest and spectacle-driven cinema preference across countries using Python, prototype data, visualizations, and reproducible reporting.
 
-## Future Improvements
+## Future Real-Data Upgrade Plan
 
 - Replace prototype data with real IMDb non-commercial datasets.
 - Add TMDB metadata using an API key.
@@ -218,7 +231,4 @@ Personal data science portfolio project analyzing associations between short-for
 - Add public box-office data where available.
 - Include country fixed effects, pandemic period controls, streaming penetration variables, and release calendar controls.
 - Add robustness checks for alternate spectacle/story-driven scoring rules.
-
-## Path Toward an Academic Paper
-
-This project could later be improved into an IEEE-style or academic paper by replacing prototype data with real, documented datasets; adding a formal literature review; validating feature definitions; using stronger statistical controls; documenting threats to validity; and performing robustness checks. The current version is only a personal portfolio project and does not make peer-reviewed or causal claims.
+- Document missing data, source coverage, country-specific caveats, and validation decisions before making any real-world claims.

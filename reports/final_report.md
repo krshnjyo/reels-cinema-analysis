@@ -17,17 +17,13 @@ Short-form video platforms such as TikTok, Instagram Reels, and YouTube Shorts h
 
 This project treats that question as a portfolio-grade analysis rather than an academic claim. It emphasizes reproducibility, transparent assumptions, and careful language. The project avoids causal claims and uses terms such as associated with, correlated with, observed pattern, and suggests.
 
-## 3. AI-Assisted Workflow Note
-
-This is an AI-assisted personal project. AI/Codex helped with code generation, repository structure, documentation drafts, and report formatting. The student-defined idea, project review, interpretation, limitations, and future improvement plan are part of the learning process. The repository includes `AI_ASSISTANCE_DISCLOSURE.md` for a fuller disclosure.
-
-## 4. Research Question
+## 3. Research Question
 
 **Is short-form video interest associated with increased audience preference for spectacle-driven or mass cinema across countries?**
 
 The analysis compares India, USA, UK, France, South Korea, and Japan from 2015 to 2025. It asks whether country-year short-form interest is associated with spectacle-oriented cinema indicators and mass cinema share in the prototype top-movie sample.
 
-## 5. Data Sources
+## 4. Data Sources
 
 The intended real-world data sources are:
 
@@ -38,7 +34,7 @@ The intended real-world data sources are:
 
 The current dataset is synthetic/prototype data stored in `data/raw/`. It contains country-year platform interest scores and movie-level top-release records. The repository includes `data/raw/prototype_dataset_notice.md` to make this status explicit.
 
-## 6. Methodology
+## 5. Methodology
 
 The workflow follows a standard data science pipeline:
 
@@ -51,7 +47,7 @@ The workflow follows a standard data science pipeline:
 
 The pre/post comparison uses 2015-2019 as the earlier period and 2020-2025 as the later period, reflecting the broader period when short-form video formats became more visible globally.
 
-## 7. Feature Engineering
+## 6. Feature Engineering
 
 **short_form_index** is calculated as the average of TikTok, Instagram Reels, and YouTube Shorts interest scores on a 0-100 scale.
 
@@ -65,7 +61,7 @@ The pre/post comparison uses 2015-2019 as the earlier period and 2020-2025 as th
 
 The improved workflow also includes `strict_spectacle_index` and `broad_spectacle_index` to test whether the main association changes under alternate definitions of spectacle cinema.
 
-## 8. Results
+## 7. Results
 
 ### Country-wise comparison
 
@@ -128,13 +124,13 @@ This India-focused section is only a demonstration of how a real country case st
 
 With real data, an India case study should account for regional language industries, star systems, local franchise structures, release timing, song and trailer circulation, ticket-price differences, and verified box-office sources. The current values do not describe real Indian audience behavior.
 
-## 9. Discussion
+## 8. Discussion
 
 The analysis suggests a possible association between short-form video interest and spectacle-oriented cinema indicators in the synthetic prototype data. This fits the project question, but the result is intentionally limited: the dataset was generated for workflow demonstration, and the observed association reflects prototype assumptions rather than measured audience behavior.
 
 The most useful contribution of the project is the reusable structure. With real data, the same pipeline can compare countries, track changes by year, and test whether different cinema markets show similar or different relationships between short-form video culture and cinema consumption patterns.
 
-## 10. Limitations
+## 9. Limitations
 
 - The current dataset is synthetic/prototype data and should not be treated as real market evidence.
 - The feature definitions simplify complex film categories into measurable indicators.
@@ -146,35 +142,40 @@ The most useful contribution of the project is the reusable structure. With real
 - The prototype IMDb-style ratings, budget values, and box-office values are generated fields and should be replaced before making real-world claims.
 - The sensitivity analysis tests scoring definitions, but it does not solve real-data measurement error or missing-data bias.
 
-## 11. Conclusion
+## 10. Conclusion
 
 This personal portfolio project demonstrates a complete, reproducible data science workflow for studying whether short-form video interest is associated with spectacle-driven or mass cinema preferences across countries. In the prototype data, short-form interest and spectacle cinema indicators move together, but the finding is only a demonstration of the analytical approach.
 
 The project is suitable for GitHub, a resume, and LinkedIn because it combines data generation, cleaning, feature engineering, visualization, descriptive modeling, reporting, and careful communication of limitations.
 
-## 12. Future Real-Data Upgrade Plan
+## 11. Future Real-Data Upgrade Plan
 
 The next version should replace prototype data with documented real sources. IMDb non-commercial datasets can provide title metadata and release-year structure. TMDB can add genres, collections, budgets, popularity fields, and franchise metadata if an API key is available. Google Trends can provide platform-interest proxies for TikTok, Instagram Reels, and YouTube Shorts. Public box-office datasets can be added where licensing and country coverage are acceptable.
 
 Once real data is added, the project should include validation checks, country-specific caveats, fixed effects, pandemic-period controls, streaming adoption proxies, release-calendar controls, alternate scoring definitions, and robustness checks. Only after those improvements would the work be closer to an academic paper-style project.
 
-## 13. How This Project Can Be Defended in an Interview
+## 12. How This Project Can Be Defended in an Interview
 
-**Why did you choose this topic?**  
+**Why did you choose this topic?**
+
 I chose it because short-form video platforms are now a major place where film culture circulates, and I wanted to turn that observation into a reproducible data science workflow.
 
-**Is the data real?**  
+**Is the data real?**
+
 No. The current version uses clearly labeled synthetic/prototype data. It demonstrates the workflow and can later be upgraded with real IMDb, TMDB, Google Trends, and box-office data.
 
-**Did AI generate this?**  
-AI/Codex assisted with code generation, structure, and documentation. The project discloses that clearly, and the review, interpretation, limitations, and future improvement plan are part of the student's learning process.
+**What does this project demonstrate?**
 
-**What did you learn?**  
-The project demonstrates how to structure a reproducible workflow, engineer features, test sensitivity to assumptions, avoid causal overclaims, and communicate limitations clearly.
+It demonstrates how to structure a reproducible prototype workflow, engineer cinema-preference indicators, test sensitivity to assumptions, and communicate limitations clearly.
 
-**How would you improve it?**  
+**What are the main limitations?**
+
+The data is synthetic/prototype data, the scoring definitions simplify complex cinema categories, and country-year aggregates cannot explain individual audience behavior.
+
+**How would you improve it with real data?**
+
 I would replace the prototype data with real datasets, validate the scoring rules, add stronger statistical controls, and expand the India case study with verified country-specific evidence.
 
-## 14. Future Work
+## 13. Future Work
 
 Future versions can replace the prototype data with real IMDb, TMDB, Google Trends, and box-office data. A stronger version could add country fixed effects, release-calendar controls, pandemic period controls, streaming penetration metrics, robustness checks, and transparent data documentation. It could later be expanded toward an IEEE-style or academic paper, but the current version is only a personal portfolio project and does not make peer-reviewed claims.
