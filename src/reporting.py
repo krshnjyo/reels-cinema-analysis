@@ -25,6 +25,7 @@ def _load_tables(base_dir: Path) -> dict[str, pd.DataFrame]:
         "country": pd.read_csv(processed_dir / "country_comparison.csv"),
         "pre_post": pd.read_csv(processed_dir / "pre_post_comparison.csv"),
         "correlation": pd.read_csv(processed_dir / "correlation_matrix.csv", index_col=0),
+        "sensitivity": pd.read_csv(processed_dir / "sensitivity_analysis.csv"),
     }
 
 
@@ -46,8 +47,10 @@ def build_report_markdown(base_dir: Path | str = ".") -> str:
     tables = _load_tables(base_path)
     country_table = tables["country"].round(2)
     pre_post = tables["pre_post"].round(2)
+    sensitivity_table = tables["sensitivity"].round(4)
     corr = summary["shortform_spectacle_correlation"]
     regression = summary["regression"]
+    india_case = summary["india_case_study"]
 
     report = f"""# {PROJECT_TITLE}
 
@@ -68,13 +71,17 @@ Short-form video platforms such as TikTok, Instagram Reels, and YouTube Shorts h
 
 This project treats that question as a portfolio-grade analysis rather than an academic claim. It emphasizes reproducibility, transparent assumptions, and careful language. The project avoids causal claims and uses terms such as associated with, correlated with, observed pattern, and suggests.
 
-## 3. Research Question
+## 3. AI-Assisted Workflow Note
+
+This is an AI-assisted personal project. AI/Codex helped with code generation, repository structure, documentation drafts, and report formatting. The student-defined idea, project review, interpretation, limitations, and future improvement plan are part of the learning process. The repository includes `AI_ASSISTANCE_DISCLOSURE.md` for a fuller disclosure.
+
+## 4. Research Question
 
 **Is short-form video interest associated with increased audience preference for spectacle-driven or mass cinema across countries?**
 
 The analysis compares India, USA, UK, France, South Korea, and Japan from 2015 to 2025. It asks whether country-year short-form interest is associated with spectacle-oriented cinema indicators and mass cinema share in the prototype top-movie sample.
 
-## 4. Data Sources
+## 5. Data Sources
 
 The intended real-world data sources are:
 
@@ -85,7 +92,7 @@ The intended real-world data sources are:
 
 The current dataset is synthetic/prototype data stored in `data/raw/`. It contains country-year platform interest scores and movie-level top-release records. The repository includes `data/raw/prototype_dataset_notice.md` to make this status explicit.
 
-## 5. Methodology
+## 6. Methodology
 
 The workflow follows a standard data science pipeline:
 
@@ -93,12 +100,12 @@ The workflow follows a standard data science pipeline:
 2. Clean country names, years, numeric scores, budgets, box-office estimates, and boolean franchise indicators.
 3. Engineer platform, spectacle, story-driven, and share metrics.
 4. Aggregate movie-level data to country-year observations.
-5. Run descriptive statistics, country comparisons, year-wise trend analysis, pre/post comparison, correlation analysis, simple regression, and optional clustering.
+5. Run descriptive statistics, country comparisons, year-wise trend analysis, pre/post comparison, correlation analysis, simple regression, sensitivity analysis, and optional clustering.
 6. Save processed tables and visualizations for reproducible reporting.
 
 The pre/post comparison uses 2015-2019 as the earlier period and 2020-2025 as the later period, reflecting the broader period when short-form video formats became more visible globally.
 
-## 6. Feature Engineering
+## 7. Feature Engineering
 
 **short_form_index** is calculated as the average of TikTok, Instagram Reels, and YouTube Shorts interest scores on a 0-100 scale.
 
@@ -110,7 +117,9 @@ The pre/post comparison uses 2015-2019 as the earlier period and 2020-2025 as th
 
 **story_cinema_share** is the percentage of top movies in a country-year with story_driven_index >= 0.60.
 
-## 7. Results
+The improved workflow also includes `strict_spectacle_index` and `broad_spectacle_index` to test whether the main association changes under alternate definitions of spectacle cinema.
+
+## 8. Results
 
 ### Country-wise comparison
 
@@ -135,13 +144,27 @@ The prototype correlation between short_form_index and spectacle_cinema_index is
 
 The positive association in this prototype dataset suggests that the workflow can detect and report cross-country patterns when richer real-world data is inserted later.
 
-## 8. Discussion
+### Sensitivity analysis
+
+The sensitivity analysis compares how the association changes when spectacle cinema is defined three ways: baseline, strict, and broad.
+
+{_markdown_table(sensitivity_table)}
+
+In the prototype data, the baseline correlation is **{summary["sensitivity_correlations"]["baseline_spectacle_index"]:.2f}**, the strict correlation is **{summary["sensitivity_correlations"]["strict_spectacle_index"]:.2f}**, and the broad correlation is **{summary["sensitivity_correlations"]["broad_spectacle_index"]:.2f}**. The values are similar but not identical, which shows that feature definitions matter. This is still a prototype-only association and should not be interpreted causally.
+
+### Mini Case Study: India and Mass Cinema
+
+This India-focused section is only a demonstration of how a real country case study could be structured. In the synthetic prototype data, India has an average short_form_index of **{india_case["avg_short_form_index"]:.2f}**, an average spectacle_cinema_index of **{india_case["avg_spectacle_cinema_index"]:.2f}**, an average mass_cinema_share of **{india_case["avg_mass_cinema_share"]:.2f}%**, and an average story_cinema_share of **{india_case["avg_story_cinema_share"]:.2f}%**.
+
+With real data, an India case study should account for regional language industries, star systems, local franchise structures, release timing, song and trailer circulation, ticket-price differences, and verified box-office sources. The current values do not describe real Indian audience behavior.
+
+## 9. Discussion
 
 The analysis suggests a possible association between short-form video interest and spectacle-oriented cinema indicators in the synthetic prototype data. This fits the project question, but the result is intentionally limited: the dataset was generated for workflow demonstration, and the observed association reflects prototype assumptions rather than measured audience behavior.
 
 The most useful contribution of the project is the reusable structure. With real data, the same pipeline can compare countries, track changes by year, and test whether different cinema markets show similar or different relationships between short-form video culture and cinema consumption patterns.
 
-## 9. Limitations
+## 10. Limitations
 
 - The current dataset is synthetic/prototype data and should not be treated as real market evidence.
 - The feature definitions simplify complex film categories into measurable indicators.
@@ -149,14 +172,40 @@ The most useful contribution of the project is the reusable structure. With real
 - A country-year aggregate cannot capture individual audience behavior.
 - Correlation and simple regression do not establish causality.
 - External factors such as streaming growth, pandemic-era theater closures, ticket prices, local star systems, marketing budgets, and franchise release calendars are not fully modeled.
+- The India mini case study is a structure demonstration only; it is not a factual claim about Indian cinema markets.
+- The prototype IMDb-style ratings, budget values, and box-office values are generated fields and should be replaced before making real-world claims.
+- The sensitivity analysis tests scoring definitions, but it does not solve real-data measurement error or missing-data bias.
 
-## 10. Conclusion
+## 11. Conclusion
 
 This personal portfolio project demonstrates a complete, reproducible data science workflow for studying whether short-form video interest is associated with spectacle-driven or mass cinema preferences across countries. In the prototype data, short-form interest and spectacle cinema indicators move together, but the finding is only a demonstration of the analytical approach.
 
 The project is suitable for GitHub, a resume, and LinkedIn because it combines data generation, cleaning, feature engineering, visualization, descriptive modeling, reporting, and careful communication of limitations.
 
-## 11. Future Work
+## 12. Future Real-Data Upgrade Plan
+
+The next version should replace prototype data with documented real sources. IMDb non-commercial datasets can provide title metadata and release-year structure. TMDB can add genres, collections, budgets, popularity fields, and franchise metadata if an API key is available. Google Trends can provide platform-interest proxies for TikTok, Instagram Reels, and YouTube Shorts. Public box-office datasets can be added where licensing and country coverage are acceptable.
+
+Once real data is added, the project should include validation checks, country-specific caveats, fixed effects, pandemic-period controls, streaming adoption proxies, release-calendar controls, alternate scoring definitions, and robustness checks. Only after those improvements would the work be closer to an academic paper-style project.
+
+## 13. How This Project Can Be Defended in an Interview
+
+**Why did you choose this topic?**  
+I chose it because short-form video platforms are now a major place where film culture circulates, and I wanted to turn that observation into a reproducible data science workflow.
+
+**Is the data real?**  
+No. The current version uses clearly labeled synthetic/prototype data. It demonstrates the workflow and can later be upgraded with real IMDb, TMDB, Google Trends, and box-office data.
+
+**Did AI generate this?**  
+AI/Codex assisted with code generation, structure, and documentation. The project discloses that clearly, and the review, interpretation, limitations, and future improvement plan are part of the student's learning process.
+
+**What did you learn?**  
+The project demonstrates how to structure a reproducible workflow, engineer features, test sensitivity to assumptions, avoid causal overclaims, and communicate limitations clearly.
+
+**How would you improve it?**  
+I would replace the prototype data with real datasets, validate the scoring rules, add stronger statistical controls, and expand the India case study with verified country-specific evidence.
+
+## 14. Future Work
 
 Future versions can replace the prototype data with real IMDb, TMDB, Google Trends, and box-office data. A stronger version could add country fixed effects, release-calendar controls, pandemic period controls, streaming penetration metrics, robustness checks, and transparent data documentation. It could later be expanded toward an IEEE-style or academic paper, but the current version is only a personal portfolio project and does not make peer-reviewed claims.
 """
@@ -227,6 +276,7 @@ def write_pdf_report(base_dir: Path | str = ".") -> Path:
 
     summary = _load_summary(base_path)
     tables = _load_tables(base_path)
+    india_case = summary["india_case_study"]
     story = [
         Paragraph(PROJECT_TITLE, styles["ProjectTitle"]),
         Paragraph(
@@ -246,24 +296,30 @@ def write_pdf_report(base_dir: Path | str = ".") -> Path:
             styles["BodyText"],
         ),
         Spacer(1, 0.12 * inch),
-        Paragraph("3. Methodology", styles["Heading1"]),
+        Paragraph("3. AI-Assisted Workflow Note", styles["Heading1"]),
+        Paragraph(
+            "AI/Codex assisted with code generation, repository structure, documentation drafts, and report formatting. The project is disclosed as AI-assisted, while the idea, review, interpretation, limitations, and future improvement plan are part of the student's learning process.",
+            styles["BodyText"],
+        ),
+        Spacer(1, 0.12 * inch),
+        Paragraph("4. Methodology", styles["Heading1"]),
         ListFlowable(
             [
                 ListItem(Paragraph(item, styles["BodyText"]))
                 for item in [
                     "Generate clearly labeled prototype country-year and movie-level data.",
                     "Clean and validate fields for countries, years, platform scores, budgets, and franchise indicators.",
-                    "Engineer short_form_index, spectacle_cinema_index, story_driven_index, mass_cinema_share, and story_cinema_share.",
-                    "Run descriptive statistics, trend analysis, pre/post comparison, correlation, regression, and clustering.",
+                    "Engineer short_form_index, baseline/strict/broad spectacle indices, story_driven_index, mass_cinema_share, and story_cinema_share.",
+                    "Run descriptive statistics, trend analysis, pre/post comparison, correlation, regression, clustering, and sensitivity analysis.",
                     "Save reproducible figures, processed tables, Markdown report, and PDF report.",
                 ]
             ],
             bulletType="bullet",
         ),
         Spacer(1, 0.12 * inch),
-        Paragraph("4. Key Results", styles["Heading1"]),
+        Paragraph("5. Key Results", styles["Heading1"]),
         Paragraph(
-            f"The prototype correlation between short_form_index and spectacle_cinema_index is {summary['shortform_spectacle_correlation']:.2f}. The descriptive regression slope is {summary['regression']['slope_short_form_index']:.4f}, with R-squared of {summary['regression']['r_squared']:.2f}. These are prototype-only findings.",
+            f"The prototype correlation between short_form_index and spectacle_cinema_index is {summary['shortform_spectacle_correlation']:.2f}. The descriptive regression slope is {summary['regression']['slope_short_form_index']:.4f}, with R-squared of {summary['regression']['r_squared']:.2f}. These are prototype-only, non-causal findings.",
             styles["BodyText"],
         ),
     ]
@@ -305,7 +361,53 @@ def write_pdf_report(base_dir: Path | str = ".") -> Path:
             ]
         )
     )
-    story.extend([Spacer(1, 0.12 * inch), table, PageBreak()])
+    sensitivity_pdf = tables["sensitivity"][
+        ["scoring_method", "correlation_with_short_form_index", "average_index_value"]
+    ].copy()
+    sensitivity_pdf["correlation_with_short_form_index"] = sensitivity_pdf[
+        "correlation_with_short_form_index"
+    ].round(4)
+    sensitivity_pdf["average_index_value"] = sensitivity_pdf["average_index_value"].round(4)
+    sensitivity_pdf = sensitivity_pdf.rename(
+        columns={
+            "scoring_method": "Scoring method",
+            "correlation_with_short_form_index": "Correlation",
+            "average_index_value": "Average index",
+        }
+    )
+    sensitivity_data = [sensitivity_pdf.columns.tolist()] + sensitivity_pdf.values.tolist()
+    sensitivity_table = Table(
+        sensitivity_data,
+        repeatRows=1,
+        hAlign="LEFT",
+        colWidths=[2.5 * inch, 1.25 * inch, 1.25 * inch],
+    )
+    sensitivity_table.setStyle(
+        TableStyle(
+            [
+                ("BACKGROUND", (0, 0), (-1, 0), colors.HexColor("#255c99")),
+                ("TEXTCOLOR", (0, 0), (-1, 0), colors.white),
+                ("GRID", (0, 0), (-1, -1), 0.25, colors.HexColor("#cccccc")),
+                ("FONT", (0, 0), (-1, 0), "Helvetica-Bold", 7),
+                ("FONT", (0, 1), (-1, -1), "Helvetica", 7),
+                ("ALIGN", (1, 1), (-1, -1), "RIGHT"),
+            ]
+        )
+    )
+    story.extend(
+        [
+            Spacer(1, 0.12 * inch),
+            table,
+            PageBreak(),
+            Paragraph("6. Sensitivity Analysis", styles["Heading1"]),
+            Paragraph(
+                "The sensitivity analysis compares baseline, strict, and broad spectacle definitions. The correlation changes modestly across definitions, showing that feature definitions matter even in prototype data.",
+                styles["BodyText"],
+            ),
+            Spacer(1, 0.08 * inch),
+            sensitivity_table,
+        ]
+    )
 
     figure_files = [
         "short_form_interest_by_country.png",
@@ -315,8 +417,9 @@ def write_pdf_report(base_dir: Path | str = ".") -> Path:
         "correlation_heatmap.png",
         "shortform_vs_spectacle_scatter.png",
         "pre_post_comparison.png",
+        "sensitivity_analysis.png",
     ]
-    story.append(Paragraph("5. Visual Evidence", styles["Heading1"]))
+    story.append(Paragraph("7. Visual Evidence", styles["Heading1"]))
     for figure_name in figure_files:
         figure_path = base_path / "figures" / figure_name
         if figure_path.exists():
@@ -326,7 +429,13 @@ def write_pdf_report(base_dir: Path | str = ".") -> Path:
     story.extend(
         [
             PageBreak(),
-            Paragraph("6. Limitations", styles["Heading1"]),
+            Paragraph("8. Mini Case Study: India and Mass Cinema", styles["Heading1"]),
+            Paragraph(
+                f"This India-focused section is only a demonstration of how a real case study could be structured. In the synthetic prototype data, India has an average short_form_index of {india_case['avg_short_form_index']:.2f}, average spectacle_cinema_index of {india_case['avg_spectacle_cinema_index']:.2f}, average mass_cinema_share of {india_case['avg_mass_cinema_share']:.2f}%, and average story_cinema_share of {india_case['avg_story_cinema_share']:.2f}%. These values are not real evidence about Indian cinema audiences.",
+                styles["BodyText"],
+            ),
+            Spacer(1, 0.12 * inch),
+            Paragraph("9. Limitations", styles["Heading1"]),
             ListFlowable(
                 [
                     ListItem(Paragraph(item, styles["BodyText"]))
@@ -335,15 +444,29 @@ def write_pdf_report(base_dir: Path | str = ".") -> Path:
                         "Feature definitions simplify cinema categories for demonstration.",
                         "Country-year aggregates cannot explain individual audience behavior.",
                         "Correlation and regression do not establish causality.",
-                        "External factors such as pandemic closures, streaming adoption, release calendars, and marketing are not fully modeled.",
+                        "The India mini case study is a structure demonstration only.",
+                        "Prototype IMDb-style ratings, budgets, and box-office values must be replaced before making real-world claims.",
+                        "External factors such as pandemic closures, streaming adoption, release calendars, ticket prices, and marketing are not fully modeled.",
                     ]
                 ],
                 bulletType="bullet",
             ),
             Spacer(1, 0.12 * inch),
-            Paragraph("7. Conclusion and Future Work", styles["Heading1"]),
+            Paragraph("10. Future Real-Data Upgrade Plan", styles["Heading1"]),
             Paragraph(
-                "The project demonstrates a complete reproducible workflow for analyzing the association between short-form video interest and cinema preference indicators. Future versions can replace the prototype data with real IMDb, TMDB, Google Trends, and box-office datasets and add stronger statistical controls. The current version remains a personal portfolio project, not an academic or peer-reviewed study.",
+                "Future versions can replace prototype data with IMDb, TMDB, Google Trends, and box-office datasets; validate scoring rules; add country fixed effects, pandemic controls, streaming proxies, and release-calendar controls; and expand country-specific case studies.",
+                styles["BodyText"],
+            ),
+            Spacer(1, 0.12 * inch),
+            Paragraph("11. How This Project Can Be Defended in an Interview", styles["Heading1"]),
+            Paragraph(
+                "Q1: Why this topic? Because short-form video is a major place where film culture circulates. Q2: Is the data real? No, it is clearly labeled prototype data. Q3: Did AI generate this? AI assisted with code, structure, and documentation, and that assistance is disclosed. Q4: What did you learn? Reproducible workflow, feature engineering, sensitivity analysis, and careful limitations. Q5: How would you improve it? Add real data, validate scoring, add controls, and deepen the India case study.",
+                styles["BodyText"],
+            ),
+            Spacer(1, 0.12 * inch),
+            Paragraph("12. Conclusion", styles["Heading1"]),
+            Paragraph(
+                "The project demonstrates a reproducible personal portfolio workflow for analyzing associations between short-form video interest and cinema preference indicators. The current version remains a prototype-based portfolio project, not an academic or peer-reviewed study.",
                 styles["BodyText"],
             ),
             Paragraph(f"Markdown source: {report_path}", styles["SmallBody"]),

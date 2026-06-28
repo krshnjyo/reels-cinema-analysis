@@ -14,10 +14,19 @@ from feature_engineering import save_feature_tables
 from visualization import create_all_figures
 
 
+SENSITIVITY_INDEX_COLUMNS = [
+    ("baseline_spectacle_index", "spectacle_cinema_index"),
+    ("strict_spectacle_index", "strict_spectacle_index"),
+    ("broad_spectacle_index", "broad_spectacle_index"),
+]
+
+
 def descriptive_statistics(country_year: pd.DataFrame) -> pd.DataFrame:
     metrics = [
         "short_form_index",
         "spectacle_cinema_index",
+        "strict_spectacle_index",
+        "broad_spectacle_index",
         "story_driven_index",
         "mass_cinema_share",
         "story_cinema_share",
@@ -70,6 +79,8 @@ def correlation_analysis(country_year: pd.DataFrame) -> pd.DataFrame:
     numeric_columns = [
         "short_form_index",
         "spectacle_cinema_index",
+        "strict_spectacle_index",
+        "broad_spectacle_index",
         "story_driven_index",
         "mass_cinema_share",
         "story_cinema_share",
@@ -142,6 +153,28 @@ def cluster_countries(country_year: pd.DataFrame) -> pd.DataFrame:
     return country_features[["country", "cluster", *feature_columns]]
 
 
+def sensitivity_analysis(country_year: pd.DataFrame) -> pd.DataFrame:
+    """Compare how alternate spectacle definitions affect the main correlation."""
+
+    rows = []
+    for method_name, column in SENSITIVITY_INDEX_COLUMNS:
+        correlation = country_year["short_form_index"].corr(country_year[column])
+        rows.append(
+            {
+                "scoring_method": method_name,
+                "index_column": column,
+                "correlation_with_short_form_index": round(float(correlation), 4),
+                "average_index_value": round(float(country_year[column].mean()), 4),
+                "minimum_index_value": round(float(country_year[column].min()), 4),
+                "maximum_index_value": round(float(country_year[column].max()), 4),
+                "interpretation_note": (
+                    "Prototype-only association; not evidence of causation or real market behavior."
+                ),
+            }
+        )
+    return pd.DataFrame(rows)
+
+
 def save_analysis_outputs(country_year: pd.DataFrame, base_dir: Path | str = ".") -> dict[str, Path]:
     base_path = Path(base_dir)
     processed_dir = base_path / "data" / "processed"
@@ -154,6 +187,7 @@ def save_analysis_outputs(country_year: pd.DataFrame, base_dir: Path | str = "."
         "pre_post_comparison": pre_post_comparison(country_year),
         "correlation_matrix": correlation_analysis(country_year),
         "country_clusters": cluster_countries(country_year),
+        "sensitivity_analysis": sensitivity_analysis(country_year),
     }
     paths: dict[str, Path] = {}
     for name, table in tables.items():
@@ -166,12 +200,20 @@ def save_analysis_outputs(country_year: pd.DataFrame, base_dir: Path | str = "."
     main_correlation = float(
         country_year["short_form_index"].corr(country_year["spectacle_cinema_index"])
     )
+    sensitivity = sensitivity_analysis(country_year)
+    india_rows = country_year[country_year["country"] == "India"]
     summary = {
         "dataset_type": "synthetic_prototype",
         "countries": sorted(country_year["country"].unique().tolist()),
         "years": [int(country_year["year"].min()), int(country_year["year"].max())],
         "row_count": int(len(country_year)),
         "shortform_spectacle_correlation": round(main_correlation, 4),
+        "sensitivity_correlations": dict(
+            zip(
+                sensitivity["scoring_method"],
+                sensitivity["correlation_with_short_form_index"],
+            )
+        ),
         "regression": regression,
         "highest_avg_mass_share_country": str(
             country_comparison(country_year).iloc[0]["country"]
@@ -197,6 +239,18 @@ def save_analysis_outputs(country_year: pd.DataFrame, base_dir: Path | str = "."
             float(country_year.loc[country_year["period"] == "2020-2025", "mass_cinema_share"].mean()),
             2,
         ),
+        "india_case_study": {
+            "avg_short_form_index": round(float(india_rows["short_form_index"].mean()), 2),
+            "avg_spectacle_cinema_index": round(
+                float(india_rows["spectacle_cinema_index"].mean()), 2
+            ),
+            "avg_mass_cinema_share": round(float(india_rows["mass_cinema_share"].mean()), 2),
+            "avg_story_cinema_share": round(float(india_rows["story_cinema_share"].mean()), 2),
+            "prototype_note": (
+                "India-focused values are synthetic prototype outputs used only to show "
+                "how a real-data case study could be structured."
+            ),
+        },
     }
     summary_path = processed_dir / "analysis_summary.json"
     summary_path.write_text(json.dumps(summary, indent=2), encoding="utf-8")

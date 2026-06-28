@@ -1,0 +1,4 @@
+scoring_method,index_column,correlation_with_short_form_index,average_index_value,minimum_index_value,maximum_index_value,interpretation_note
+baseline_spectacle_index,spectacle_cinema_index,0.3715,0.4423,0.171,0.733,Prototype-only association; not evidence of causation or real market behavior.
+strict_spectacle_index,strict_spectacle_index,0.3499,0.4071,0.137,0.675,Prototype-only association; not evidence of causation or real market behavior.
+broad_spectacle_index,broad_spectacle_index,0.3786,0.4681,0.229,0.737,Prototype-only association; not evidence of causation or real market behavior.

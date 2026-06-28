@@ -9,6 +9,7 @@ import pandas as pd
 
 
 SPECTACLE_TERMS = {"action", "adventure", "sci-fi", "fantasy", "superhero", "thriller"}
+BROAD_SPECTACLE_TERMS = SPECTACLE_TERMS.union({"animation", "musical"})
 STORY_TERMS = {"drama", "romance", "independent", "art house", "historical"}
 
 
@@ -36,14 +37,21 @@ def add_movie_indices(movie_df: pd.DataFrame) -> pd.DataFrame:
     engineered = movie_df.copy()
     high_budget_threshold = engineered["budget_musd"].quantile(0.70)
     low_budget_threshold = engineered["budget_musd"].quantile(0.35)
+    high_box_office_threshold = engineered["box_office_musd"].quantile(0.70)
 
     engineered["has_spectacle_genre"] = engineered["genres"].apply(
         lambda value: _contains_any(value, SPECTACLE_TERMS)
+    )
+    engineered["has_broad_spectacle_genre"] = engineered["genres"].apply(
+        lambda value: _contains_any(value, BROAD_SPECTACLE_TERMS)
     )
     engineered["has_story_genre"] = engineered["genres"].apply(
         lambda value: _contains_any(value, STORY_TERMS)
     )
     engineered["high_budget_commercial"] = engineered["budget_musd"] >= high_budget_threshold
+    engineered["high_box_office_commercial"] = (
+        engineered["box_office_musd"] >= high_box_office_threshold
+    )
     engineered["lower_budget_story_scale"] = engineered["budget_musd"] <= low_budget_threshold
 
     engineered["spectacle_cinema_index"] = (
@@ -52,6 +60,21 @@ def add_movie_indices(movie_df: pd.DataFrame) -> pd.DataFrame:
         + engineered["is_sequel"].astype(float) * 0.15
         + engineered["vfx_heavy"].astype(float) * 0.20
         + engineered["high_budget_commercial"].astype(float) * 0.15
+    )
+    engineered["strict_spectacle_index"] = (
+        engineered["has_spectacle_genre"].astype(float) * 0.35
+        + (engineered["is_franchise"] & engineered["is_sequel"]).astype(float) * 0.25
+        + engineered["vfx_heavy"].astype(float) * 0.25
+        + engineered["high_budget_commercial"].astype(float) * 0.15
+    )
+    engineered["broad_spectacle_index"] = (
+        engineered["has_broad_spectacle_genre"].astype(float) * 0.25
+        + engineered["is_franchise"].astype(float) * 0.15
+        + engineered["is_sequel"].astype(float) * 0.10
+        + engineered["vfx_heavy"].astype(float) * 0.15
+        + engineered["high_budget_commercial"].astype(float) * 0.10
+        + engineered["high_box_office_commercial"].astype(float) * 0.15
+        + (engineered["imdb_rating"] >= 7.0).astype(float) * 0.10
     )
     engineered["story_driven_index"] = (
         engineered["has_story_genre"].astype(float) * 0.35
@@ -62,7 +85,12 @@ def add_movie_indices(movie_df: pd.DataFrame) -> pd.DataFrame:
         + (~engineered["has_spectacle_genre"]).astype(float) * 0.10
     )
 
-    for column in ["spectacle_cinema_index", "story_driven_index"]:
+    for column in [
+        "spectacle_cinema_index",
+        "strict_spectacle_index",
+        "broad_spectacle_index",
+        "story_driven_index",
+    ]:
         engineered[column] = np.clip(engineered[column], 0, 1).round(3)
 
     engineered["is_mass_cinema"] = engineered["spectacle_cinema_index"] >= 0.60
@@ -84,6 +112,8 @@ def aggregate_country_year(
         .agg(
             top_movie_count=("movie_id", "count"),
             spectacle_cinema_index=("spectacle_cinema_index", "mean"),
+            strict_spectacle_index=("strict_spectacle_index", "mean"),
+            broad_spectacle_index=("broad_spectacle_index", "mean"),
             story_driven_index=("story_driven_index", "mean"),
             mass_cinema_share=("is_mass_cinema", "mean"),
             story_cinema_share=("is_story_driven", "mean"),
@@ -120,4 +150,3 @@ def save_feature_tables(
     movie_features.to_csv(movie_feature_path, index=False)
     country_year.to_csv(country_year_path, index=False)
     return {"movie_features": movie_feature_path, "country_year_features": country_year_path}
-

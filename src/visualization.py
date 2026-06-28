@@ -15,6 +15,11 @@ import pandas as pd
 
 sns.set_theme(style="whitegrid", context="notebook")
 PALETTE = ["#255c99", "#ef476f", "#06d6a0", "#f4a261", "#8e7dbe", "#2a9d8f"]
+SENSITIVITY_INDEX_COLUMNS = [
+    ("Baseline", "spectacle_cinema_index"),
+    ("Strict", "strict_spectacle_index"),
+    ("Broad", "broad_spectacle_index"),
+]
 
 
 def _save_current_figure(path: Path) -> Path:
@@ -188,6 +193,43 @@ def plot_pre_post_comparison(country_year: pd.DataFrame, figures_dir: Path) -> P
     return path
 
 
+def plot_sensitivity_analysis(country_year: pd.DataFrame, figures_dir: Path) -> Path:
+    rows = []
+    for label, column in SENSITIVITY_INDEX_COLUMNS:
+        rows.append(
+            {
+                "scoring_method": label,
+                "correlation": country_year["short_form_index"].corr(country_year[column]),
+            }
+        )
+    sensitivity = pd.DataFrame(rows)
+
+    plt.figure(figsize=(8, 5))
+    sns.barplot(
+        data=sensitivity,
+        x="scoring_method",
+        y="correlation",
+        hue="scoring_method",
+        palette=["#255c99", "#ef476f", "#06d6a0"],
+        legend=False,
+    )
+    plt.axhline(0, color="#555555", linewidth=0.8)
+    plt.title("Sensitivity Analysis: Short-Form vs Spectacle Definitions")
+    plt.xlabel("Spectacle scoring definition")
+    plt.ylabel("Correlation with short-form index")
+    plt.ylim(-1, 1)
+    for index, row in sensitivity.iterrows():
+        plt.text(
+            index,
+            row["correlation"] + 0.04,
+            f"{row['correlation']:.2f}",
+            ha="center",
+            va="bottom",
+            fontsize=10,
+        )
+    return _save_current_figure(figures_dir / "sensitivity_analysis.png")
+
+
 def create_all_figures(country_year: pd.DataFrame, base_dir: Path | str = ".") -> dict[str, Path]:
     figures_dir = Path(base_dir) / "figures"
     figure_paths = {
@@ -200,5 +242,6 @@ def create_all_figures(country_year: pd.DataFrame, base_dir: Path | str = ".") -
             country_year, figures_dir
         ),
         "pre_post_comparison": plot_pre_post_comparison(country_year, figures_dir),
+        "sensitivity_analysis": plot_sensitivity_analysis(country_year, figures_dir),
     }
     return figure_paths

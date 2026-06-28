@@ -228,12 +228,15 @@ def generate_movie_prototype(
             if movie_type == "spectacle":
                 base_budget = rng.normal(120, 35)
                 rank_multiplier = max(0.55, 1.15 - rank * 0.035)
+                rating_center = 6.8
             elif movie_type == "story":
                 base_budget = rng.normal(32, 15)
                 rank_multiplier = max(0.45, 0.9 - rank * 0.02)
+                rating_center = 7.2
             else:
                 base_budget = rng.normal(60, 25)
                 rank_multiplier = max(0.50, 1.0 - rank * 0.025)
+                rating_center = 6.6
 
             budget_musd = max(5, base_budget * COUNTRY_PROFILES[country]["market_scale"])
             box_office_musd = max(
@@ -242,6 +245,8 @@ def generate_movie_prototype(
                 * rng.normal(2.4 if movie_type == "spectacle" else 1.8, 0.45)
                 * rank_multiplier,
             )
+            rating_wave = np.sin((year - 2015) * 0.8 + rank * 1.7 + len(country)) * 0.35
+            imdb_rating = float(np.clip(rating_center + rating_wave + (13 - rank) * 0.015, 4.8, 8.8))
             rows.append(
                 {
                     "country": country,
@@ -252,6 +257,7 @@ def generate_movie_prototype(
                     "genres": _choose_genres(movie_type, rng),
                     "budget_musd": round(float(budget_musd), 2),
                     "box_office_musd": round(float(box_office_musd), 2),
+                    "imdb_rating": round(imdb_rating, 1),
                     "is_franchise": is_franchise,
                     "is_sequel": is_sequel,
                     "vfx_heavy": vfx_heavy,
@@ -288,4 +294,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-

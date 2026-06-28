@@ -24,6 +24,7 @@ MOVIE_COLUMNS = {
     "genres",
     "budget_musd",
     "box_office_musd",
+    "imdb_rating",
     "is_franchise",
     "is_sequel",
     "vfx_heavy",
@@ -102,6 +103,10 @@ def clean_movie_data(movie_df: pd.DataFrame) -> pd.DataFrame:
     for column in ["budget_musd", "box_office_musd"]:
         cleaned[column] = pd.to_numeric(cleaned[column], errors="coerce").fillna(0).clip(lower=0)
 
+    cleaned["imdb_rating"] = (
+        pd.to_numeric(cleaned["imdb_rating"], errors="coerce").fillna(0).clip(0, 10)
+    )
+
     for column in ["is_franchise", "is_sequel", "vfx_heavy"]:
         cleaned[column] = _clean_bool_column(cleaned[column]).astype(bool)
 
@@ -121,4 +126,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-

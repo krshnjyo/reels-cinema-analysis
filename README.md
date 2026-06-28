@@ -5,6 +5,14 @@
 **Project type:** Personal Data Science Portfolio Project  
 **Repository URL:** https://github.com/krshnjyo/reels-cinema-analysis.git
 
+**Current data status:** This version is prototype-based and uses clearly labeled synthetic data. It demonstrates the workflow and does not claim to measure real-world audience behavior.
+
+## Transparency Notes
+
+- [AI assistance disclosure](AI_ASSISTANCE_DISCLOSURE.md)
+- [Project journal](PROJECT_JOURNAL.md)
+- [Data dictionary](data/data_dictionary.md)
+
 ## Short Project Summary
 
 This project explores whether short-form video interest is associated with changing cinema consumption patterns across countries, especially preference for spectacle-driven or mass cinema. It uses a reproducible Python workflow to generate prototype data, clean it, engineer features, analyze trends, create visualizations, and produce a research-style report.
@@ -42,6 +50,7 @@ Processed data:
 
 - `data/processed/country_year_features.csv`
 - `data/processed/movie_features.csv`
+- `data/processed/sensitivity_analysis.csv`
 - summary tables for descriptive statistics, country comparison, yearly trends, pre/post comparison, correlations, clustering, and regression metadata
 
 ## Methodology
@@ -62,6 +71,7 @@ Processed data:
 - ![Correlation heatmap](figures/correlation_heatmap.png)
 - ![Short-form index vs spectacle cinema index](figures/shortform_vs_spectacle_scatter.png)
 - ![Pre/post comparison chart](figures/pre_post_comparison.png)
+- ![Sensitivity analysis](figures/sensitivity_analysis.png)
 
 ## Main Findings
 
@@ -72,6 +82,30 @@ Because the current data is synthetic/prototype data, the findings are best read
 - Average short-form interest increases from **18.87** in 2015-2019 to **73.50** in 2020-2025 in the prototype data.
 - Average mass cinema share changes from **41.39%** in 2015-2019 to **50.93%** in 2020-2025 in the prototype data.
 - These patterns suggest an association in the prototype dataset only. They do not show that short-form video caused cinema preferences to change.
+
+## Sensitivity Analysis
+
+To avoid making the project depend on only one definition of spectacle cinema, the pipeline now compares three scoring definitions:
+
+- `spectacle_cinema_index`: baseline definition using spectacle genre, franchise, sequel, VFX-heavy, and high-budget signals.
+- `strict_spectacle_index`: stricter definition requiring stronger spectacle/franchise/VFX signals.
+- `broad_spectacle_index`: broader definition that also includes commercial performance and prototype IMDb-style rating signals.
+
+In the prototype data, the correlation with `short_form_index` is:
+
+| Scoring method | Correlation |
+| --- | --- |
+| Baseline spectacle index | 0.3715 |
+| Strict spectacle index | 0.3499 |
+| Broad spectacle index | 0.3786 |
+
+These values are close but not identical, which is useful: it shows how the observed association changes when the definition of spectacle cinema changes. This is still prototype-only and non-causal.
+
+## Mini Case Study: India and Mass Cinema
+
+This section is only a demonstration of how an India-focused case study could be structured with real data later. In the synthetic prototype data, India has an average `short_form_index` of **54.19**, average `spectacle_cinema_index` of **0.54**, average `mass_cinema_share` of **59.85%**, and average `story_cinema_share` of **31.83%**.
+
+A real India case study would require verified film-level box-office data, regional language coverage, star/franchise metadata, release calendar controls, and real short-form interest data. The current numbers should not be interpreted as real evidence about Indian cinema audiences.
 
 ## Limitations
 
@@ -103,13 +137,15 @@ jupyter notebook notebooks/reels_cinema_analysis.ipynb
 reels-cinema-analysis/
 |-- data/
 |   |-- raw/
-|   `-- processed/
+|   |-- processed/
+|   `-- data_dictionary.md
 |-- notebooks/
 |   `-- reels_cinema_analysis.ipynb
 |-- reports/
 |   |-- final_report.md
 |   `-- final_report.pdf
 |-- figures/
+|   `-- sensitivity_analysis.png
 |-- src/
 |   |-- data_collection.py
 |   |-- data_cleaning.py
@@ -117,6 +153,8 @@ reels-cinema-analysis/
 |   |-- analysis.py
 |   |-- visualization.py
 |   `-- reporting.py
+|-- AI_ASSISTANCE_DISCLOSURE.md
+|-- PROJECT_JOURNAL.md
 |-- README.md
 |-- requirements.txt
 |-- .gitignore
@@ -150,6 +188,23 @@ I built a new personal data science portfolio project: **From Reels to Mass Cine
 The project explores whether short-form video interest is associated with audience preference for spectacle-driven or mass cinema across India, USA, UK, France, South Korea, and Japan from 2015-2025. The current version uses clearly labeled prototype data, avoids causal claims, and focuses on a reproducible workflow: data cleaning, feature engineering, visualization, correlation analysis, simple regression, clustering, and a research-style report.
 
 GitHub: https://github.com/krshnjyo/reels-cinema-analysis.git
+
+## How This Project Can Be Defended in an Interview
+
+**Why did you choose this topic?**  
+I chose it because short-form video platforms are now a major place where film culture circulates, and I wanted to turn that observation into a reproducible data science workflow.
+
+**Is the data real?**  
+No. The current version uses clearly labeled synthetic/prototype data. It is a workflow demonstration that can later be upgraded with real IMDb, TMDB, Google Trends, and box-office data.
+
+**Did AI generate this?**  
+AI/Codex assisted with code generation, project structure, and documentation. I disclose that openly. The review, interpretation, limitations, and future improvement plan are part of my learning process.
+
+**What did you learn?**  
+I learned how to structure a complete data science project, engineer features, test sensitivity to assumptions, avoid causal overclaims, and communicate limitations clearly.
+
+**How would you improve it?**  
+I would replace prototype data with real datasets, validate the scoring rules, add stronger controls, and expand the India case study using verified country-specific evidence.
 
 ## GitHub Repository Description
 
